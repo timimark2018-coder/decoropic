@@ -7,8 +7,8 @@ import { getAllContentPages } from "@/lib/content-pages/getContentPage";
 import { localizePath } from "@/lib/utils/site-links";
 import { HandDrawnLine, Reveal } from "@/components/ui";
 
-// 市场索引页。子页顺序按内容包给的先后:加纳(交付基地)→ 西非 → 中东 → 东南亚 → 加勒比/拉美。
-const ORDER = ["ghana", "west-africa", "middle-east", "southeast-asia", "caribbean-latin-america"];
+// 市场索引页。子页顺序:加纳(交付基地)→ 西非 → 中东 → 澳洲 → 东南亚 → 加勒比/拉美。
+const ORDER = ["ghana", "west-africa", "middle-east", "australia", "southeast-asia", "caribbean-latin-america"];
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
@@ -19,8 +19,8 @@ export async function generateMetadata(): Promise<Metadata> {
       zh: "我们服务的市场 — 中国建材出口"
     },
     description: {
-      en: "Where we ship building materials and interior packages from China: Ghana, West Africa, the Middle East, Southeast Asia, the Caribbean and Latin America.",
-      zh: "我们把中国建材与室内配套发往哪些市场:加纳、西非、中东、东南亚,以及加勒比与拉丁美洲,各市场含港口与清关要点。"
+      en: "Where we ship building materials and interior packages from China: Ghana, West Africa, the Middle East, Australia (ChAFTA), Southeast Asia, the Caribbean and Latin America.",
+      zh: "我们把中国建材与室内配套发往哪些市场:加纳、西非、中东、澳洲（ChAFTA 零关税）、东南亚,以及加勒比与拉丁美洲,各市场含港口与清关要点。"
     },
     path: "/markets",
     locale

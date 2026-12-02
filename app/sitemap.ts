@@ -71,6 +71,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/markets/ghana", changeFrequency: "monthly", priority: 0.85 },
     { path: "/markets/west-africa", changeFrequency: "monthly", priority: 0.8 },
     { path: "/markets/middle-east", changeFrequency: "monthly", priority: 0.8 },
+    { path: "/markets/australia", changeFrequency: "monthly", priority: 0.85 },
     { path: "/markets/southeast-asia", changeFrequency: "monthly", priority: 0.8 },
     { path: "/markets/caribbean-latin-america", changeFrequency: "monthly", priority: 0.8 },
     { path: "/markets/ghana/diaspora", changeFrequency: "monthly", priority: 0.8 },
@@ -101,6 +102,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/contact", changeFrequency: "monthly", priority: 0.8 },
     { path: "/estimator", changeFrequency: "monthly", priority: 0.9 },
     { path: "/tools/tema-duty-calculator", changeFrequency: "monthly", priority: 0.85 },
+    { path: "/tools/container-calculator", changeFrequency: "monthly", priority: 0.85 },
     { path: "/blog", changeFrequency: "weekly", priority: 0.8 },
     { path: "/lp/villa-renovation-quote", changeFrequency: "monthly", priority: 0.7 },
     { path: "/lp/founder-story", changeFrequency: "monthly", priority: 0.7 }

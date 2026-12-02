@@ -124,6 +124,10 @@ const HERO_IMAGES: Record<string, { src: string; alt: string }> = {
   "markets/caribbean-latin-america": {
     src: "/projects/04-adjiringanor-family-villa/exterior.webp",
     alt: "Modern tropical villa finished with consolidated building materials exported from China"
+  },
+  "markets/australia": {
+    src: "/projects/10-accra-pool-villa-design/dining-living.webp",
+    alt: "Contemporary residence interior fitted with porcelain slabs, custom joinery and lighting exported from Foshan"
   }
 };
 
