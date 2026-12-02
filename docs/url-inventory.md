@@ -2,14 +2,15 @@
 
 由 `node scripts/url-inventory.mjs` 生成,请勿手改 —— 新内容包入库前重新运行一次。
 
-- 共 **42** 篇 guide,每篇都有英文与 `/zh` 两个 URL(中文版 = 英文 URL 前加 `/zh`)
+- 共 **44** 篇 guide,每篇都有英文与 `/zh` 两个 URL(中文版 = 英文 URL 前加 `/zh`)
 - 新页去重看两列:**slug**(URL 不能撞)与 **targetKeyword**(主关键词不要重复，否则自家页面互相抢排名)
 - targetKeyword 重复:无
 
-## Global guides(9)
+## Global guides(10)
 
 | URL | Title | targetKeyword | lastmod |
 |---|---|---|---|
+| https://www.decoropic.com/guides/australia-middle-east-hotel-ffe-cost-2026-2027 | Hotel FF&E Sourcing from China 2026–2027: Australia (ChAFTA) & GCC Cost Guide |  | 2026-12-02 |
 | https://www.decoropic.com/guides/china-export-qc-consolidation-checklist | China Export QC & Consolidation: The Inspection Checklist | China export QC and consolidation inspection checklist | 2026-11-26 |
 | https://www.decoropic.com/guides/china-materials-tariffs-eu-us-how-to-verify | China Materials Tariffs (EU & US): How to Verify Your Rate | China building materials tariffs EU US how to verify | 2026-11-26 |
 | https://www.decoropic.com/guides/china-to-africa-project-materials | Project Materials from China to Africa: Ports, Duty & QC | sourcing building materials from China to Africa | 2026-11-26 |
@@ -49,7 +50,7 @@
 | https://www.decoropic.com/guides/takoradi-western-region-house-finishing | Building Materials Takoradi: Finishing Western Region Homes | building materials Takoradi | 2026-11-24 |
 | https://www.decoropic.com/guides/tema-port-clearing-building-materials | Clearing Goods at Tema Port: Building Materials Guide | clearing goods at Tema port | 2026-11-23 |
 
-## West Africa guides(9)
+## West Africa guides(10)
 
 | URL | Title | targetKeyword | lastmod |
 |---|---|---|---|
@@ -59,6 +60,7 @@
 | https://www.decoropic.com/guides/import-building-materials-china-to-cote-divoire | Import Building Materials from China to Côte d'Ivoire | import building materials from China to Côte d'Ivoire | 2026-11-26 |
 | https://www.decoropic.com/guides/import-building-materials-china-to-nigeria | Import Building Materials from China to Nigeria — Guide | import building materials from China to Nigeria | 2026-11-26 |
 | https://www.decoropic.com/guides/import-building-materials-china-to-togo | Import Building Materials from China to Togo — Guide | import building materials from China to Togo | 2026-11-26 |
+| https://www.decoropic.com/guides/lagos-villa-hotel-ffe-budget-2026-2027 | Lagos Villa & Hotel FF&E Budget 2026–2027: China Import vs Local Nigeria |  | 2026-12-02 |
 | https://www.decoropic.com/guides/lagos-villa-interior-package-from-china | Lagos Villa Interior Finishing Materials from China | interior finishing materials Lagos | 2026-11-26 |
 | https://www.decoropic.com/guides/lome-port-clearing-building-materials | Lomé Port Clearing for Building Materials — Guide | Lomé port clearing | 2026-11-26 |
 | https://www.decoropic.com/guides/lome-villa-finishing-package | Villa Finishing Lomé — Interior Package from China | villa finishing Lomé | 2026-11-26 |

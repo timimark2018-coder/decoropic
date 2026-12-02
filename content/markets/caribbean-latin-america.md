@@ -4,10 +4,17 @@ title: "China Building Materials Export to Caribbean & LatAm"
 description: "China building materials export to Caribbean and Latin America: tiles, furniture, sanitaryware, lighting, doors and windows, consolidated in Foshan and shipped."
 h1: "China Building Materials Export to the Caribbean and Latin America"
 primary_keyword: "China building materials export to Caribbean and Latin America"
-lastmod: "2026-10-24"
+lastmod: "2026-12-02"
 ---
 
 Decoropic handles China building materials export to Caribbean and Latin America projects, from private homes to small hotels and apartment buildings. We are the brand of Foshan Home Style Import & Export Co., Ltd., founded in Foshan in 2011. These are long routes, often with transshipment, so one consolidated, well-packed shipment matters more than usual. We buy across categories in Foshan, check every item at our warehouse, and ship to your port through your forwarder or one we recommend.
+
+## Key takeaways
+
+- **Major regional sea lanes:** Typical South China transit runs **25–35 days** to Kingston, Manzanillo (Panama) and Cartagena, and **30–45 days** to Port of Spain and Caucedo.
+- **Built for island & coastal climates:** Specify marine-grade corrosion-resistant hardware, UV-stable outdoor finishes, aluminium glazing and moisture-sealed cabinetry.
+- **Transshipment-ready packing:** Long routes often transship via Panama — we use reinforced corner protection, wooden crating for glass/stone and photo-verified loading in Foshan.
+- **Order-to-port timeline & MOQ:** Plan **9–13 weeks** from approved drawings to port arrival, with no minimum order and T/T or L/C payment.
 
 ## Ports and transit
 
@@ -65,7 +72,7 @@ Yes. Tiles, doors, windows, sanitaryware, furniture and lighting are consolidate
 T/T or L/C.
 
 **What lead time should I plan for?**
-Confirmed with your quote — talk to our team on WhatsApp +233 59 247 0446.
+Plan for **9–13 weeks** from approved drawings to port arrival (3–5 weeks production and Foshan QC, 25–45 days sea transit depending on port and transshipment). Exact timing is confirmed with your quote — talk to our team on WhatsApp +233 59 247 0446.
 
 ## Get a quote
 

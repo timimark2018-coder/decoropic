@@ -4,10 +4,17 @@ title: "China Building Materials Supplier for UAE & Saudi Projects"
 description: "China building materials supplier for UAE and Saudi projects: tiles, hotel FF&E, sanitaryware, lighting, doors, windows, checked in Foshan and shipped to port."
 h1: "China Building Materials Supplier for UAE and Saudi Projects"
 primary_keyword: "China building materials supplier for UAE and Saudi projects"
-lastmod: "2026-10-24"
+lastmod: "2026-12-02"
 ---
 
 Decoropic is a China building materials supplier for UAE and Saudi projects, from single villas to hotels and apartment blocks. We are the brand of Foshan Home Style Import & Export Co., Ltd., founded in Foshan in 2011. Foshan is a major production base for tiles, sanitaryware, furniture and lighting, and we buy across those categories for you. Every order is checked at our Foshan warehouse, consolidated, and shipped to your Gulf or Red Sea port, with your forwarder or ours.
+
+## Key takeaways
+
+- **Fast Gulf & Red Sea transit:** Direct sailings from South China run about **14–20 days** to Jeddah/Dammam and **16–25 days** to Jebel Ali/Khalifa Port.
+- **Low GCC customs duty (~5%):** Makes consolidated Foshan sourcing highly cost-effective for hotel FF&E, large-format porcelain slabs, concealed sanitaryware and architectural lighting.
+- **Compliance checked upfront:** Confirm Saudi SABER/SASO, UAE ESMA, UV-stable exterior finishes and 230V/50Hz Type G ratings before factory deposit.
+- **Order-to-port timeline & MOQ:** Plan **7–11 weeks** from drawing approval to Gulf port arrival with no minimum order and T/T or L/C payment.
 
 ## Ports and transit
 
@@ -65,13 +72,13 @@ Yes. All categories are consolidated at our Foshan warehouse and loaded together
 T/T or L/C.
 
 **What is the lead time?**
-Confirmed with your quote — talk to our team on WhatsApp +233 59 247 0446.
+Plan for **7–11 weeks** from approved drawings/samples to Gulf or Red Sea port arrival (3–5 weeks production and Foshan QC, 14–25 days sea transit). Exact timing is confirmed with your quote — talk to our team on WhatsApp +233 59 247 0446.
 
 ## Get a quote
 
-Start with the [estimator](/estimator) for a first budget, then send us your drawings and destination port. Include the project type, room count and any consultant specification, so we can quote against the right finishes. To discuss a UAE or Saudi project directly, WhatsApp +233 59 247 0446.
+Start with the [estimator](/estimator) or check our [2026–2027 Australia & GCC Hotel FF&E Cost Guide](/guides/australia-middle-east-hotel-ffe-cost-2026-2027), then send us your drawings and destination port. Include the project type, room count and any consultant specification, so we can quote against the right finishes. To discuss a UAE or Saudi project directly, WhatsApp +233 59 247 0446.
 
-**Internal links:** [/solutions/hotels](/solutions/hotels) · [/products](/products) · [/source-from-china](/source-from-china)
+**Internal links:** [/solutions/hotels](/solutions/hotels) · [/guides/australia-middle-east-hotel-ffe-cost-2026-2027](/guides/australia-middle-east-hotel-ffe-cost-2026-2027) · [/source-from-china](/source-from-china)
 
 **Image suggestions:**
 - middle-east-large-format-tiles.webp — Large-format marble-look porcelain tiles checked in Foshan for a UAE project

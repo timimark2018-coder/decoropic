@@ -4,10 +4,17 @@ title: "Import Building Materials from China to West Africa"
 description: "Import building materials from China to West Africa: tiles, furniture, sanitaryware, lighting and doors, consolidated in Foshan and shipped to your port."
 h1: "Import Building Materials from China to West Africa"
 primary_keyword: "import building materials from China to West Africa"
-lastmod: "2026-10-24"
+lastmod: "2026-12-02"
 ---
 
 If you plan to import building materials from China to West Africa, Decoropic can buy, check and ship the whole package for you. We are the brand of Foshan Home Style Import & Export Co., Ltd., founded in Foshan in 2011, and we run a staffed office in Accra. Ghana is our regional base, so we understand West African site conditions, port routines and project timing. For Nigeria, Côte d'Ivoire, Togo, Senegal, Sierra Leone and Liberia, we work from your drawings, consolidate in Foshan and ship to your port.
+
+## Key takeaways
+
+- **Regional West Africa ports:** Typical South China sea transit runs **35–38 days** to Lagos (Apapa/Tin Can), **30–45 days** to Lomé and Dakar, and **~45 days** to Abidjan.
+- **Paperwork varies by country:** Nigeria requires Form M, SONCAP and PAAR; Côte d'Ivoire requires FDI, BSC and VoC; Togo requires BESC — prepare documents before loading.
+- **Zero MOQ consolidation:** Mix porcelain tiles, kitchens, wardrobes, doors, sanitaryware, lighting and hotel FF&E in one Foshan 40HQ container with dated QC photos.
+- **Order-to-port timeline:** Plan **9–13 weeks** from drawing approval to West African port arrival (full on-site turnkey installation is available in Ghana; remote video support across the region).
 
 ## Ports and transit
 
@@ -66,13 +73,13 @@ Yes. Tiles, doors, sanitaryware, furniture and lighting are consolidated at our 
 T/T or L/C.
 
 **What lead time should I plan for?**
-Confirmed with your quote — talk to our team on WhatsApp +233 59 247 0446.
+Plan for **9–13 weeks** from approved drawings to West African port arrival (3–5 weeks production and Foshan QC, 30–45 days sea transit depending on port). Exact timing is confirmed with your quote — talk to our team on WhatsApp +233 59 247 0446.
 
 ## Get a quote
 
-Use the [estimator](/estimator) to get a first budget, then send us your drawings and destination port. For questions on any West African project, WhatsApp our Accra office at +233 59 247 0446.
+Use the [estimator](/estimator) or review our [2026–2027 Lagos Villa & Hotel FF&E Budget Guide](/guides/lagos-villa-hotel-ffe-budget-2026-2027), then send us your drawings and destination port. For questions on any West African project, WhatsApp our Accra office at +233 59 247 0446.
 
-**Internal links:** [/markets/ghana](/markets/ghana) · [/solutions/apartments](/solutions/apartments) · [/source-from-china](/source-from-china)
+**Internal links:** [/markets/ghana](/markets/ghana) · [/guides/lagos-villa-hotel-ffe-budget-2026-2027](/guides/lagos-villa-hotel-ffe-budget-2026-2027) · [/source-from-china](/source-from-china)
 
 **Image suggestions:**
 - west-africa-container-loading-foshan.webp — Mixed building materials loaded into a container in Foshan for a West African port
