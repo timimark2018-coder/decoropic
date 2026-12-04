@@ -7,14 +7,9 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: [
-          "/admin",
-          "/api",
-          "/_next",
-          "/*?*utm_*",
-          "/*?*fbclid=",
-          "/*?*gclid="
-        ]
+        // Public pages need Next.js assets for rendering. Tracking URLs also
+        // need to be crawlable for crawlers to read the clean canonical URL.
+        disallow: ["/admin", "/api"]
       },
       {
         userAgent: "DotBot",

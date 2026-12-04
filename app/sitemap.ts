@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { solutionsContent } from "@/content/solutions";
 import { siteConfig } from "@/lib/utils/constants";
 import { getAllPosts } from "@/lib/blog/getPosts";
 import { getAllGuides } from "@/lib/guides/getGuides";
@@ -65,6 +66,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }> = [
     { path: "", changeFrequency: "weekly", priority: 1.0 },
     { path: "/solutions", changeFrequency: "monthly", priority: 0.9 },
+    ...solutionsContent.spaces.map(({ slug }) => ({
+      path: `/solutions/${slug}`,
+      changeFrequency: "monthly" as const,
+      priority: 0.7
+    })),
     { path: "/solutions/villas", changeFrequency: "monthly", priority: 0.85 },
     { path: "/solutions/hotels", changeFrequency: "monthly", priority: 0.85 },
     { path: "/markets", changeFrequency: "monthly", priority: 0.9 },
