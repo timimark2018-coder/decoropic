@@ -106,9 +106,11 @@ export default async function SourceFromChinaHub() {
         body: "26 years in cross-border trade and 200+ delivered projects stand behind every package we export — real hotels, villas and apartments furnished with materials we sourced, inspected and shipped.",
         links: [{ label: "See our completed projects", href: "/projects" }]
       }}
-      relatedTitle="Explore by category"
+      relatedTitle="Explore by category & tools"
       related={[
         { label: "Southeast Asia projects", href: "/source-from-china/southeast-asia" },
+        { label: "Australia projects (ChAFTA 0% duty)", href: "/markets/australia" },
+        { label: "Global Container & Port Calculator", href: "/tools/container-calculator" },
         { label: "Building Materials", href: "/source-from-china/building-materials" },
         { label: "Hotel FF&E", href: "/source-from-china/hotel-ff-e" },
         { label: "Furniture", href: "/source-from-china/furniture" },
@@ -123,7 +125,9 @@ export default async function SourceFromChinaHub() {
       }}
       guidesTitle="In-depth guides"
       guides={[
+        { label: "Southeast Asia hotel & condo FF&E cost 2026–2027", href: "/guides/southeast-asia-hotel-condo-ffe-cost-2026-2027" },
         { label: "China to Southeast Asia procurement checklist", href: "/guides/china-to-southeast-asia-project-materials" },
+        { label: "Australia & GCC hotel FF&E cost 2026–2027", href: "/guides/australia-middle-east-hotel-ffe-cost-2026-2027" },
         { label: "How to source hotel FF&E from China", href: "/guides/how-to-source-hotel-ffe-from-china" },
         { label: "China → Middle East sourcing", href: "/guides/china-to-middle-east-materials-sourcing" },
         { label: "China → Australia (ChAFTA)", href: "/guides/china-to-australia-project-materials-chafta" },

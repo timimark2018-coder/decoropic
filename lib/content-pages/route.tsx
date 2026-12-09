@@ -30,6 +30,20 @@ const GHANA_GUIDE_SLUGS = [
   "managing-a-renovation-remotely-ghana"
 ];
 
+const SEA_GUIDE_SLUGS = [
+  "southeast-asia-hotel-condo-ffe-cost-2026-2027",
+  "china-to-southeast-asia-project-materials",
+  "hotel-ffe-rfq-template-southeast-asia",
+  "villa-apartment-fit-out-materials-from-china"
+];
+
+const AUSTRALIA_GUIDE_SLUGS = [
+  "australia-middle-east-hotel-ffe-cost-2026-2027",
+  "china-to-australia-project-materials-chafta",
+  "villa-apartment-fit-out-materials-from-china",
+  "china-export-qc-consolidation-checklist"
+];
+
 const MARKET_GUIDES: Record<string, {
   pick: (g: GuideFrontmatter) => boolean;
   order?: string[];
@@ -50,6 +64,28 @@ const MARKET_GUIDES: Record<string, {
       heading: {
         en: "Importing into Nigeria, Côte d'Ivoire and Togo",
         zh: "进口到尼日利亚、科特迪瓦与多哥"
+      }
+    }
+  },
+  "southeast-asia": {
+    pick: (g) => SEA_GUIDE_SLUGS.includes(g.slug),
+    order: SEA_GUIDE_SLUGS,
+    copy: {
+      eyebrow: { en: "Guides for Southeast Asia", zh: "东南亚采购指南" },
+      heading: {
+        en: "2026–2027 hotel & condo budgets, RFQ templates and port checklists",
+        zh: "2026–2027 酒店与公寓预算、询价模板及港口核对清单"
+      }
+    }
+  },
+  australia: {
+    pick: (g) => AUSTRALIA_GUIDE_SLUGS.includes(g.slug),
+    order: AUSTRALIA_GUIDE_SLUGS,
+    copy: {
+      eyebrow: { en: "Guides for Australia", zh: "澳大利亚采购指南" },
+      heading: {
+        en: "ChAFTA 0% duty rules, 2026–2027 FF&E budgets and compliance checks",
+        zh: "ChAFTA 零关税规则、2026–2027 FF&E 预算与合规核对"
       }
     }
   }
@@ -135,12 +171,14 @@ export async function contentMetadata(group: ContentGroup, slug: string): Promis
   const page = getContentPage(group, slug);
   if (!page) return {};
   const locale = await getLocale();
+  const hero = HERO_IMAGES[`${group}/${slug}`];
 
   return buildMetadata({
     title: page.title,
     description: page.description,
     path: page.url,
-    locale
+    locale,
+    ...(hero ? { ogImage: { url: hero.src, alt: hero.alt } } : {})
   });
 }
 

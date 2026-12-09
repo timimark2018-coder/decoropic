@@ -16,17 +16,16 @@ const description = "Source hotel FF&E, tiles and interior packages from China f
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
-  const base = buildMetadata({ title, description, path: sourcePage, locale });
-  // 只换掉分享图;canonical 与 hreflang 交给 buildMetadata(之前这里手写 alternates，
-  // 把 hreflang 整个清空了，中文版 canonical 也被写死成英文版)
-  return {
-    ...base,
-    openGraph: {
-      ...base.openGraph,
-      images: [{ url: "https://www.decoropic.com/images/products/furniture.jpg", alt: "Furniture available through Decoropic's China sourcing service" }]
-    },
-    twitter: { ...base.twitter, images: ["https://www.decoropic.com/images/products/furniture.jpg"] }
-  };
+  return buildMetadata({
+    title,
+    description,
+    path: sourcePage,
+    locale,
+    ogImage: {
+      url: "/images/products/furniture.jpg",
+      alt: "Furniture available through Decoropic's China sourcing service"
+    }
+  });
 }
 
 const packages = [
@@ -92,7 +91,11 @@ export default function SoutheastAsiaPage() {
           <h2>Plan around your destination</h2>
           <div className={styles.markets}>{markets.map((item) => <article key={item.title}><h3>{item.title}</h3><p>{item.body}</p></article>)}</div>
           <p className={styles.other}>Projects in Cambodia, Laos, Brunei, Myanmar or Timor-Leste? Send your scope and destination for an individual feasibility review. Availability and shipping arrangements are confirmed per project.</p>
-          <Link href="/guides/china-to-southeast-asia-project-materials">Read the Southeast Asia procurement checklist <ArrowRight size={16} /></Link>
+          <div className="flex flex-wrap gap-x-8 gap-y-3">
+            <Link href="/guides/southeast-asia-hotel-condo-ffe-cost-2026-2027">2026–2027 Southeast Asia hotel &amp; condo FF&amp;E cost guide <ArrowRight size={16} /></Link>
+            <Link href="/guides/china-to-southeast-asia-project-materials">Read the Southeast Asia procurement checklist <ArrowRight size={16} /></Link>
+            <Link href="/markets/southeast-asia">Southeast Asia ports &amp; transit hub <ArrowRight size={16} /></Link>
+          </div>
         </div>
       </section>
       <section className={styles.section}>
@@ -104,6 +107,7 @@ export default function SoutheastAsiaPage() {
             <li><h3>03 / Inspect and consolidate</h3><p>Check goods against the agreed specification and prepare an itemised packing and shipment plan.</p></li>
             <li><h3>04 / Export and receive</h3><p>Agree the export terms. Your importer and contractor coordinate clearance, delivery and installation locally.</p></li>
           </ol>
+          <div className={styles.proof}><h3>Estimate container volume &amp; Asia-Pacific transit</h3><p>Check 20GP vs 40HQ container capacity and typical South China sea transit times for Singapore, Thailand, Vietnam and neighbouring Asia-Pacific gateways including Australia (ChAFTA 0% duty).</p><div className="flex flex-wrap gap-x-8 gap-y-3"><Link href="/tools/container-calculator">Global Container &amp; Port Transit Calculator <ArrowRight size={16} /></Link><Link href="/markets/australia">Australia ChAFTA sourcing hub <ArrowRight size={16} /></Link></div></div>
           <div className={styles.proof}><h3>Experience you can inspect</h3><p>Our published hotel projects are in Ghana. Review the Kumasi hotel case to see how design, multiple material categories and shipments were coordinated.</p><Link href="/projects/hotels/kumasi-boutique-hotel">View the Ghana hotel case <ArrowRight size={16} /></Link></div>
           <div className={styles.proof}><h3>Request comparable hotel quotations</h3><p>Organise room quantities, item specifications, sample approvals and quote exclusions before asking suppliers to price your package.</p><Link href="/guides/hotel-ffe-rfq-template-southeast-asia">Use the hotel FF&amp;E RFQ template <ArrowRight size={16} /></Link></div>
         </div>

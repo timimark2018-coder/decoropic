@@ -4,6 +4,11 @@ import { siteConfig } from "@/lib/utils/constants";
 import { isZhTranslated } from "@/lib/seo/zh-translated";
 import { frHreflangCluster } from "@/lib/seo/fr-pages";
 
+type MetadataOgImage = {
+  url: string;
+  alt?: string;
+};
+
 type MetadataInput = {
   title?: string | LocalizedText;
   description: string | LocalizedText;
@@ -12,7 +17,15 @@ type MetadataInput = {
   // 它们的中文版 canonical 全都指向英文版，和 hreflang 自相矛盾。
   locale: Locale;
   titleTemplate?: string;
+  ogImage?: MetadataOgImage;
 };
+
+function inferOgImageMimeType(url: string): "image/webp" | "image/png" | "image/jpeg" {
+  const cleanPath = url.split(/[?#]/)[0].toLowerCase();
+  if (cleanPath.endsWith(".webp")) return "image/webp";
+  if (cleanPath.endsWith(".png")) return "image/png";
+  return "image/jpeg";
+}
 
 function pickLocalizedCopy(value: string | LocalizedText, locale: Locale) {
   return typeof value === "string" ? value : value[locale] || value.en;
@@ -23,7 +36,8 @@ export function buildMetadata({
   description,
   path = "/",
   locale,
-  titleTemplate
+  titleTemplate,
+  ogImage
 }: MetadataInput): Metadata {
   const baseUrl = siteConfig.siteUrl;
   // path 一律是英文版路径；中文版是它前面加 /zh。
@@ -40,7 +54,14 @@ export function buildMetadata({
     ...(zhOpen ? { en: enUrl, zh: zhUrl, "x-default": enUrl } : {}),
     ...(frCluster ?? {})
   };
-  const ogImageUrl = `${baseUrl}/og/default.jpg`;
+  const rawOgUrl = ogImage?.url ?? "/og/default.jpg";
+  const ogImageUrl =
+    rawOgUrl.startsWith("http://") || rawOgUrl.startsWith("https://")
+      ? rawOgUrl
+      : `${baseUrl}${rawOgUrl.startsWith("/") ? rawOgUrl : `/${rawOgUrl}`}`;
+  const ogImageAlt =
+    ogImage?.alt ?? "Decoropic — one-stop building materials and interior sourcing from China";
+  const ogImageType = inferOgImageMimeType(ogImageUrl);
   const googleVerification = process.env.GOOGLE_SITE_VERIFICATION;
   // Meta Business Suite → Brand Safety → Domains → "Meta-tag verification"
   const facebookDomainVerification = process.env.FACEBOOK_DOMAIN_VERIFICATION;
@@ -102,8 +123,8 @@ export function buildMetadata({
           url: ogImageUrl,
           width: 1200,
           height: 630,
-          alt: "Decoropic — one-stop building materials and interior sourcing from China",
-          type: "image/jpeg"
+          alt: ogImageAlt,
+          type: ogImageType
         }
       ]
     },
