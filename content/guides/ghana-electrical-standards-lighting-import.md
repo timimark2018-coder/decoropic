@@ -5,7 +5,7 @@ slug: "ghana-electrical-standards-lighting-import"
 targetKeyword: "lighting import Ghana standards"
 category: "Ghana guides"
 order: 27
-lastmod: "2026-11-24"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Ghana's domestic power runs on 230V / 50Hz with Type G (BS 1363 three-pin) sockets — specify all imported lighting, drivers and switches to match."
   - "Cheap LED drivers fail early in Ghana's heat and voltage fluctuations; choose wide-voltage, high-power-factor drivers and keep spare units on hand."
@@ -112,6 +112,6 @@ Conformity evidence is expected for electrical products; confirm the current req
 Most often a driver overheating in the ceiling void or failing on voltage spikes. Replaceable, wide-range drivers fix both.
 
 ## Next step
-Include lighting in your package at /estimator, or send your lighting schedule and plan by WhatsApp to +233 59 247 0446. Contact details at /contact.
+Include lighting in your package at [/estimator](/estimator), or send your lighting schedule and plan by WhatsApp to +233 59 247 0446. Contact details at [/contact](/contact).
 
 Related: [Guest House Renovation in Ghana: Refresh in Phases](/guides/small-hotel-renovation-ghana-guesthouse) · [Shipping Container for House Materials to Ghana: 40HQ](/guides/container-consolidation-house-finishing-ghana) · [Hotel FF&E](/solutions/hotels)

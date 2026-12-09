@@ -4,7 +4,7 @@ description: "Gulf ports and routing, the Chinese New Year trap that slips fit-o
 slug: "china-to-middle-east-materials-sourcing"
 targetKeyword: "sourcing building materials from China to the Middle East"
 order: 2
-lastmod: "2026-11-26"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Fast-moving UAE, Saudi Arabia and GCC hotel and residential projects save significant cost and coordination time by consolidating FF&E and finishes in Foshan."
   - "Low GCC customs duties and frequent South China–Jebel Ali/Dammam sailings make multi-category 40HQ container sourcing highly competitive."
@@ -82,7 +82,7 @@ Third-party inspection runs **$200–400 per inspector-day**. Book it in-line wh
 ---
 
 **Building in the Gulf?** Send your project brief and we'll prepare a material package proposal.
-👉 [Request a project material proposal](/contact) · WhatsApp **+86 133 9224 7649**
+👉 [Request a project material proposal](/contact) · [WhatsApp +233 59 247 0446](https://wa.me/233592470446)
 
 *Scope note: remote design/selection and complete material supply exported from China. Local import, customs clearance and installation are the buyer's own; full turnkey is available in Ghana only. Duty/VAT figures are reported estimates — verify current rates for your HS code before ordering.*
 

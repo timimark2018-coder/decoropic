@@ -1,10 +1,10 @@
 ---
 url: /solutions/hotels
-title: "Turnkey Hotel Packages with Design | Hotel FF&E China"
-description: "Turnkey hotel packages with design + sourcing + shipping + installation: guestroom FF&E, lighting, bathrooms and finishes from China, with an Accra office."
+title: "Turnkey Hotel Packages with Design ($4.5k–$22k/Key FF&E)"
+description: "Design + full hotel FF&E packages from 1,000+ Foshan factories ($4.5k–$22k/key): guestrooms, lobbies, tiles & sanitaryware. Turnkey in Ghana; worldwide export."
 h1: "Turnkey Hotel Packages with Design — FF&E from China"
 primary_keyword: "hotel FF&E supplier China"
-lastmod: "2026-11-23"
+lastmod: "2026-12-09"
 ---
 
 Decoropic delivers turnkey hotel packages with design: we design the rooms, source FF&E, finishes and sanitaryware in Foshan, ship to your port and supervise installation in Ghana.
@@ -53,7 +53,7 @@ Working with a hotel FF&E supplier in China makes sense when you want guestrooms
 
 ## Recent project
 
-[See delivered projects](/projects) →
+Explore our 2026 hospitality case studies: [Accra 24-Key Boutique Hotel FF&E](/projects/09-accra-24-key-hotel-ffe) · [Accra Hotel Lobby & All-Day Restaurant](/projects/11-accra-hotel-lobby-restaurant) · [All delivered projects](/projects) →
 
 ## FAQ
 
@@ -76,7 +76,7 @@ Yes. We serve hotel projects worldwide. Outside Ghana, the consolidated shipment
 
 [Send your project brief](/contact?type=commercial), or send your room schedule and drawings on WhatsApp to +233 59 247 0446. We will reply with an FF&E schedule and tiered pricing.
 
-**Internal links:** [Contact](/contact) · [Products](/products) · [Local services](/local-services) · [Markets we ship to](/markets) · [Southeast Asia market guide](/markets/southeast-asia) · [Caribbean and Latin America market guide](/markets/caribbean-latin-america)
+**Internal links:** [Hotel FF&E room-by-room checklist](/guides/hotel-ffe-checklist) · [Global Container & Port Calculator](/tools/container-calculator) · [Southeast Asia Hotel FF&E Cost 2026–2027](/guides/southeast-asia-hotel-condo-ffe-cost-2026-2027) · [Australia & GCC Hotel FF&E Cost 2026–2027](/guides/australia-middle-east-hotel-ffe-cost-2026-2027) · [Lagos Villa & Hotel FF&E Budget](/guides/lagos-villa-hotel-ffe-budget-2026-2027) · [Markets we ship to](/markets)
 
 **Image suggestions:**
 - hotel-guestroom-casegoods-china.webp — Hotel guestroom with bed, headboard, desk and wardrobe supplied by a China FF&E supplier

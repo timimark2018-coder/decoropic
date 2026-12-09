@@ -5,7 +5,7 @@ slug: "cost-to-finish-4-bedroom-villa-accra"
 targetKeyword: "cost to finish a 4 bedroom house in Ghana"
 category: "Ghana guides"
 order: 10
-lastmod: "2026-11-23"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Finishing a 4-bedroom house in Ghana starts once the shell is weather-tight (roof on, external render, slabs cured, first-fix MEP in) and stacks 8–9 independent category budgets."
   - "Kitchens, bathrooms, doors/windows, wardrobes and tiles carry the largest spend variance — lock specifications by tier (Functional, Mid-Range, Premium) before ordering."
@@ -37,7 +37,7 @@ Finishing does not include structural work, septic or soakaway, external paving,
 
 ## The nine categories and their typical share of the budget
 
-The table below shows where money tends to go. The shares are indicative ranges for a conventional 4 bedroom house with all bedrooms en suite; the exact split for your project depends on tier and design. Absolute values are not given here because they change with exchange rate, freight and specification. Use the /estimator to generate a figure for your floor area and tier.
+The table below shows where money tends to go. The shares are indicative ranges for a conventional 4 bedroom house with all bedrooms en suite; the exact split for your project depends on tier and design. Absolute values are not given here because they change with exchange rate, freight and specification. Use the [/estimator](/estimator) to generate a figure for your floor area and tier.
 
 | Category | Main cost drivers |
 | --- | --- |
@@ -96,7 +96,7 @@ Most overruns come from items that were never in the first estimate.
 1. Fix the floor plan and count the openings: rooms, doors, windows, bathrooms, kitchen run length in metres.
 2. Pick a tier for each category, not one tier for the whole house.
 3. Decide what will be bought locally and what will be imported, using the table above.
-4. Run the numbers through the /estimator to get a category-by-category figure for your floor area.
+4. Run the numbers through the [/estimator](/estimator) to get a category-by-category figure for your floor area.
 5. Add freight, clearance, installation labour and a contingency of at least 10 percent as separate lines.
 
 ## Where Decoropic fits
@@ -119,6 +119,6 @@ Only if you add it. Material quotations, including Decoropic's, are for goods. I
 
 ## Next step
 
-Run your floor plan through the villa and apartment estimator at /estimator to see a category-by-category budget at each tier. If you would rather talk it through first, message the Accra office on WhatsApp at +233 59 247 0446.
+Run your floor plan through the villa and apartment estimator at [/estimator](/estimator) to see a category-by-category budget at each tier. If you would rather talk it through first, message the Accra office on WhatsApp at +233 59 247 0446.
 
 Related: [Budget estimator](/estimator) · [Villa packages](/solutions/villas) · [Ghana market](/markets/ghana)

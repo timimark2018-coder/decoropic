@@ -4,7 +4,7 @@ description: "What's reported for EU anti-dumping and US Section 301, why the sa
 slug: "china-materials-tariffs-eu-us-how-to-verify"
 targetKeyword: "China building materials tariffs EU US how to verify"
 order: 5
-lastmod: "2026-11-26"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Import duties on Chinese building materials vary sharply by destination and HS code: EU and US can apply high anti-dumping or Section 301 tariffs on tiles and aluminium."
   - "Australia (under ChAFTA), the Middle East (GCC) and much of Africa apply low or zero customs duty on most interior finishing categories."
@@ -117,7 +117,7 @@ Consolidating several factories into one shipment removes **$1,500–3,000** of 
 ---
 
 **Not sure how duties affect your project?** We can point you to the tariff-friendly markets we serve and prepare a material package proposal for your destination.
-👉 [Talk to us](/contact) · WhatsApp **+86 133 9224 7649**
+👉 [Talk to us](/contact) · [WhatsApp +233 59 247 0446](https://wa.me/233592470446)
 
 *Scope note: figures here are reported estimates only and change over time — verify current rates for your HS code with official sources and a licensed customs broker before ordering. Decoropic provides design/selection and material supply exported from China; import, customs clearance and installation are the buyer's own (full turnkey in Ghana only), and we do not act as a customs agent.*
 

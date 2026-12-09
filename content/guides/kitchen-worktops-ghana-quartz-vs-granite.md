@@ -5,7 +5,7 @@ slug: "kitchen-worktops-ghana-quartz-vs-granite"
 targetKeyword: "kitchen worktop Ghana"
 category: "Ghana guides"
 order: 25
-lastmod: "2026-11-24"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Ghanaian cooking puts worktops through heavy heat, palm oil and tomato stains — choose sintered stone or dark granite for hot pots, or engineered quartz with trivets."
   - "Pre-cut worktops shipped with Foshan kitchen cabinets save installation time, provided sink and hob models are locked before production."
@@ -90,7 +90,7 @@ Many Ghanaian houses have a back kitchen for heavy cooking. There is no need to 
 
 ## Where Decoropic fits
 
-Decoropic supplies custom kitchens to Ghana with quartz or sintered-stone worktops pre-cut to the cabinet drawings, crated and shipped in the same container as the cabinets, doors and sanitaryware. For projects choosing granite, our drawings are issued to the local fabricator for templating after cabinet installation, and our Accra supervisor checks the cabinets are level before the template is taken. Worktop options are offered across our Functional, Mid-Range and Premium tiers. Start with /guides/import-kitchen-cabinets-china-to-ghana for the cabinet side.
+Decoropic supplies custom kitchens to Ghana with quartz or sintered-stone worktops pre-cut to the cabinet drawings, crated and shipped in the same container as the cabinets, doors and sanitaryware. For projects choosing granite, our drawings are issued to the local fabricator for templating after cabinet installation, and our Accra supervisor checks the cabinets are level before the template is taken. Worktop options are offered across our Functional, Mid-Range and Premium tiers. Start with [/guides/import-kitchen-cabinets-china-to-ghana](/guides/import-kitchen-cabinets-china-to-ghana) for the cabinet side.
 
 ## FAQ
 
@@ -107,6 +107,6 @@ Quartz or a good laminate on MR board for the Functional tier; quartz or sintere
 Common choices are 20 mm for quartz and granite with a built-up edge, and 12 mm for sintered stone. The thicknesses we supply are confirmed on your quote.
 
 ## Next step
-Use /estimator to price a kitchen package with your choice of worktop, or send your kitchen plan by WhatsApp to +233 59 247 0446. Office visits via /contact.
+Use [/estimator](/estimator) to price a kitchen package with your choice of worktop, or send your kitchen plan by WhatsApp to +233 59 247 0446. Office visits via [/contact](/contact).
 
 Related: [Import Kitchen Cabinets from China to Ghana: Full Process](/guides/import-kitchen-cabinets-china-to-ghana) · [Apartment packages](/solutions/apartments) · [Budget estimator](/estimator)

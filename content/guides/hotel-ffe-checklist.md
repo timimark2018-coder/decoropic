@@ -1,25 +1,27 @@
 ---
-title: "Hotel FF&E Checklist: Room-by-Room List"
-description: "A room-by-room list of FF&E items for hotels in Ghana, split from OS&E, with the specs to decide for each item and notes on four-star guest room standards."
+title: "Hotel FF&E Checklist (2026–2027): Room-by-Room BOQ & Budget"
+description: "Complete 2026–2027 hotel FF&E vs OS&E room-by-room checklist: guestroom, bathroom, lobby & restaurant specs, $4.5k–$22k/key Foshan FOB budgets & 40HQ guide."
 slug: "hotel-ffe-checklist"
 targetKeyword: "list of FF&E items for hotels"
 category: "Ghana guides"
 order: 51
-lastmod: "2026-11-23"
+lastmod: "2026-12-09"
 keyTakeaways:
-  - "Separate FF&E (capital, long-life items like beds, casegoods, vanities, lighting, curtains) from OS&E (operating items like linen, towels and glassware) before budgeting."
-  - "Ghana's four-star accommodation rules (L.I. 2239) specify room items including a writing desk, armchairs, luggage rack, wardrobe, minibar, remote AC, TV and telephone."
-  - "Lock one finish schedule across guestrooms, bathrooms, corridors, lobby and restaurant — and order spare hinges, handles, fabric and ~5% extra tiles."
-  - "Mixed hotel FF&E categories can be QC-checked and consolidated room-by-room in one Foshan warehouse shipment with no minimum order."
+  - "Separate FF&E (capital items: beds, casegoods, vanities, lighting, curtains, porcelain tiles) from OS&E (operating supplies: linen, towels, kettles, glassware) before issuing supplier RFQs."
+  - "2026–2027 Foshan factory-direct FF&E planning ranges run $4,500–$7,500/key (3-star Functional), $7,500–$12,000/key (4-star Mid-Range) and $12,000–$22,000+/key (5-star Bespoke)."
+  - "Lock one master finish schedule across guestrooms, bathrooms, corridors, lobby and restaurant — ordering single-batch tiles (+5% attic stock) and spare hardware/LED drivers."
+  - "Mixed hotel FF&E categories consolidate room-by-room into phased 40HQ containers in Foshan for worldwide export (with full turnkey installation available in Ghana)."
 ---
 
-# Hotel FF&E Checklist: A Room-by-Room List of Items
+# Hotel FF&E Checklist (2026–2027): Complete Room-by-Room Item List & Spec Matrix
 
-A complete list of FF&E items for hotels saves money twice: once when you budget, because nothing is forgotten, and again on site, because nothing arrives late. This checklist works room by room, separates FF&E (furniture, fixtures and equipment) from OS&E (operating supplies and equipment), and notes the specifications you need to decide for each item. It is written for owners and developers in Ghana, with notes on the guest room items set out in the national accommodation standards.
+A complete list of FF&E items for hotels saves money twice: once when you budget, because nothing is forgotten between architectural finishes and loose furniture, and again on site, because nothing arrives out of sequence. This room-by-room checklist separates **FF&E** (furniture, fixtures and equipment) from **OS&E** (operating supplies and equipment), sets out the technical specifications to lock before paying factory deposits, and applies to 3- to 5-star hotel builds and refurbishments worldwide — with regional notes on four-star statutory room standards (such as Ghana L.I. 2239) and container consolidation from Foshan, China.
 
-![Hotel guest room FF&E including bed, armchairs and luggage rack in Ghana](/projects/08-tamale-hotel-room-renovation/bedroom-entry.webp)
+**Planning container loads or regional per-key budgets?** Estimate 20GP/40HQ volume with our [Global Container & Port Transit Calculator](/tools/container-calculator), or check regional FOB benchmarks in our [Southeast Asia 2026–2027 Hotel & Condo FF&E Cost Guide](/guides/southeast-asia-hotel-condo-ffe-cost-2026-2027) and [Australia & GCC Hotel FF&E Cost Guide](/guides/australia-middle-east-hotel-ffe-cost-2026-2027).
 
-*Design visualisation from our [Tamale hotel room renovation](/projects/08-tamale-hotel-room-renovation), 2026.*
+![Hotel guest room FF&E including bed, armchairs and luggage rack](/projects/08-tamale-hotel-room-renovation/bedroom-entry.webp)
+
+*Design visualisation from our [Tamale hotel room renovation](/projects/08-tamale-hotel-room-renovation) — also see our 2026 [Accra 24-key boutique hotel FF&E case](/projects/09-accra-24-key-hotel-ffe) and [hotel lobby & restaurant fit-out](/projects/11-accra-hotel-lobby-restaurant).*
 
 ## FF&E versus OS&E
 

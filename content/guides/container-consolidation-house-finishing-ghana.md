@@ -5,7 +5,7 @@ slug: "container-consolidation-house-finishing-ghana"
 targetKeyword: "shipping container house materials Ghana"
 category: "Ghana guides"
 order: 26
-lastmod: "2026-11-23"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "One 40HQ container (~76.4 m³ nominal) can carry the complete finishing package for a villa or multiple apartments — kitchens, wardrobes, doors, sanitaryware, lighting and furniture."
   - "Consolidating mixed categories at one Foshan warehouse cuts logistics overhead by combining into one bill of lading, one Tema clearance and one site delivery."
@@ -82,7 +82,7 @@ As a working guide, a single apartment's kitchen and wardrobes is usually LCL te
 - Certificates required for specific items at Ghanaian destination inspection where applicable (confirm current requirements with your clearing agent)
 - Loading photographs and the carton-by-room schedule for the site team
 
-The clearing process itself is covered in /guides/tema-port-clearing-building-materials.
+The clearing process itself is covered in [/guides/tema-port-clearing-building-materials](/guides/tema-port-clearing-building-materials).
 
 ## On arrival: unpacking and site storage
 
@@ -90,7 +90,7 @@ Book the delivery for a day when the site has labour and a dry, lockable store. 
 
 ## Where Decoropic fits
 
-Consolidation is the core of what Decoropic does for Ghana: we collect from the kitchen, wardrobe, door, sanitary, lighting and furniture factories, inspect, repack and load one container in reverse installation order, and ship to Tema, where our clearing partners handle release and our Accra office organises delivery and installation supervision. Mixed categories are consolidated with no minimum order, and payment is by T/T or L/C. The /estimator gives an indicative package size before any drawings are made.
+Consolidation is the core of what Decoropic does for Ghana: we collect from the kitchen, wardrobe, door, sanitary, lighting and furniture factories, inspect, repack and load one container in reverse installation order, and ship to Tema, where our clearing partners handle release and our Accra office organises delivery and installation supervision. Mixed categories are consolidated with no minimum order, and payment is by T/T or L/C. The [/estimator](/estimator) gives an indicative package size before any drawings are made.
 
 ## FAQ
 
@@ -107,6 +107,6 @@ Marine insurance covers transit damage when the goods were packed properly; repo
 Yes. Cartons are labelled by house and room, and the packing list separates them.
 
 ## Next step
-Size your container with /estimator, or send a room list by WhatsApp to +233 59 247 0446 and ask whether your project is LCL or FCL. Office details at /contact.
+Size your container with [/estimator](/estimator), or send a room list by WhatsApp to +233 59 247 0446 and ask whether your project is LCL or FCL. Office details at [/contact](/contact).
 
 Related: [Clearing Goods at Tema Port: Building Materials Guide](/guides/tema-port-clearing-building-materials) · [Import Kitchen Cabinets from China to Ghana: Full Process](/guides/import-kitchen-cabinets-china-to-ghana) · [Ghana market](/markets/ghana)

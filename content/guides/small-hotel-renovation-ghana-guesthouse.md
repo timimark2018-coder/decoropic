@@ -5,7 +5,7 @@ slug: "small-hotel-renovation-ghana-guesthouse"
 targetKeyword: "guest house renovation Ghana"
 category: "Ghana guides"
 order: 21
-lastmod: "2026-11-24"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Refresh a 10–40 room guest house in Ghana floor-by-floor or wing-by-wing so remaining rooms keep generating revenue throughout renovation."
   - "Build one repeatable room kit (casegoods, beds, lighting, bathroom fittings, curtains) and approve a single mock-up room before bulk ordering."
@@ -88,7 +88,7 @@ Renovated rooms fail quickly if housekeeping is not briefed. Before the first re
 
 ## Where Decoropic fits
 
-Decoropic supplies hotel room kits — joinery, doors, sanitaryware and hardware, lighting and furniture — as one consolidated shipment to Tema, with design support and installation supervision from our Accra office. Our 6-stage service runs from survey and sample room through production, shipping, clearing with our Tema partners, and on-site supervision. The Functional, Mid-Range and Premium tiers map to guest house, boutique and upper-mid hotel price points. Hotel projects are described at /solutions/hotels.
+Decoropic supplies hotel room kits — joinery, doors, sanitaryware and hardware, lighting and furniture — as one consolidated shipment to Tema, with design support and installation supervision from our Accra office. Our 6-stage service runs from survey and sample room through production, shipping, clearing with our Tema partners, and on-site supervision. The Functional, Mid-Range and Premium tiers map to guest house, boutique and upper-mid hotel price points. Hotel projects are described at [/solutions/hotels](/solutions/hotels).
 
 ## FAQ
 
@@ -105,6 +105,6 @@ For a repeat-room refresh, a good designer producing one room drawing set and a 
 Buying finishes phase by phase from different suppliers, so later rooms do not match earlier ones.
 
 ## Next step
-Get an indicative room-kit figure at /estimator, or send your room count, photographs and a floor plan by WhatsApp to +233 59 247 0446. For a site visit in Greater Accra, use /contact.
+Get an indicative room-kit figure at [/estimator](/estimator), or send your room count, photographs and a floor plan by WhatsApp to +233 59 247 0446. For a site visit in Greater Accra, use [/contact](/contact).
 
 Related: [Hotel FF&E](/solutions/hotels) · [Lighting Import Ghana: 230V, Type G and GSA Conformity](/guides/ghana-electrical-standards-lighting-import) · [Clearing Goods at Tema Port: Building Materials Guide](/guides/tema-port-clearing-building-materials)

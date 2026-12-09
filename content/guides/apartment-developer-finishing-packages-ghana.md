@@ -5,7 +5,7 @@ slug: "apartment-developer-finishing-packages-ghana"
 targetKeyword: "finishing materials for apartment developers Ghana"
 category: "Ghana guides"
 order: 17
-lastmod: "2026-11-24"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Standardise one repeatable finishing pack per apartment type (kitchen, bathrooms, doors, windows, tiles and lighting) so every unit in a 20–100 unit block matches."
   - "Consolidating repeatable packs in Foshan cuts per-unit material and logistics cost compared to buying small lots locally from multiple suppliers."
@@ -101,6 +101,6 @@ Keep attic stock of hardware and consumables, record every unit's installation s
 
 ## Next step
 
-Share the unit matrix and programme through /contact, or message the Accra office on WhatsApp at +233 59 247 0446 to arrange sample-unit measurement and a pack proposal per unit type.
+Share the unit matrix and programme through [/contact](/contact), or message the Accra office on WhatsApp at +233 59 247 0446 to arrange sample-unit measurement and a pack proposal per unit type.
 
 Related: [Apartment packages](/solutions/apartments) · [Product categories](/products) · [Contact](/contact)

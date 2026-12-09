@@ -6,7 +6,7 @@ targetKeyword: "matériaux de finition Abidjan"
 category: "West Africa guides"
 country: "Côte d'Ivoire"
 order: 44
-lastmod: "2026-11-26"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Multi-unit apartment blocks in Abidjan (10–100 units across Cocody, Marcory or Riviera) gain the biggest savings by ordering repeatable unit packs from Foshan."
   - "Standardise one specification per apartment type (kitchen, bathrooms, doors, tiles, lighting) and pack containers by floor so site crews install sequentially."
@@ -126,6 +126,6 @@ No. There is no minimum order; small developments ship LCL or in a single 20-foo
 
 ## Next step
 
-Send unit-type plans and unit count to [/contact](/contact) or WhatsApp +233 59 247 0446 for a per-unit package price and container plan.
+Send unit-type plans and unit count to [[/contact](/contact)](/contact) or WhatsApp +233 59 247 0446 for a per-unit package price and container plan.
 
 Related: [Apartment packages](/solutions/apartments) · [West Africa market](/markets/west-africa) · [Budget estimator](/estimator)

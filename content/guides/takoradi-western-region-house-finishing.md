@@ -5,7 +5,7 @@ slug: "takoradi-western-region-house-finishing"
 targetKeyword: "building materials Takoradi"
 category: "Ghana guides"
 order: 23
-lastmod: "2026-11-24"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Takoradi has its own seaport (~35–48 days from South China, often transshipped), but most mixed house loads clear faster via Tema with onward road haulage."
   - "Coastal Takoradi salt air corrodes standard hardware quickly — specify stainless or powder-coated aluminium railings, marine-grade hinges and solid brass sanitaryware."
@@ -81,7 +81,7 @@ The city has builders' merchants for cement, blocks, roofing, basic plumbing and
 
 ## Where Decoropic fits
 
-Decoropic supplies custom kitchens, wardrobes, doors and windows, sanitaryware and hardware, lighting and furniture to the Western Region as consolidated orders, with clearing through our Tema partners and onward road delivery. Direct shipment and clearing at Takoradi is available on request. Our Accra office organises measurement visits and stays for installation supervision. Coastal projects receive a salt-air specification review before quotation. See /solutions/apartments for corporate-let developments.
+Decoropic supplies custom kitchens, wardrobes, doors and windows, sanitaryware and hardware, lighting and furniture to the Western Region as consolidated orders, with clearing through our Tema partners and onward road delivery. Direct shipment and clearing at Takoradi is available on request. Our Accra office organises measurement visits and stays for installation supervision. Coastal projects receive a salt-air specification review before quotation. See [/solutions/apartments](/solutions/apartments) for corporate-let developments.
 
 ## FAQ
 
@@ -98,6 +98,6 @@ Yes, if the profiles and coatings are specified for marine exposure and stainles
 There is no fixed line; exposure depends on wind and shelter. As a rule, sites within sight of the sea or in the prevailing wind should be treated as coastal.
 
 ## Next step
-Use /estimator for an indicative package figure, or send plans and site photographs by WhatsApp to +233 59 247 0446 and ask for a Takoradi delivery comparison. Contact details at /contact.
+Use [/estimator](/estimator) for an indicative package figure, or send plans and site photographs by WhatsApp to +233 59 247 0446 and ask for a Takoradi delivery comparison. Contact details at [/contact](/contact).
 
 Related: [Aluminium Windows Ghana Price Guide: Spec and Import](/guides/aluminium-windows-doors-ghana-import-guide) · [Clearing Goods at Tema Port: Building Materials Guide](/guides/tema-port-clearing-building-materials) · [Apartment packages](/solutions/apartments)

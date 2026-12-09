@@ -5,7 +5,7 @@ slug: "aluminium-windows-doors-ghana-import-guide"
 targetKeyword: "aluminium windows Ghana price"
 category: "Ghana guides"
 order: 13
-lastmod: "2026-11-23"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Aluminium window and sliding door prices in Ghana are driven by profile series and wall thickness, glazing spec (single, double, tinted/Low-E), hardware grade and coastal finish — not colour alone."
   - "Imported factory systems offer tighter weather-sealing, smoother multi-point hardware and wider sliding spans (3 m+) compared to basic local fabrication."
@@ -109,6 +109,6 @@ Allow design and approval, production, about 30 days port-to-port sea transit fr
 
 ## Next step
 
-Price a full door and window package alongside the rest of your finishing at /estimator, or message the Accra office on WhatsApp at +233 59 247 0446 to book opening measurement.
+Price a full door and window package alongside the rest of your finishing at [/estimator](/estimator), or message the Accra office on WhatsApp at +233 59 247 0446 to book opening measurement.
 
 Related: [Product categories](/products) · [Villa packages](/solutions/villas) · [Source from China](/source-from-china)

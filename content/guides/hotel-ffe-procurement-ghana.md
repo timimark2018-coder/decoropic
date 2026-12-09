@@ -5,7 +5,7 @@ slug: "hotel-ffe-procurement-ghana"
 targetKeyword: "hotel FF&E procurement Ghana"
 category: "Ghana guides"
 order: 16
-lastmod: "2026-11-23"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Scope a 20 to 100 room hotel FF&E package directly from your room matrix and finish schedule so casegoods, seating, lighting, doors and bathroom fittings match across every room type."
   - "Always build and sign off one mock-up room before bulk production — catching a socket clash, finish tone or clearance issue on 1 room avoids repeating it across 50."
@@ -91,6 +91,6 @@ Fire-retardant specifications are a matter for the operator's brand standard and
 
 ## Next step
 
-Send the room matrix and target opening date through /contact, or message the Accra office on WhatsApp at +233 59 247 0446 to arrange a site visit and a mock-up room proposal.
+Send the room matrix and target opening date through [/contact](/contact), or message the Accra office on WhatsApp at +233 59 247 0446 to arrange a site visit and a mock-up room proposal.
 
 Related: [Hotel FF&E](/solutions/hotels) · [Product categories](/products) · [Contact](/contact)

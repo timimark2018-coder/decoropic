@@ -4,7 +4,7 @@ title: "Building Materials Supplier Ghana from China | Decoropic"
 description: "Tiles, furniture, sanitaryware, lighting, doors and windows from Foshan to Ghana, with an Accra office, Tema port clearing and on-site measurement and install."
 h1: "Building Materials Supplier for Ghana, Shipped from China"
 primary_keyword: "building materials supplier Ghana from China"
-lastmod: "2026-11-23"
+lastmod: "2026-12-09"
 ---
 
 As a building materials supplier, Ghana from China is the route we know best. Decoropic is the brand of Foshan Home Style Import & Export Co., Ltd., founded in 2011 in Foshan. Our founder has 26 years in the building-materials trade and more than 20 years working in Ghana. We buy in Foshan, check and consolidate the goods in our own warehouse, ship to Tema, and our staffed Accra office follows the job through to site: measurement before the order, clearing at Tema, and installation supervision after delivery.
@@ -60,7 +60,7 @@ Building from the UK, USA or elsewhere abroad? See [building and furnishing a ho
 
 ## Project reference
 
-[See delivered projects](/projects) →
+Explore our recent Accra & Ghana project case studies: [Accra 24-Key Boutique Hotel FF&E (2026)](/projects/09-accra-24-key-hotel-ffe) · [Accra Contemporary Pool Villa (2026)](/projects/10-accra-pool-villa-design) · [Accra Hotel Lobby & Restaurant (2026)](/projects/11-accra-hotel-lobby-restaurant) · [See all delivered projects](/projects) →
 
 ## FAQ
 
@@ -78,9 +78,9 @@ Plan for **8–12 weeks** from approved drawings to site delivery (3–5 weeks p
 
 ## Get a quote
 
-Send us your drawings or room list and use the [estimator](/estimator) for a first budget figure. To arrange a site visit in Accra or talk through a project, message us on WhatsApp at +233 59 247 0446. Our office is at 15 Bermudagrass St, Accra (GhanaPost GPS GE-310-2536).
+Send us your drawings or room list, run the [2026 Ghana Tema Duty & Container Calculator](/tools/tema-duty-calculator) to check ICUMS duties and 20GP/40HQ loading, or use the [budget estimator](/estimator) for a first whole-project figure. Also see our [2026 Ghana Villa Renovation Budget Breakdown](/blog/ghana-villa-renovation-budget-2026). To arrange a site visit in Accra or talk through a project, message us on WhatsApp at +233 59 247 0446. Our office is at 15 Bermudagrass St, Accra (GhanaPost GPS GE-310-2536).
 
-**Internal links:** [/local-services](/local-services) · [/solutions/villas](/solutions/villas) · [/source-from-china](/source-from-china)
+**Internal links:** [Tema Duty & Container Calculator](/tools/tema-duty-calculator) · [Tiles & Sanitary Ware Ghana](/products/tiles-sanitary-ware-ghana) · [Ghana Villa Budget 2026](/blog/ghana-villa-renovation-budget-2026) · [/local-services](/local-services) · [/solutions/villas](/solutions/villas) · [/source-from-china](/source-from-china)
 
 **Image suggestions:**
 - ghana-tema-container-delivery.webp — Decoropic container of building materials being delivered from Tema port

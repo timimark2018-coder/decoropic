@@ -4,7 +4,7 @@ description: "Where the ChAFTA advantage really lands, the origin paperwork that
 slug: "china-to-australia-project-materials-chafta"
 targetKeyword: "importing project materials from China to Australia ChAFTA"
 order: 3
-lastmod: "2026-11-26"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Under the China–Australia Free Trade Agreement (ChAFTA), qualifying Chinese-origin interior materials and FF&E enter Australia at preferential or zero customs duty."
   - "Claiming ChAFTA requires a valid Certificate of Origin and consistent commercial invoice, packing list and bill of lading prepared before shipment."
@@ -83,7 +83,7 @@ For tile specifically, budget a **5–8% breakage and cutting allowance**, and i
 ---
 
 **Developing in Australia?** Send your project brief and we'll prepare a material package proposal.
-👉 [Request a project material proposal](/contact) · WhatsApp **+86 133 9224 7649**
+👉 [Request a project material proposal](/contact) · [WhatsApp +233 59 247 0446](https://wa.me/233592470446)
 
 *Scope note: remote design/selection and complete material supply exported from China. Local import, customs clearance, certification and installation are the buyer's own; full turnkey is available in Ghana only. ChAFTA duty and compliance figures are reported estimates — verify current rates and requirements before ordering.*
 

@@ -5,7 +5,7 @@ slug: "lighting-design-ghana-villa"
 targetKeyword: "lighting for houses in Ghana"
 category: "Ghana guides"
 order: 19
-lastmod: "2026-11-24"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Plan every Ghana villa room in three layers — ambient (ceiling/cove), task (kitchen worktops, vanities, desks) and accent (wall washers, pendants) — to eliminate glare on glossy tiles."
   - "Match colour temperature to function: warm 2700K–3000K for living areas and bedrooms, neutral 4000K for kitchens, dressing rooms and utility zones."
@@ -111,6 +111,6 @@ Garden and path lighting on a 12 or 24 V system is safer and makes future change
 
 ## Next step
 
-Include lighting in the whole-house budget at /estimator, or message the Accra office on WhatsApp at +233 59 247 0446 to have a lighting layout prepared alongside the rest of the finishing design.
+Include lighting in the whole-house budget at [/estimator](/estimator), or message the Accra office on WhatsApp at +233 59 247 0446 to have a lighting layout prepared alongside the rest of the finishing design.
 
 Related: [Product categories](/products) · [Villa packages](/solutions/villas) · [Budget estimator](/estimator)

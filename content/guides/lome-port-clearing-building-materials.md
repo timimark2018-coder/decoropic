@@ -6,7 +6,7 @@ targetKeyword: "Lomé port clearing"
 category: "West Africa guides"
 country: "Togo"
 order: 47
-lastmod: "2026-11-26"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Most Lomé port clearing delays stem from late or mismatched Chinese export documents — not customs itself."
   - "Provide your clearing agent with consistent commercial invoice, itemised packing list, bill of lading, Certificate of Origin and validated BESC before vessel arrival."
@@ -113,6 +113,6 @@ We can introduce forwarders with Lomé experience; the clearing contract is betw
 
 ## Next step
 
-Planning a shipment to Lomé? Contact [/contact](/contact) or WhatsApp +233 59 247 0446 and we will send a sample document pack your clearing agent can review in advance.
+Planning a shipment to Lomé? Contact [[/contact](/contact)](/contact) or WhatsApp +233 59 247 0446 and we will send a sample document pack your clearing agent can review in advance.
 
 Related: [Import Building Materials from China to Togo — Guide](/guides/import-building-materials-china-to-togo) · [West Africa market](/markets/west-africa) · [Source from China](/source-from-china)

@@ -7,11 +7,11 @@ export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
   return buildMetadata({
     title: {
-      en: "Hotel Sanitary Ware + Matching Tiles from China | Decoropic",
+      en: "Hotel Sanitary Ware & Matching Ceramic Tiles from China",
       zh: "中国酒店卫浴 + 配套瓷砖 — 全球出口"
     },
     description: {
-      en: "Hotel sanitary ware with matching ceramic tiles for hotel projects: one Foshan supplier, one production batch for colour and one consolidated container.",
+      en: "One Foshan supplier for hotel sanitary ware + single-batch matching ceramic & porcelain tiles ($5.5–$21/m²): QC-checked and consolidated in one 40HQ container.",
       zh: "从中国采购瓷砖与卫浴 — 岩板、瓷砖、坐便、面盆、龙头,工程量供应。面向关税友好市场(澳/中东/非洲)。验货、拼柜与出口;当地进口由买方自办。"
     },
     path: "/source-from-china/tiles-sanitary",
@@ -65,8 +65,9 @@ const faqs: SourceFaq[] = [
 const related = [
   { label: "Project sourcing hub", href: "/source-from-china" },
   { label: "Hotel FF&E", href: "/source-from-china/hotel-ff-e" },
+  { label: "Australia ChAFTA 0% duty hub", href: "/markets/australia" },
+  { label: "Global Container & Port Calculator", href: "/tools/container-calculator" },
   { label: "Building Materials", href: "/source-from-china/building-materials" },
-  { label: "Furniture", href: "/source-from-china/furniture" },
   { label: "Lighting", href: "/source-from-china/lighting" }
 ];
 
@@ -128,16 +129,20 @@ export default async function TilesSanitaryPage() {
       proof={{
         body: "26 years in cross-border trade and 200+ delivered projects — villas and hotels finished with tiles and sanitaryware we selected at the factory, inspected and exported.",
         links: [
-          { label: "See our completed projects", href: "/projects" },
-          { label: "A delivered luxury-villa fit-out", href: "/projects/villas/east-legon-luxury-villa" }
+          { label: "2026 24-key hotel bathrooms & FF&E", href: "/projects/09-accra-24-key-hotel-ffe" },
+          { label: "2026 pool villa slabs & interior", href: "/projects/10-accra-pool-villa-design" },
+          { label: "See all completed projects", href: "/projects" }
         ]
       }}
       related={related}
       guidesTitle="Related guides"
       guides={[
-        { label: "China tariffs (EU/US) & how to verify", href: "/guides/china-materials-tariffs-eu-us-how-to-verify" },
+        { label: "Hotel FF&E room-by-room checklist", href: "/guides/hotel-ffe-checklist" },
+        { label: "Southeast Asia hotel & condo FF&E cost 2026–2027", href: "/guides/southeast-asia-hotel-condo-ffe-cost-2026-2027" },
+        { label: "Australia & GCC hotel FF&E cost 2026–2027", href: "/guides/australia-middle-east-hotel-ffe-cost-2026-2027" },
         { label: "China → Australia (ChAFTA)", href: "/guides/china-to-australia-project-materials-chafta" },
-        { label: "Villa & apartment fit-out package", href: "/guides/villa-apartment-fit-out-materials-from-china" }
+        { label: "Villa & apartment fit-out package", href: "/guides/villa-apartment-fit-out-materials-from-china" },
+        { label: "China tariffs (EU/US) & how to verify", href: "/guides/china-materials-tariffs-eu-us-how-to-verify" }
       ]}
     />
   );

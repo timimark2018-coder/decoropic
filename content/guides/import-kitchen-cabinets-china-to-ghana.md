@@ -5,7 +5,7 @@ slug: "import-kitchen-cabinets-china-to-ghana"
 targetKeyword: "import kitchen cabinets from China to Ghana"
 category: "Ghana guides"
 order: 11
-lastmod: "2026-11-23"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Importing custom kitchen cabinets from China to Ghana requires four steps in strict order: post-plaster site measurement, signed drawings/hardware schedule, export-grade packing and Tema clearance."
   - "Specify moisture-resistant board, marine/WBP plywood or metal carcasses with 4-side edge banding and PVC/aluminium plinths for Ghana's coastal humidity and termite risk."
@@ -120,6 +120,6 @@ Buy appliances to Ghana's 230 V, 50 Hz supply and confirm each model's cut-out d
 
 ## Next step
 
-Use the villa and apartment estimator at /estimator to see what a kitchen at each tier adds to your finishing budget, or message the Accra office on WhatsApp at +233 59 247 0446 to arrange a site measurement.
+Use the villa and apartment estimator at [/estimator](/estimator) to see what a kitchen at each tier adds to your finishing budget, or message the Accra office on WhatsApp at +233 59 247 0446 to arrange a site measurement.
 
 Related: [Product categories](/products) · [Source from China](/source-from-china) · [Local services in Ghana](/local-services)

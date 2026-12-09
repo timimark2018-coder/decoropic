@@ -5,7 +5,7 @@ slug: "ghana-house-finishing-timeline"
 targetKeyword: "how long to finish a house in Ghana"
 category: "Ghana guides"
 order: 15
-lastmod: "2026-11-23"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Once a house shell is weather-tight, the critical path runs through site measurement, custom production in China, ~30 days sea transit to Tema and port clearance."
   - "Measure kitchens, wardrobes, doors and aluminium windows only after plastering, floor screed and MEP points are fixed to prevent costly remakes."
@@ -105,6 +105,6 @@ With windows, doors, two or three joinery rooms, four or five bathrooms and full
 
 ## Next step
 
-Build the budget alongside the programme at /estimator, then message the Accra office on WhatsApp at +233 59 247 0446 to fix a measurement date once plastering is scheduled.
+Build the budget alongside the programme at [/estimator](/estimator), then message the Accra office on WhatsApp at +233 59 247 0446 to fix a measurement date once plastering is scheduled.
 
 Related: [Budget estimator](/estimator) · [Villa packages](/solutions/villas) · [Local services in Ghana](/local-services)

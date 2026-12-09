@@ -4,7 +4,7 @@ description: "Four inspection points, what a useful report must contain, $200–
 slug: "china-export-qc-consolidation-checklist"
 targetKeyword: "China export QC and consolidation inspection checklist"
 order: 6
-lastmod: "2026-11-26"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Pre-shipment QC catches dimension, finish and hardware errors at the Foshan factory before balance payment — avoiding costly site delays overseas."
   - "Consolidating tiles, sanitaryware, doors, lighting and furniture into one warehouse shipment cuts duplicate freight, customs and handling fees."
@@ -121,7 +121,7 @@ Your customs broker at the destination should see draft documents **before** shi
 ---
 
 **Want your order QC'd and consolidated properly?** Send your spec and we'll prepare a proposal.
-👉 [Request a project material proposal](/contact) · WhatsApp **+86 133 9224 7649**
+👉 [Request a project material proposal](/contact) · [WhatsApp +233 59 247 0446](https://wa.me/233592470446)
 
 *Scope note: design/selection, QC, consolidation and export from China. Local import, customs clearance and installation are the buyer's own; full turnkey is available in Ghana only.*
 

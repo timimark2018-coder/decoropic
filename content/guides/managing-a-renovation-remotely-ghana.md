@@ -5,7 +5,7 @@ slug: "managing-a-renovation-remotely-ghana"
 targetKeyword: "renovate house in Ghana while abroad"
 category: "Ghana guides"
 order: 28
-lastmod: "2026-11-23"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Remote renovation failures in Ghana are almost always management failures: assign clear accountability, keep every finish approval in writing and avoid unitemised lump-sum transfers."
   - "Run a fixed weekly live video walkthrough following the same room-by-room route — far more reliable than occasional random photos."
@@ -92,7 +92,7 @@ When you do fly in, prepare the visit as a checklist rather than a tour. Measure
 
 ## Where Decoropic fits
 
-Decoropic works with owners abroad on exactly this basis: drawings and finish samples approved remotely, production in Foshan, one consolidated container to Tema cleared by our Tema partners, and on-site measurement and installation supervision from our Accra office at 15 Bermudagrass Street (GhanaPost GPS GE-310-2536). Our 6-stage service gives the owner a fixed set of approval points, and payment by T/T or L/C against those stages. Installed products come with a Ghana presence to call on after hand-over. See /markets/ghana and the project gallery at /projects.
+Decoropic works with owners abroad on exactly this basis: drawings and finish samples approved remotely, production in Foshan, one consolidated container to Tema cleared by our Tema partners, and on-site measurement and installation supervision from our Accra office at 15 Bermudagrass Street (GhanaPost GPS GE-310-2536). Our 6-stage service gives the owner a fixed set of approval points, and payment by T/T or L/C against those stages. Installed products come with a Ghana presence to call on after hand-over. See [/markets/ghana](/markets/ghana) and the project gallery at /projects.
 
 ## FAQ
 
@@ -109,6 +109,6 @@ That is a warning sign. Make the weekly call a condition of the contract.
 Yes, provided each approval is also saved to the shared folder with the drawing or photograph it refers to.
 
 ## Next step
-Begin with /estimator to see what an imported finishing package looks like for your house, or message our Accra office on WhatsApp at +233 59 247 0446 to arrange a measurement visit. Contact details at /contact.
+Begin with [/estimator](/estimator) to see what an imported finishing package looks like for your house, or message our Accra office on WhatsApp at +233 59 247 0446 to arrange a measurement visit. Contact details at [/contact](/contact).
 
 Related: [Ghana market](/markets/ghana) · [Fitted Wardrobes in Ghana: Measure, Materials, Import](/guides/fitted-wardrobes-ghana-custom-import) · [Shipping Container for House Materials to Ghana: 40HQ](/guides/container-consolidation-house-finishing-ghana)

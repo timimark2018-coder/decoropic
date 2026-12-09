@@ -4,7 +4,7 @@ description: "Guestroom packages, container sizing (33–38 m³ per 40ft), $1,80
 slug: "how-to-source-hotel-ffe-from-china"
 targetKeyword: "how to source hotel FF&E from China"
 order: 1
-lastmod: "2026-11-26"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Treat hotel FF&E as one coordinated material programme — not loose product purchases — so casegoods, seating, lighting, doors and bathroom fittings match."
   - "Approve a mock-up room and physical finish swatches before bulk production; standard items take 7–15 days while bespoke joinery and upholstery take 20–40 days."
@@ -91,7 +91,7 @@ Consolidating several factories into one shipment typically saves **$1,500–3,0
 ---
 
 **Planning a hotel project?** Send us your room program and design references and we'll prepare a project material proposal.
-👉 [Request a project material proposal](/contact) · WhatsApp **+86 133 9224 7649**
+👉 [Request a project material proposal](/contact) · [WhatsApp +233 59 247 0446](https://wa.me/233592470446)
 
 *Scope note: Decoropic provides remote design/selection and complete material supply exported from China. Local import, customs clearance and installation are the buyer's own; full turnkey delivery is available in Ghana only.*
 

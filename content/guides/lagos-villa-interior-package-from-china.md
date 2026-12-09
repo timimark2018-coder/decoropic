@@ -6,7 +6,7 @@ targetKeyword: "interior finishing materials Lagos"
 category: "West Africa guides"
 country: "Nigeria"
 order: 41
-lastmod: "2026-11-26"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Sourcing a Lagos villa's kitchens, wardrobes, doors, tiles, sanitaryware and lighting in one Foshan consolidated container saves cost and avoids mismatched finishes."
   - "We return shop drawings for sign-off before production and run short video calls with your Lagos contractor to verify site openings and plumbing points."
@@ -116,6 +116,6 @@ T/T or L/C. The pro forma invoice sets the schedule; typically a deposit on orde
 
 ## Next step
 
-Send plans and photos via [/contact](/contact) or WhatsApp +233 59 247 0446 for a room-by-room product list and container estimate.
+Send plans and photos via [[/contact](/contact)](/contact) or WhatsApp +233 59 247 0446 for a room-by-room product list and container estimate.
 
 Related: [Villa packages](/solutions/villas) · [Budget estimator](/estimator) · [West Africa market](/markets/west-africa)

@@ -26,9 +26,9 @@ export const contactContent = {
     title: { en: "Four ways to reach us.", zh: "四种方式联系我们。" },
     whatsapp: {
       title: { en: "WhatsApp", zh: "WhatsApp" },
-      value: "+86 133 9224 7649",
-      note: { en: "Mon–Sat, 9:00–18:00 GMT+8", zh: "周一至周六，9:00–18:00 GMT+8" },
-      href: "https://wa.me/8613392247649"
+      value: "+233 59 247 0446",
+      note: { en: "Mon–Sat, Accra & Foshan project desk", zh: "周一至周六，阿克拉与佛山项目组协同" },
+      href: "https://wa.me/233592470446"
     },
     email: {
       title: { en: "Email", zh: "邮箱" },

@@ -1,21 +1,21 @@
 ---
-title: "Bathroom Renovation Ghana: Fittings, Import or Local?"
-description: "Bathroom renovation in Ghana: choosing fittings, import vs local supply, and design + sourcing + shipping + installation from China, with an Accra office."
+title: "Bathroom Renovation Cost & Fittings in Ghana (2026 Guide)"
+description: "2026 Ghana bathroom renovation guide: complete Foshan sanitaryware + tile suite costs ($1.2k–$4.8k), polytank pressure checks, import vs local & Tema duty tool."
 slug: "sanitaryware-bathroom-import-ghana"
 targetKeyword: "bathroom fittings suppliers in Ghana"
 category: "Ghana guides"
 order: 18
-lastmod: "2026-11-23"
+lastmod: "2026-12-09"
 keyTakeaways:
-  - "Import complete matched bathroom sets (vanity bundles, wall-hung WCs, concealed cisterns, shower enclosures and mixers) from Foshan; buy basic local plumbing consumables and installation labour in Ghana."
+  - "2026 planning ranges for a complete Foshan-sourced bathroom package (tiles, vanity bundle, WC, shower enclosure & PVD mixers): $1,200–$2,200 (Functional), $2,200–$3,800 (Mid-Range) and $3,800–$6,500+ (Premium) FOB."
+  - "Import complete matched bathroom sets (vanity bundles, wall-hung WCs, concealed cisterns, shower enclosures and mixers) from Foshan; buy PPR/PVC pipes, consumables and installation labour locally in Ghana."
   - "Check polytank water pressure (often 1.5–2.5 bar) and instant electric water heater compatibility before choosing rain showers or thermostatic valves."
-  - "Verify WC outlet type (P-trap vs S-trap), wall set-out distances and thread standards against site plumbing drawings before placing the order."
-  - "Order spare cartridges, flush valves, seat hinges and ~5% extra batch-matched tiles upfront so maintenance never waits on an overseas shipment."
+  - "Verify WC outlet type (P-trap vs S-trap), BSP thread standards and order spare cartridges + ~5% extra single-batch tiles upfront."
 ---
 
-# Bathroom Fittings Suppliers in Ghana: What to Import and What to Buy Locally
+# Bathroom Renovation & Fittings in Ghana (2026): Costs, What to Import vs Buy Locally
 
-*Planning the whole room? See [bathroom renovation Ghana](/products/bathroom-kitchen) for the bathroom and kitchen systems we supply.*
+*Planning a complete bathroom or whole-villa wet-area package? Explore our [tiles & sanitary ware supply for Ghana](/products/tiles-sanitary-ware-ghana) and check landed duties with the [Ghana Tema Duty & Container Calculator](/tools/tema-duty-calculator).*
 
 Comparing bathroom fittings suppliers in Ghana comes down to one question per item: is this better imported as part of a matched set, or bought locally where it can be replaced in an afternoon? A bathroom combines ceramics, brassware, glass, cabinetry and the plumbing that connects them, and the right answer differs for each. This guide splits a Ghana bathroom into its parts, explains the water-pressure and fitting-standard issues that catch importers out, and sets out what a workable warranty and spares arrangement looks like for a house in Accra, Tema or Kumasi.
 
@@ -76,6 +76,7 @@ Ask the plumber to confirm the drainage positions on site, with photos and dimen
 | Enclosure | Framed sliding | Semi-frameless | Frameless 8 to 10 mm toughened glass |
 | Brassware finish | Chrome | Brushed nickel or matte black | PVD finishes for coastal durability |
 | Accessories | Standard chrome set | Matched to brassware | Matched, with heated towel rail |
+| **Indicative bathroom package (FOB Foshan)** | **$1,200 – $2,200 / suite** | **$2,200 – $3,800 / suite** | **$3,800 – $6,500+ / suite** |
 
 Coastal humidity and salt air attack brassware finishes. PVD-coated finishes resist corrosion better than conventional plating and are worth specifying in Tema, Accra and Takoradi at Mid-Range and above.
 
@@ -120,6 +121,6 @@ Frameless enclosures with matched hardware are an import item and must be measur
 
 ## Next step
 
-See what each bathroom tier adds to a whole-house finishing budget at /estimator, or message the Accra office on WhatsApp at +233 59 247 0446 to book a measurement that records your water supply and drainage positions.
+See what each bathroom tier adds to a whole-house finishing budget with our [60-Second Budget Estimator](/estimator), check landed customs duties with the [Tema Duty & Container Calculator](/tools/tema-duty-calculator), or message the Accra office on WhatsApp at +233 59 247 0446 to book a measurement that records your water supply and drainage positions.
 
-Related: [Product categories](/products) · [Budget estimator](/estimator) · [Local services in Ghana](/local-services)
+Related: [Tiles & sanitary ware in Ghana](/products/tiles-sanitary-ware-ghana) · [Bathroom & kitchen systems](/products/bathroom-kitchen) · [Budget estimator](/estimator) · [Local services in Ghana](/local-services)

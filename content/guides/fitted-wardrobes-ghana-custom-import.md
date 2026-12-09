@@ -5,7 +5,7 @@ slug: "fitted-wardrobes-ghana-custom-import"
 targetKeyword: "fitted wardrobes Ghana"
 category: "Ghana guides"
 order: 20
-lastmod: "2026-11-24"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Most fitted wardrobe failures in Ghana stem from moisture swelling, termites and measuring before walls are plastered and floors are screeded."
   - "Specify moisture-resistant green-core board or marine/WBP plywood with 4-side PVC/ABS edge banding and corrosion-resistant soft-close hardware."
@@ -106,6 +106,6 @@ Carcasses are flat-packed; doors are usually shipped separately and hung on site
 Shelves on adjustable pins can be moved. Rail positions and drawer stacks are fixed, so decide the layout at drawing stage.
 
 ## Next step
-Use the online estimator at /estimator to size a wardrobe-and-kitchen package for your house, or send room measurements and photographs by WhatsApp to +233 59 247 0446. Our Accra team can also visit to measure: /contact.
+Use the online estimator at [/estimator](/estimator) to size a wardrobe-and-kitchen package for your house, or send room measurements and photographs by WhatsApp to +233 59 247 0446. Our Accra team can also visit to measure: [/contact](/contact).
 
 Related: [Import Kitchen Cabinets from China to Ghana: Full Process](/guides/import-kitchen-cabinets-china-to-ghana) · [Renovate a House in Ghana While Abroad: A Remote Plan](/guides/managing-a-renovation-remotely-ghana) · [Villa packages](/solutions/villas)

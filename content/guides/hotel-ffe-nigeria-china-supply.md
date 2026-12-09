@@ -6,7 +6,7 @@ targetKeyword: "hotel furniture suppliers Nigeria"
 category: "West Africa guides"
 country: "Nigeria"
 order: 42
-lastmod: "2026-11-26"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "For 30- to 200-key hotels in Lagos, Abuja or Port Harcourt, consolidated Foshan FF&E supply balances contract-grade durability, finish consistency and landed cost."
   - "Start Nigerian import paperwork early: Form M, SONCAP Product/SONCAP Certificate and PAAR must align with your commercial invoice and packing list."
@@ -110,6 +110,6 @@ T/T or L/C. Large orders are normally structured with a deposit, a payment on mo
 
 ## Next step
 
-Send your room type schedule and target star rating to [/contact](/contact) or WhatsApp +233 59 247 0446. We will reply with a tiered room package and container estimate.
+Send your room type schedule and target star rating to [[/contact](/contact)](/contact) or WhatsApp +233 59 247 0446. We will reply with a tiered room package and container estimate.
 
 Related: [Hotel FF&E](/solutions/hotels) · [West Africa market](/markets/west-africa) · [Source from China](/source-from-china)

@@ -6,7 +6,7 @@ targetKeyword: "import building materials from China to Côte d'Ivoire"
 category: "West Africa guides"
 country: "Côte d'Ivoire"
 order: 43
-lastmod: "2026-11-26"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Importing building materials into Côte d'Ivoire runs through the GUCE single electronic window and Port of Abidjan (~45 days sea transit from South China)."
   - "Three documents drive smooth clearance: the FDI (Fiche de Déclaration à l'Importation), BSC (Bordereau de Suivi de Cargaison) and VoC Certificate of Conformity."
@@ -107,6 +107,6 @@ Delivery is to Port of Abidjan (or San Pédro if your forwarder routes there). I
 
 ## Next step
 
-Send your plans and target tier to [/contact](/contact) or WhatsApp +233 59 247 0446 for a product list and pro forma invoice ready for your FDI.
+Send your plans and target tier to [[/contact](/contact)](/contact) or WhatsApp +233 59 247 0446 for a product list and pro forma invoice ready for your FDI.
 
 Related: [West Africa market](/markets/west-africa) · [Source from China](/source-from-china) · [Budget estimator](/estimator)

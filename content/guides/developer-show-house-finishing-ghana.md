@@ -5,7 +5,7 @@ slug: "developer-show-house-finishing-ghana"
 targetKeyword: "show house finishing Ghana developers"
 category: "Ghana guides"
 order: 29
-lastmod: "2026-11-24"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "A fully finished show house or sample apartment turns off-plan drawings into tangible proof for local walk-ins and diaspora buyers reviewing by video."
   - "Prioritise the kitchen, bathrooms, fitted wardrobes, doors and warm lighting — these are the spaces buyers photograph and judge quality on."
@@ -96,7 +96,7 @@ A show unit costs more than a standard unit because it is finished early, furnis
 
 ## Where Decoropic fits
 
-Decoropic supplies developers with the show unit's full finishing package — kitchen, wardrobes, doors, sanitaryware and hardware, lighting and furniture — as one consolidated shipment to Tema, followed by matching packages for the production units from the same factories, so the delivered homes match the sample. Our three tiers (Functional, Mid-Range and Premium) map directly onto an upgrade sheet, and our Accra office supervises installation in the show unit and spot-checks the production units. There is no minimum order, so the show unit can ship first and the remaining units follow in phases. See /solutions/apartments and /solutions/villas.
+Decoropic supplies developers with the show unit's full finishing package — kitchen, wardrobes, doors, sanitaryware and hardware, lighting and furniture — as one consolidated shipment to Tema, followed by matching packages for the production units from the same factories, so the delivered homes match the sample. Our three tiers (Functional, Mid-Range and Premium) map directly onto an upgrade sheet, and our Accra office supervises installation in the show unit and spot-checks the production units. There is no minimum order, so the show unit can ship first and the remaining units follow in phases. See [/solutions/apartments](/solutions/apartments) and [/solutions/villas](/solutions/villas).
 
 ## FAQ
 
@@ -113,6 +113,6 @@ Allow them only before the production cut-off date and price them individually; 
 For large phased estates, yes, because it is available throughout the sales period. For a single block, finish one real unit.
 
 ## Next step
-Price a show unit package at /estimator, or send your unit plans by WhatsApp to +233 59 247 0446 and ask for a tiered finishing schedule. Developer enquiries via /contact.
+Price a show unit package at [/estimator](/estimator), or send your unit plans by WhatsApp to +233 59 247 0446 and ask for a tiered finishing schedule. Developer enquiries via [/contact](/contact).
 
 Related: [Apartment packages](/solutions/apartments) · [Villa packages](/solutions/villas) · [Kitchen Worktops in Ghana: Quartz vs Granite vs Sintered](/guides/kitchen-worktops-ghana-quartz-vs-granite)

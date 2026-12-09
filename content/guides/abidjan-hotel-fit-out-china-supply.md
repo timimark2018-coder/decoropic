@@ -6,7 +6,7 @@ targetKeyword: "hotel fit-out Abidjan"
 category: "West Africa guides"
 country: "Côte d'Ivoire"
 order: 45
-lastmod: "2026-11-26"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "For a 40-key business hotel in Plateau or lagoon resort in Abidjan, consolidating FF&E, bathroom fittings, lighting, doors and tiles in Foshan keeps finishes uniform."
   - "Approve a mock-up room and finish schedule before bulk production, then phase 40HQ shipments to Port of Abidjan to match your construction sequence."
@@ -107,6 +107,6 @@ T/T or L/C, normally a deposit, a payment on model-room approval and the balance
 
 ## Next step
 
-Send your room type schedule and opening date to [/contact](/contact) or WhatsApp +233 59 247 0446 for a tiered room package, container plan and phased schedule.
+Send your room type schedule and opening date to [[/contact](/contact)](/contact) or WhatsApp +233 59 247 0446 for a tiered room package, container plan and phased schedule.
 
 Related: [Hotel FF&E](/solutions/hotels) · [West Africa market](/markets/west-africa) · [Source from China](/source-from-china)

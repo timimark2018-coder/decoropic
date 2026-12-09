@@ -6,7 +6,7 @@ targetKeyword: "villa finishing Lomé"
 category: "West Africa guides"
 country: "Togo"
 order: 48
-lastmod: "2026-11-26"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Finishing a villa in Lomé (Agoè, Baguida, Avépozo) as one consolidated Foshan package delivers matched kitchens, wardrobes, bathrooms, tiles, doors and lighting."
   - "Shop drawings are issued in French or English for sign-off before production, with video call support for your local mason or carpenter."
@@ -130,6 +130,6 @@ T/T or L/C; deposit on order and balance before shipment, with the deposit confi
 
 ## Next step
 
-Send plans and photos to [/contact](/contact) or WhatsApp +233 59 247 0446 for a room-by-room list and container estimate.
+Send plans and photos to [[/contact](/contact)](/contact) or WhatsApp +233 59 247 0446 for a room-by-room list and container estimate.
 
 Related: [Villa packages](/solutions/villas) · [Ghana market](/markets/ghana) · [Budget estimator](/estimator)

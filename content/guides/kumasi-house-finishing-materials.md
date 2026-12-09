@@ -5,7 +5,7 @@ slug: "kumasi-house-finishing-materials"
 targetKeyword: "building materials Kumasi"
 category: "Ghana guides"
 order: 22
-lastmod: "2026-11-24"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Nearly all imported finishing materials for Kumasi clear at Tema port first and travel inland by flatbed truck — plan haulage and night-halt timing into your schedule."
   - "Buy cement, blocks, sand and local structural timber in Kumasi; import custom kitchens, wardrobes, matched sanitaryware, aluminium windows and lighting from Foshan."
@@ -98,7 +98,7 @@ Kumasi carpenters and tilers are experienced, and the best results come from com
 
 ## Where Decoropic fits
 
-Decoropic has supplied the Ghana market for more than twenty years and consolidates custom kitchens, wardrobes, doors, sanitaryware, lighting and furniture into one shipment to Tema, with clearing through our Tema partners and onward delivery to Kumasi. Our Accra office arranges on-site measurement and installation supervision, including stays in Kumasi for the installation period. There is no minimum order, so a single villa or a multi-unit development can be served. See /markets/ghana for our Ghana service outline.
+Decoropic has supplied the Ghana market for more than twenty years and consolidates custom kitchens, wardrobes, doors, sanitaryware, lighting and furniture into one shipment to Tema, with clearing through our Tema partners and onward delivery to Kumasi. Our Accra office arranges on-site measurement and installation supervision, including stays in Kumasi for the installation period. There is no minimum order, so a single villa or a multi-unit development can be served. See [/markets/ghana](/markets/ghana) for our Ghana service outline.
 
 ## FAQ
 
@@ -115,6 +115,6 @@ Production plus shipping plus clearing plus road delivery. Ask for a dated progr
 Yes. A supervisor from our Accra office travels for the installation period.
 
 ## Next step
-Start with the /estimator to size a package for a Kumasi house, or send your plans by WhatsApp to +233 59 247 0446 and ask for a Kumasi delivery programme. Office details are at /contact.
+Start with the [/estimator](/estimator) to size a package for a Kumasi house, or send your plans by WhatsApp to +233 59 247 0446 and ask for a Kumasi delivery programme. Office details are at [/contact](/contact).
 
 Related: [Ghana market](/markets/ghana) · [Clearing Goods at Tema Port: Building Materials Guide](/guides/tema-port-clearing-building-materials) · [Shipping Container for House Materials to Ghana: 40HQ](/guides/container-consolidation-house-finishing-ghana)

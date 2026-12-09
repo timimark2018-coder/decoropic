@@ -31,7 +31,7 @@ const ORG_ACCRA_LOCATION = {
 };
 
 // 服务范围从"仅加纳"放开到实际出口市场 —— 锁加纳会让 Google 判定为本地站。
-const ORG_AREA_SERVED = ["Worldwide", "GH", "NG", "CI", "TG", "AE", "SA", "KE", "TZ", "ZA"];
+const ORG_AREA_SERVED = ["Worldwide", "GH", "NG", "CI", "TG", "AE", "SA", "AU", "SG", "TH", "VN", "KE", "TZ", "ZA"];
 
 export function websiteSchema(locale: Locale = "en") {
   const baseUrl = siteConfig.siteUrl;
@@ -78,7 +78,7 @@ export function organizationSchema(locale: Locale = "en") {
         "@type": "ContactPoint",
         contactType: "sales",
         email: siteConfig.contactEmail,
-        telephone: "+8613392247649",
+        telephone: "+233592470446",
         availableLanguage: ["English", "Chinese"],
         areaServed: ORG_AREA_SERVED
       },

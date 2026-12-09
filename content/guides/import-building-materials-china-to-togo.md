@@ -6,7 +6,7 @@ targetKeyword: "import building materials from China to Togo"
 category: "West Africa guides"
 country: "Togo"
 order: 46
-lastmod: "2026-11-26"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Port of Lomé is Togo's deep-water container hub (~30–45 days sea transit from South China), making it a practical gateway for Togo and regional inland projects."
   - "Obtain the mandatory BESC (electronic cargo tracking note) and Certificate of Origin on time — missing BESC filings are the top cause of port penalties."
@@ -111,6 +111,6 @@ At the Foshan warehouse, or at reference projects in Accra through our Ghana off
 
 ## Next step
 
-Send plans and target tier to [/contact](/contact) or WhatsApp +233 59 247 0446 for a product list and pro forma invoice.
+Send plans and target tier to [[/contact](/contact)](/contact) or WhatsApp +233 59 247 0446 for a product list and pro forma invoice.
 
 Related: [West Africa market](/markets/west-africa) · [Ghana market](/markets/ghana) · [Source from China](/source-from-china)

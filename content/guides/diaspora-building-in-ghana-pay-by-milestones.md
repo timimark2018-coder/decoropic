@@ -5,7 +5,7 @@ slug: "diaspora-building-in-ghana-pay-by-milestones"
 targetKeyword: "building a house in Ghana from abroad"
 category: "Ghana guides"
 order: 12
-lastmod: "2026-11-23"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Most diaspora finishing overruns come from budget drift — cash sent in lump sums gets split across unrelated labour and small local lots with no itemised record."
   - "Tie every T/T or L/C milestone payment to verifiable proof: measured drawings, factory production photos, Foshan warehouse QC videos, B/L copies and site handover."
@@ -111,6 +111,6 @@ Use a licensed clearing agent and insist on the ICUMS tax bill as your record. D
 
 ## Next step
 
-Start with the estimator at /estimator to size the finishing budget for your floor plan, then message the Accra office on WhatsApp at +233 59 247 0446 to arrange measurement when the walls are plastered.
+Start with the estimator at [/estimator](/estimator) to size the finishing budget for your floor plan, then message the Accra office on WhatsApp at +233 59 247 0446 to arrange measurement when the walls are plastered.
 
 Related: [Budget estimator](/estimator) · [Ghana market](/markets/ghana) · [Contact](/contact)

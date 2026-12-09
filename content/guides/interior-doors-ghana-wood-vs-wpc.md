@@ -5,7 +5,7 @@ slug: "interior-doors-ghana-wood-vs-wpc"
 targetKeyword: "interior doors Ghana"
 category: "Ghana guides"
 order: 24
-lastmod: "2026-11-24"
+lastmod: "2026-12-09"
 keyTakeaways:
   - "Compare door types by zone: WPC (wood-plastic composite) resists termites and bathroom humidity, engineered wood suits dry bedrooms, and steel security doors fit main entrances."
   - "Always order doors, frames, architraves and hinges/locks as matched sets — mismatched site frames cause sagging leaves and sticking latches."
@@ -107,6 +107,6 @@ Properly coated steel doors perform well inland and in most of Accra. Within sig
 No. Measure after plaster and with the floor level fixed, otherwise frames will not fit.
 
 ## Next step
-Count your openings and try /estimator for a doors-and-joinery package, or send your door schedule and photographs by WhatsApp to +233 59 247 0446. Site measurement in Greater Accra via /contact.
+Count your openings and try [/estimator](/estimator) for a doors-and-joinery package, or send your door schedule and photographs by WhatsApp to +233 59 247 0446. Site measurement in Greater Accra via [/contact](/contact).
 
 Related: [Fitted Wardrobes in Ghana: Measure, Materials, Import](/guides/fitted-wardrobes-ghana-custom-import) · [Aluminium Windows Ghana Price Guide: Spec and Import](/guides/aluminium-windows-doors-ghana-import-guide) · [Delivered projects](/projects)

@@ -82,7 +82,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
           src="https://bot.decoropic.com/widget.js"
           strategy="afterInteractive"
           data-gateway="wss://bot.decoropic.com/ws/chat"
-          data-wa="https://wa.me/8613392247649"
+          data-wa="https://wa.me/233592470446"
           data-lang="auto"
           data-ga=""
           data-pixel=""
