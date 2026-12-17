@@ -95,6 +95,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/products/tiles-sanitary-ware-ghana", changeFrequency: "monthly", priority: 0.85 },
     { path: "/products/furniture-packages-ghana", changeFrequency: "monthly", priority: 0.85 },
     { path: "/source-from-china", changeFrequency: "monthly", priority: 0.85 },
+    { path: "/source-from-china/diy-sourcing-assistance", changeFrequency: "monthly", priority: 0.9 },
     { path: "/source-from-china/southeast-asia", changeFrequency: "monthly", priority: 0.85 },
     { path: "/source-from-china/hotel-ff-e", changeFrequency: "monthly", priority: 0.85 },
     { path: "/source-from-china/tiles-sanitary", changeFrequency: "monthly", priority: 0.8 },

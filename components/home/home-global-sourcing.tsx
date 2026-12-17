@@ -53,7 +53,15 @@ export function HomeGlobalSourcing({ locale }: Props) {
           >
             {cta}
           </Link>
-          <Link href={localizePath("/source-from-china/southeast-asia", locale)} className="mt-5 block text-brand-ivory underline underline-offset-4">
+          <Link
+            href={localizePath("/source-from-china/diy-sourcing-assistance", locale)}
+            className="mt-6 block font-medium text-brand-gold underline underline-offset-4 transition-colors hover:text-brand-ivory"
+          >
+            {locale === "zh"
+              ? "计划亲自来中国佛山自行采购？查看 DIY 来华采购协助服务 →"
+              : "Flying to China to source yourself? Explore our DIY Foshan Sourcing Assistance →"}
+          </Link>
+          <Link href={localizePath("/source-from-china/southeast-asia", locale)} className="mt-4 block text-brand-ivory underline underline-offset-4">
             {locale === "zh" ? "东南亚酒店、别墅与公寓项目采购 →" : "Sourcing for Southeast Asia hotel, villa & apartment projects →"}
           </Link>
           {/* Markets 入口 — 第 1 周内容包新增 /markets 簇 */}

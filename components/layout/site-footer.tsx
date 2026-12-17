@@ -143,6 +143,7 @@ export function SiteFooter({ locale }: SiteFooterProps) {
                 <ul className="space-y-1.5">
                   {[
                     { href: "/source-from-china", en: "Source from China", zh: "从中国采购" },
+                    { href: "/source-from-china/diy-sourcing-assistance", en: "DIY China Sourcing Assistance", zh: "DIY 来华采购协助" },
                     { href: "/markets/ghana", en: "Ghana Turnkey Projects", zh: "加纳交钥匙项目" },
                     { href: "/markets/west-africa", en: "West Africa & Lagos", zh: "西非与拉各斯" },
                     { href: "/source-from-china/southeast-asia", en: "Southeast Asia Projects", zh: "东南亚项目采购" },
