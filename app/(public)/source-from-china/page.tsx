@@ -58,6 +58,11 @@ export default async function SourceFromChinaHub() {
       eyebrow="Global Sourcing · Worldwide Export"
       h1="Source Building Materials & Interior FF&E from China — Worldwide Export"
       subtitle="Design and full-material supply for hotel, villa and apartment projects — we design and specify remotely, then source, QC, consolidate and export the whole package from China. You import and install locally."
+      heroLink={{
+        lead: "Flying to Foshan to source yourself?",
+        label: "See our DIY China Sourcing Assistance modules (M1–M6) →",
+        href: "/source-from-china/diy-sourcing-assistance"
+      }}
       keyTakeaways={[
         "Project-level sourcing from 1,000+ Foshan/Guangdong factories: tiles, furniture, hotel FF&E, sanitaryware, lighting, doors and windows consolidated into one shipment.",
         "No fixed SKU minimum — LCL shared containers for smaller scopes and phased 40HQ containers for hotels, villas and multi-unit developments.",
@@ -108,6 +113,7 @@ export default async function SourceFromChinaHub() {
       }}
       relatedTitle="Explore by category & tools"
       related={[
+        { label: "DIY China Sourcing Assistance (Foshan)", href: "/source-from-china/diy-sourcing-assistance" },
         { label: "Southeast Asia projects", href: "/source-from-china/southeast-asia" },
         { label: "Australia projects (ChAFTA 0% duty)", href: "/markets/australia" },
         { label: "Global Container & Port Calculator", href: "/tools/container-calculator" },

@@ -10,7 +10,9 @@ import path from "node:path";
 // 标记写在哪:
 //   有内容文件的页面   front-matter 加一行 zhTranslated: true(categories 是 JSON 字段)
 //   手写的静态页       把路径加进下面的 ZH_TRANSLATED_STATIC_ROUTES
-const ZH_TRANSLATED_STATIC_ROUTES: string[] = [];
+const ZH_TRANSLATED_STATIC_ROUTES: string[] = [
+  "/source-from-china/diy-sourcing-assistance"
+];
 
 // 路由 → 内容文件。slug 与文件名一致(guides / blog / projects 都已核对过)。
 const CONTENT_FILES: Record<string, string> = {
