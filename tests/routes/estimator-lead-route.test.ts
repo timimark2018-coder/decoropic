@@ -73,7 +73,8 @@ describe("app/api/estimator/lead route", () => {
         })
       })
     );
-    await expect(response.json()).resolves.toMatchObject({
+    const body = await response.json();
+    expect(body).toMatchObject({
       ok: true,
       persisted: true,
       data: {
@@ -83,5 +84,12 @@ describe("app/api/estimator/lead route", () => {
         })
       }
     });
+    // Internal persistence receives full itemized USD breakdown for manual approval...
+    const persistedCall = persistLeadCaptureMock.mock.calls[0]?.[1];
+    expect(persistedCall.result.allocations.some((a: { amount: number }) => a.amount > 0)).toBe(true);
+    // ...while public HTTP response redacts per-category USD amounts
+    for (const alloc of body.data.result.allocations) {
+      expect(alloc.amount).toBe(0);
+    }
   });
 });

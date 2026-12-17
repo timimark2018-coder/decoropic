@@ -6,6 +6,7 @@ export default defineConfig({
     environment: "node",
     globals: true,
     include: ["tests/**/*.test.ts"],
+    exclude: ["**/._*", "**/node_modules/**"],
     restoreMocks: true,
     clearMocks: true
   },

@@ -15,8 +15,8 @@ export async function generateMetadata(): Promise<Metadata> {
       zh: "项目预算测算器 — 室内与材料配套"
     },
     description: {
-      en: "Answer eleven questions for an early budget range on your interior or material package — finish level, scope and delivery timing. No contact details needed.",
-      zh: "回答十一个问题，获得室内或材料配套项目的初步预算区间，涵盖完成标准、范围与交付时间。"
+      en: "Answer seven calibrated steps for an indicative FOB Foshan budget, category breakdown and 40HQ container plan for villas, apartments, hotels and commercial spaces.",
+      zh: "完成七个校准步骤，即刻获取别墅、公寓、酒店与商业项目的佛山 FOB 出口预算区间、分品类明细及拼柜方案。"
     },
     path: "/estimator",
     locale
@@ -30,7 +30,7 @@ export async function generateMetadata(): Promise<Metadata> {
 // 其它值一律忽略,不让 URL 参数塞进表单。
 function resolveProjectType(value: string | string[] | undefined) {
   const v = Array.isArray(value) ? value[0] : value;
-  return v === "villa" || v === "apartment" ? v : undefined;
+  return v === "villa" || v === "apartment" || v === "hotel" || v === "commercial" ? v : undefined;
 }
 
 export default async function EstimatorRoute({

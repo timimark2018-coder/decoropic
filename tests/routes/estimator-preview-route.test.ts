@@ -42,11 +42,19 @@ describe("app/api/estimator/preview route", () => {
     );
 
     expect(response.status).toBe(200);
-    await expect(response.json()).resolves.toMatchObject({
+    const body = await response.json();
+    expect(body).toMatchObject({
       ok: true,
       data: expect.objectContaining({
         currency: "USD"
       })
     });
+    // Anti-competitor check: public preview API must redact line-item USD amounts
+    for (const alloc of body.data.allocations) {
+      expect(alloc.percentage).toBeGreaterThan(0);
+      expect(alloc.amount).toBe(0);
+      expect(alloc.minAmount).toBe(0);
+      expect(alloc.maxAmount).toBe(0);
+    }
   });
 });

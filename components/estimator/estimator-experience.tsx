@@ -599,7 +599,11 @@ export function EstimatorExperience({ locale }: EstimatorExperienceProps) {
                 {detailedResult.allocations.map((allocation) => (
                   <div key={allocation.key} className="flex items-center justify-between gap-4 rounded-[1rem] bg-white px-4 py-3 text-sm">
                     <span>{allocationLabels[allocation.key]?.[locale] ?? allocation.label}</span>
-                    <span className="font-semibold">{formatPrice(allocation.amount, detailedResult.currency)}</span>
+                    <span className="font-semibold">
+                      {allocation.amount > 0
+                        ? formatPrice(allocation.amount, detailedResult.currency)
+                        : `${allocation.percentage}%`}
+                    </span>
                   </div>
                 ))}
               </div>

@@ -7,6 +7,7 @@ import nextVitals from "eslint-config-next/core-web-vitals";
 const nextBase = nextVitals.find((entry) => entry.plugins?.["jsx-a11y"]);
 
 const config = [
+  { ignores: ["**/._*"] },
   ...nextVitals,
   {
     files: ["**/*.{jsx,tsx}"],

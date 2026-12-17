@@ -21,7 +21,9 @@ type HomeEstimatorSectionProps = {
 //       "this is the interactive instrument embedded in the narrative"
 export function HomeEstimatorSection({ locale }: HomeEstimatorSectionProps) {
   const eyebrowText =
-    locale === "zh" ? "别墅项目预算测算器" : "Villa project budget estimator";
+    locale === "zh"
+      ? "住宅 & 酒店商业预算测算器"
+      : "Project budget estimator · Residential & Hospitality";
 
   return (
     <section

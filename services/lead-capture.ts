@@ -11,16 +11,27 @@ type EstimatorLeadPayload = {
   email?: string;
   whatsapp?: string;
   notes?: string;
+  track?: string;
   projectType?: string;
   builtUpArea?: number;
+  hotelKeys?: number;
+  avgRoomArea?: number;
+  lobbyArea?: number;
+  restaurantArea?: number;
   projectLocation?: string;
   location?: string;
+  destinationRegion?: string;
   bedrooms?: number;
   bathrooms?: number;
+  style?: string;
   finishLevel?: string;
   serviceScope?: string;
+  categories?: string[];
+  investmentRange?: string;
+  timeline?: string;
   budget?: string;
   sourcePage?: string;
+  exitedAtStep?: string;
   utm?: {
     utmSource?: string;
     utmMedium?: string;
@@ -32,10 +43,6 @@ type EstimatorLeadPayload = {
   result?: EstimatorResult;
 };
 
-// 这条链路此前有个静默失败:磁盘写入在 Vercel 上必然失败(文件系统只读)，
-// 而邮件发送的返回值被丢弃、路由又无条件回 ok:true —— 于是 Resend 一旦出问题
-// (key 失效、域名未验证、限流)，询盘就无声无息地消失，访客却看到「已收到」。
-// 现在两条通路的结果都往上报,由路由决定是不是真的成功。
 export async function persistLeadCapture(kind: SubmissionKind, payload: Record<string, unknown>) {
   const id = randomUUID();
   const dir = path.join(process.cwd(), ".submissions", kind);
@@ -68,15 +75,26 @@ export async function persistLeadCapture(kind: SubmissionKind, payload: Record<s
         email: p.email,
         whatsapp: p.whatsapp,
         notes: p.notes,
+        track: p.track,
         projectType: p.projectType,
         builtUpArea: p.builtUpArea,
+        hotelKeys: p.hotelKeys,
+        avgRoomArea: p.avgRoomArea,
+        lobbyArea: p.lobbyArea,
+        restaurantArea: p.restaurantArea,
         city: p.projectLocation || p.location,
+        destinationRegion: p.destinationRegion,
         bedrooms: p.bedrooms,
         bathrooms: p.bathrooms,
+        style: p.style,
         finishLevel: p.finishLevel,
         serviceScope: p.serviceScope,
+        categories: p.categories,
+        investmentRange: p.investmentRange,
+        timeline: p.timeline,
         budget: p.budget,
         sourcePage: p.sourcePage,
+        exitedAtStep: p.exitedAtStep,
         utm: p.utm,
         result: p.result,
         submittedAt: new Date(),
@@ -91,7 +109,6 @@ export async function persistLeadCapture(kind: SubmissionKind, payload: Record<s
   }
 
   if (!persisted && !notified) {
-    // 两条通路都没成 —— 这条询盘没有任何地方留下记录
     console.error(
       `[lead-capture] LEAD LOST: kind=${kind} id=${id} persisted=false notified=false reason=${notifyReason ?? "n/a"}`
     );

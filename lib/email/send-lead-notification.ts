@@ -1,10 +1,19 @@
 import { getResendClient, getEmailConfig } from "./client";
-import { renderLeadNotificationEmail, type LeadNotificationData } from "./templates/lead-notification";
+import {
+  renderLeadNotificationEmail,
+  type LeadNotificationData
+} from "./templates/lead-notification";
 
 type SendResult =
   | { ok: true; messageId?: string }
   | { ok: false; reason: string };
 
+/**
+ * Sends internal lead notification ONLY to Decoropic's team inbox.
+ * By design, itemized BOQ breakdowns are NEVER auto-emailed to the visitor —
+ * our project advisor vets the inquiry first and decides whether to release
+ * the detailed BOQ (protecting pricing models from competitor scraping/abuse).
+ */
 export async function sendLeadNotification(data: LeadNotificationData): Promise<SendResult> {
   const resend = getResendClient();
 
@@ -20,7 +29,7 @@ export async function sendLeadNotification(data: LeadNotificationData): Promise<
     const response = await resend.emails.send({
       from: config.fromEmail,
       to: config.notificationEmail,
-      replyTo: config.notificationEmail,
+      replyTo: data.email || config.notificationEmail,
       subject,
       html
     });
@@ -30,7 +39,7 @@ export async function sendLeadNotification(data: LeadNotificationData): Promise<
       return { ok: false, reason: `resend_error: ${response.error.message}` };
     }
 
-    console.log(`[sendLeadNotification] Sent lead notification to ${config.notificationEmail} (id: ${response.data?.id})`);
+    console.log(`[sendLeadNotification] Sent internal approval notification to ${config.notificationEmail} (id: ${response.data?.id})`);
     return { ok: true, messageId: response.data?.id };
   } catch (err) {
     console.error("[sendLeadNotification] Unexpected error:", err);
