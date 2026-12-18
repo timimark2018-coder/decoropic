@@ -30,7 +30,7 @@ export function getAllGuides(): GuideFrontmatter[] {
   if (!fs.existsSync(GUIDES_DIR)) return [];
   return fs
     .readdirSync(GUIDES_DIR)
-    .filter((f) => f.endsWith(".md"))
+    .filter((f) => !f.startsWith(".") && f.endsWith(".md"))
     .map((filename) => {
       const raw = fs.readFileSync(path.join(GUIDES_DIR, filename), "utf-8");
       const { data, content } = matter(raw);

@@ -38,6 +38,11 @@ export async function GuideBody({ content, frontmatter, children }: GuideBodyPro
 
   const waText = `Hi Decoropic, I read your guide "${frontmatter.title}" and would like a project material proposal.`;
 
+  const forFoshan = ["foshan-sourcing-trip-guide", "hotel-ffe-budget-20-50-rooms"].includes(frontmatter.slug);
+  const contactUrl = forFoshan
+    ? `https://wa.me/8613392247649?text=${encodeURIComponent(waText)}`
+    : WHATSAPP_LINK(waText);
+
   return (
     <div className="bg-brand-ivory">
       {/* Article body — verbatim markdown */}
@@ -86,12 +91,12 @@ export async function GuideBody({ content, frontmatter, children }: GuideBodyPro
                   Get a 60-Second Estimate →
                 </Link>
                 <a
-                  href={WHATSAPP_LINK(waText)}
+                  href={contactUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center rounded-[4px] border border-brand-pine-dark/25 bg-white px-5 py-2.5 text-sm font-semibold text-brand-pine-dark transition-colors hover:border-brand-gold hover:text-brand-gold"
                 >
-                  WhatsApp Accra Team
+                  {forFoshan ? "WhatsApp Foshan Team" : "WhatsApp Accra Team"}
                 </a>
               </div>
             </div>
@@ -125,7 +130,7 @@ export async function GuideBody({ content, frontmatter, children }: GuideBodyPro
               Send your project brief →
             </Link>
             <a
-              href={WHATSAPP_LINK(waText)}
+              href={contactUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full border border-brand-pine-dark/25 px-8 py-4 text-brand-pine-dark hover:border-brand-gold transition-colors"
