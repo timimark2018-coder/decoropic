@@ -12,20 +12,20 @@ import { captureUtm } from "@/lib/utm-tracking";
 //
 // Consent is stored in localStorage under CONSENT_KEY.
 // On "granted": activates GA4 Consent Mode v2 + Meta Pixel consent.
-// On "denied" / not yet decided: scripts load silently with storage blocked.
+// Decline blocks all storage. Before a decision, analytics follows regional defaults.
 
 export const CONSENT_KEY = "decoropic_analytics_consent";
 
 const copy = {
   en: {
     message:
-      "We use analytics cookies to understand how visitors use our site and to improve your experience. No data is sent to advertising networks without your consent.",
+      "We use analytics cookies to understand how visitors use our site and to improve your experience. Accept to also allow advertising cookies, personalised ads and conversion measurement using your hashed email and phone number. Decline to turn off both analytics and advertising cookies.",
     accept: "Accept",
     decline: "Decline"
   },
   zh: {
     message:
-      "我们使用分析型 Cookie 了解访客如何使用本网站，以改善体验。未经您同意，不会向广告网络发送任何数据。",
+      "我们使用分析型 Cookie 了解访客如何使用本网站，以改善体验。接受即同时允许广告 Cookie、个性化广告及使用哈希处理后的邮箱和电话进行转化衡量。拒绝将关闭分析和广告 Cookie。",
     accept: "接受",
     decline: "拒绝"
   }
@@ -52,10 +52,17 @@ function grantConsent() {
 }
 
 function revokeConsent() {
+  if (gtagAvailable()) {
+    window.gtag!("consent", "update", {
+      analytics_storage: "denied",
+      ad_storage: "denied",
+      ad_user_data: "denied",
+      ad_personalization: "denied"
+    });
+  }
   if (fbqAvailable()) {
     pixelConsentRevoke();
   }
-  // gtag consent stays at default "denied" — no action needed
 }
 
 export function CookieConsentBanner({ locale = "en" }: CookieConsentBannerProps) {

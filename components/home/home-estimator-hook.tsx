@@ -25,7 +25,7 @@ import {
   X
 } from "lucide-react";
 import type { Locale } from "@/content/types";
-import { trackEvent } from "@/lib/analytics/gtag";
+import { setEnhancedConversionUserData, trackEvent, trackLead } from "@/lib/analytics/gtag";
 import { pixelTrack } from "@/lib/analytics/meta-pixel";
 import { WHATSAPP_DISPLAY, WHATSAPP_LINK } from "@/lib/constants/contact";
 import { estimatorConfig } from "@/lib/estimator/config";
@@ -600,12 +600,17 @@ export function HomeEstimatorHook({ locale, initialProjectType }: Props) {
       setSubmittedRefId(refId);
 
       trackEvent("form_submit", { form_name: "estimator_lead", source_page: window.location.pathname });
-      trackEvent("estimator_lead_submitted", {
+      setEnhancedConversionUserData({
+        email: form.email.trim(),
+        phone: form.whatsapp.trim()
+      });
+      trackLead("estimator_lead_submitted", {
         source_site: "decoropic",
         track: form.track,
         project_type: form.projectType,
         finish_level: form.finishLevel,
-        lead_grade: latestResult?.leadScore?.grade ?? "B"
+        lead_grade: latestResult?.leadScore?.grade ?? "B",
+        currency: "USD"
       });
       pixelTrack("CompleteRegistration", {
         project_type: form.projectType,
@@ -1827,6 +1832,28 @@ export function HomeEstimatorHook({ locale, initialProjectType }: Props) {
                   <span>{isZh ? "预约加纳现场复尺" : "Book Ghana Site Measurement"}</span>
                 </Link>
               )}
+            </div>
+
+            {/* Dual-Engine Cross-Link: Estimator → DIY China Sourcing Concierge */}
+            <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-brand-pine-dark/12 pt-5">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-[0.16em] text-brand-gold">
+                  {isZh ? "计划亲自飞来中国佛山采购？" : "Planning to fly to Foshan to source yourself?"}
+                </p>
+                <p className="mt-1 text-xs sm:text-sm text-brand-pine-dark/75">
+                  {isZh
+                    ? "查看我们的 M1–M6 模块化 DIY 来华保姆式协助：深化审图、1,000+ 源头选厂、7座专车陪同、100%驻厂验货与满柜出口。"
+                    : "Explore our modular M1–M6 DIY China Sourcing Concierge: CAD checks, vetted factory matching, 7-seater MPV tours, 100% QC & consolidation."}
+                </p>
+              </div>
+              <Link
+                href="/source-from-china/diy-sourcing-assistance?utm_source=internal&utm_medium=estimator_reveal&utm_campaign=dual_engine"
+                onClick={() => trackEvent("estimator_crosslink_diy_clicked", { source_site: "decoropic", track: form.track })}
+                className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-brand-pine-dark/30 bg-white px-5 py-2.5 text-xs font-bold text-brand-pine-dark hover:border-brand-gold hover:text-brand-gold transition-colors"
+              >
+                <span>{isZh ? "了解 DIY 来华采购协助" : "Explore DIY Foshan Concierge"}</span>
+                <ChevronRight size={15} />
+              </Link>
             </div>
           </div>
         </div>

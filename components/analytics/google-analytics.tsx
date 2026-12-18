@@ -14,6 +14,14 @@ const gaId =
 const adsId = process.env.NEXT_PUBLIC_GOOGLE_ADS_ID || "";
 const primaryId = gaId || adsId;
 
+// EEA + UK + CH ISO-3166 region codes requiring strict opt-in before storage
+const EEA_REGIONS = [
+  "AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR",
+  "DE", "GR", "HU", "IS", "IE", "IT", "LV", "LI", "LT", "LU",
+  "MT", "NL", "NO", "PL", "PT", "RO", "SK", "SI", "ES", "SE",
+  "GB", "CH"
+];
+
 export function GoogleAnalytics() {
   const pathname = usePathname();
   const searchParams = useSearchParams();
@@ -55,29 +63,46 @@ export function GoogleAnalytics() {
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           window.gtag = gtag;
-          /* Consent Mode v2: default denied — CookieConsentBanner grants on user accept */
+
+          /* Consent Mode v2 (Regional): strict opt-in denied in EEA/UK/CH;
+             elsewhere only analytics defaults to granted. Ads require explicit consent. */
           gtag('consent','default',{
+            region: ${JSON.stringify(EEA_REGIONS)},
             analytics_storage:'denied',
             ad_storage:'denied',
             ad_user_data:'denied',
             ad_personalization:'denied',
             wait_for_update:2000
           });
-          /* 回访者已同意过就在这里恢复:横幅的 effect 比本脚本先跑，那时 gtag 还不存在，
-             它的 grantConsent() 会落空，结果每次加载都停在 denied */
+          gtag('consent','default',{
+            analytics_storage:'granted',
+            ad_storage:'denied',
+            ad_user_data:'denied',
+            ad_personalization:'denied'
+          });
+
           try {
-            if (localStorage.getItem('${CONSENT_KEY}') === 'granted') {
+            var storedConsent = localStorage.getItem('${CONSENT_KEY}');
+            if (storedConsent === 'granted') {
               gtag('consent','update',{
                 analytics_storage:'granted',
                 ad_storage:'granted',
                 ad_user_data:'granted',
                 ad_personalization:'granted'
               });
+            } else if (storedConsent === 'denied') {
+              gtag('consent','update',{
+                analytics_storage:'denied',
+                ad_storage:'denied',
+                ad_user_data:'denied',
+                ad_personalization:'denied'
+              });
             }
           } catch (e) {}
+
           gtag('js', new Date());
           ${gaId ? `gtag('config','${gaId}',{send_page_view:false});` : ""}
-          ${adsId ? `gtag('config','${adsId}');` : ""}
+          ${adsId ? `gtag('config','${adsId}',{allow_enhanced_conversions:true});` : ""}
         `}
       </Script>
     </>

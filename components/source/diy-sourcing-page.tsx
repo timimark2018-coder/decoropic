@@ -138,6 +138,21 @@ export function DiySourcingPage({ locale }: Props) {
                   ? "佛山顺德总部直连 WhatsApp：+86 133 9224 7649 · 24 小时内免费反馈"
                   : "Direct Foshan HQ WhatsApp: +86 133 9224 7649 · Free reply within 24 hours"}
               </p>
+
+              {/* Dual-Engine Cross-Link: DIY Sourcing → 60-Second Budget Estimator */}
+              <div className="mt-5">
+                <Link
+                  href={localizePath("/estimator?utm_source=internal&utm_medium=diy_hero&utm_campaign=dual_engine", locale)}
+                  className="inline-flex items-center gap-2 text-sm font-semibold text-brand-pine-dark/85 underline decoration-brand-gold/70 underline-offset-4 transition-colors hover:text-brand-gold"
+                >
+                  <span>
+                    {locale === "zh"
+                      ? "出发前还不确定带多少预算或需要几个柜？1 分钟免费测算 FOB 货值与柜数"
+                      : "Not sure what China budget or container count to plan before flying? Run our 60-second Budget Estimator"}
+                  </span>
+                  <ArrowRight size={15} strokeWidth={1.8} />
+                </Link>
+              </div>
             </div>
 
             <div className="lg:col-span-5">
@@ -895,6 +910,20 @@ export function DiySourcingPage({ locale }: Props) {
                 <MessageCircle size={16} strokeWidth={1.8} />
                 <span>{t(c.hero.whatsappCta, locale)}</span>
               </a>
+              <Link
+                href={localizePath("/estimator?utm_source=internal&utm_medium=diy_footer&utm_campaign=dual_engine", locale)}
+                className="inline-flex items-center gap-2 border border-brand-gold/55 px-7 py-4 text-brand-gold transition-colors hover:bg-brand-gold/10"
+                style={{
+                  fontFamily: "var(--serif)",
+                  fontSize: "0.85rem",
+                  letterSpacing: "0.12em",
+                  textTransform: "uppercase",
+                  fontWeight: 700
+                }}
+              >
+                <span>{locale === "zh" ? "1 分钟免费测算项目预算" : "60-Sec Budget Estimator"}</span>
+                <ArrowRight size={16} strokeWidth={1.8} />
+              </Link>
             </div>
           </Reveal>
         </div>
