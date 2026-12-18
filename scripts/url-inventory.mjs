@@ -16,7 +16,7 @@ const OUT = path.join(ROOT, "docs/url-inventory.md");
 
 const rows = fs
   .readdirSync(GUIDES)
-  .filter((f) => f.endsWith(".md"))
+  .filter((f) => !f.startsWith(".") && f.endsWith(".md"))
   .map((f) => {
     const { data } = matter(fs.readFileSync(path.join(GUIDES, f), "utf8"));
     return {
