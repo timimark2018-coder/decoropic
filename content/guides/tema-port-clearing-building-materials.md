@@ -1,11 +1,11 @@
 ---
-title: "Clearing Goods at Tema Port: Building Materials Guide"
-description: "Clearing goods at Tema port for a building project: documents, ICUMS steps, duties and levies by name, GSA requirements, realistic timelines and common delays."
+title: "Clearing Charges at Tema Port (2026): ICUMS Duties & CIF Guide"
+description: "2026 clearing charges at Tema Port for building materials: CIF Tema valuation, ICUMS duty bands, VAT 15% + NHIL 2.5% + GETFund 2.5%, GSA EasyPASS & free calculator."
 slug: "tema-port-clearing-building-materials"
 targetKeyword: "clearing goods at Tema port"
 category: "Ghana guides"
 order: 14
-lastmod: "2026-12-09"
+lastmod: "2026-12-22"
 keyTakeaways:
   - "Importers do not self-clear at Tema — a GRA-licensed customs house agent lodges your declaration in ICUMS, pays bank duties/levies and secures terminal release."
   - "Prepare consistent commercial invoice, packing list, bill of lading, HS codes and any required GSA conformity documents before the vessel arrives to avoid holds."
@@ -15,7 +15,9 @@ keyTakeaways:
 
 # Clearing Goods at Tema Port: A Building-Materials Importer's Guide
 
-Clearing goods at Tema port is the stage of a Ghana finishing project that importers understand least and fear most. The process itself is orderly: a licensed agent lodges a declaration in ICUMS, the system classifies and values the goods, duties and levies are paid at a bank, and the container is released through a risk channel. Delays come from missing documents, inconsistent values and regulatory holds, not from the system. This guide lists the documents, names the charges, describes the ICUMS flow and sets out where building-materials shipments most often get stuck.
+Clearing goods at Tema port is the stage of a Ghana finishing project that importers understand least and fear most. The process itself is orderly: a licensed agent lodges a declaration in ICUMS, the system classifies and values the goods on **CIF Tema** value, duties and levies are paid at a bank, and the container is released through a risk channel. Delays come from missing documents, inconsistent values and regulatory holds, not from the system. This guide lists the documents, names every Tema port clearing charge, describes the ICUMS flow and sets out where building-materials shipments most often get stuck.
+
+**Want to estimate your 2026 clearing charges on a CIF Tema shipment right now?** Run your product categories and FOB/freight values through our free [Ghana Tema Port Duty, Tax & Container Calculator](/tools/tema-duty-calculator) to preview ICUMS duty bands, VAT 15%, NHIL 2.5%, GETFund 2.5% and 20GP/40HQ load fit.
 
 ## Who does what
 
@@ -103,6 +105,9 @@ Once the container is released, it is hauled to your site or to a warehouse for 
 Decoropic, the brand of Foshan Home Style Import & Export Co., Ltd. (established 2011 in Foshan), ships consolidated finishing containers from its Foshan warehouse to Tema and works with clearing partners at the port. Its Accra office at 15 Bermudagrass St (GhanaPost GPS GE-310-2536) coordinates clearance, haulage and delivery to site before installation supervision begins. Documents are prepared at the Foshan end to match the packing list and invoice exactly, which is the single most effective way to avoid delays.
 
 ## FAQ
+
+**How are clearing charges at Tema Port calculated on CIF Tema value?**
+ICUMS starts from your CIF Tema value (FOB goods cost + ocean freight + marine insurance), applies the ECOWAS CET import duty band by HS code (commonly 20% for finished building materials), then assesses VAT 15%, NHIL 2.5% and GETFund 2.5% on the duty-inclusive value, plus smaller CIF-based levies, terminal handling, agent fees and local haulage. Preview your numbers with our [Tema Duty & Container Calculator](/tools/tema-duty-calculator).
 
 **Can I clear a container at Tema without an agent?**
 In practice, no. A licensed clearing agent lodges the ICUMS declaration and handles the terminal and shipping-line formalities.

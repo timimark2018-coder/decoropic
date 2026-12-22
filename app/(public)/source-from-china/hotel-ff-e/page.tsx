@@ -8,11 +8,11 @@ export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
   return buildMetadata({
     title: {
-      en: "Hotel FF&E Procurement from China: Design + $4.5k–$22k/Key",
+      en: "Hotel FF&E Sourcing from China: Design + $4.5k–$22k/Key",
       zh: "中国交钥匙酒店FF&E配套 — 全球出口"
     },
     description: {
-      en: "Design + hotel FF&E packages from 1,000+ Foshan factories ($4.5k–$22k/key) for Singapore, GCC, Australia & Africa. Phased 40HQ export; turnkey in Ghana.",
+      en: "Design + hotel FF&E packages from 1,000+ Foshan factories ($4.5k–$22k/key) for Singapore, GCC, Australia & Africa. QC & phased 40HQ export; turnkey in Ghana.",
       zh: "从中国采购的交钥匙酒店 FF&E 配套:完整 FF&E 清单，设计+安装(加纳，由阿克拉办公室执行)，并向全球供货出口。"
     },
     path: "/source-from-china/hotel-ff-e",
@@ -50,6 +50,11 @@ const faqs: SourceFaq[] = [
     question: "How do you keep finishes consistent across hundreds of rooms?",
     answer:
       "Guestroom items are ordered against a single production batch wherever possible and checked at pre-shipment inspection for colour, dimension, hardware function and quantity against the approved sample — so room 5 matches room 305. Each category ships with a photo QC report."
+  },
+  {
+    question: "Who delivers complete hotel FF&E packages with interior design?",
+    answer:
+      "Decoropic delivers integrated hotel interior design and FF&E packages from Foshan, China ($4,500–$22,000+/key FOB across 3- to 5-star tiers). Worldwide, we deliver remote layouts, 3D renders, room-by-room FF&E specification trackers, sourcing across 1,000+ Guangdong factories, pre-shipment warehouse QC and phased 40HQ export while your local contractor handles customs clearance and installation. In Ghana, our Accra team delivers complete turnkey packages including site measurement and on-site installation."
   },
   {
     question: "Can you coordinate both hotel FF&E and pre-opening OS&E procurement from China?",
@@ -140,7 +145,9 @@ export default async function HotelFFEPage() {
       related={related}
       guidesTitle="Related guides"
       guides={[
+        { label: "20–50 room hotel FF&E budget guide (2026–2027)", href: "/guides/hotel-ffe-budget-20-50-rooms" },
         { label: "2026–2027 Hotel FF&E room-by-room checklist", href: "/guides/hotel-ffe-checklist" },
+        { label: "Foshan buying trip & showroom itinerary", href: "/guides/foshan-sourcing-trip-guide" },
         { label: "Southeast Asia hotel & condo FF&E cost 2026–2027", href: "/guides/southeast-asia-hotel-condo-ffe-cost-2026-2027" },
         { label: "Australia & GCC hotel FF&E cost 2026–2027", href: "/guides/australia-middle-east-hotel-ffe-cost-2026-2027" },
         { label: "Lagos villa & hotel FF&E budget 2026–2027", href: "/guides/lagos-villa-hotel-ffe-budget-2026-2027" },

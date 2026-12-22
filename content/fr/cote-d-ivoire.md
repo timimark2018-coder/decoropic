@@ -1,16 +1,25 @@
 ---
 url: /fr/cote-d-ivoire
-title: "Aménagement intérieur clé en main à Abidjan | Decoropic"
-description: "Aménagement intérieur clé en main à Abidjan : conception, sourcing à Foshan, contrôle qualité et expédition au port d'Abidjan. Cuisines, portes, mobilier."
-h1: "Aménagement intérieur clé en main à Abidjan, de Foshan à votre chantier"
-primary_keyword: "aménagement intérieur clé en main Abidjan"
+title: "Meuble sur mesure & aménagement intérieur à Abidjan | Decoropic"
+description: "Meuble sur mesure à Abidjan (cuisines, dressings, mobilier hôtelier) et matériaux de finition depuis Foshan : conception à distance, QC et expédition au port d'Abidjan."
+h1: "Meubles sur mesure & aménagement intérieur à Abidjan, de Foshan à votre chantier"
+primary_keyword: "meuble sur mesure Abidjan"
 hreflang: fr-CI
 hreflang_en: /markets/west-africa
 schema: Service
-lastmod: "2026-11-16"
+lastmod: "2026-12-22"
 ---
 
-Decoropic propose un aménagement intérieur clé en main à Abidjan pour les villas, immeubles résidentiels et hôtels. Nous partons de vos plans et de votre budget, nous sélectionnons les produits auprès d'usines de Foshan et du Guangdong, nous les contrôlons dans notre entrepôt, puis nous les expédions vers le port d'Abidjan. Votre transitaire, ou un transitaire que nous recommandons, prend le relais pour le dédouanement. Nous restons disponibles à distance jusqu'à la fin de la pose.
+Decoropic accompagne les propriétaires, promoteurs et hôteliers pour la fabrication de **meubles sur mesure à Abidjan** (cuisines équipées, dressings, meubles vasques et mobilier hôtelier FF&E) ainsi que l'approvisionnement complet en matériaux de finition depuis Foshan, en Chine. Nous partons de vos plans et de votre budget, assurons la conception à distance, sélectionnons et fabriquons vos lots auprès de plus de 1 000 usines partenaires du Guangdong, réalisons le contrôle qualité dans notre entrepôt de Foshan, puis expédions vers le Port Autonome d'Abidjan. Votre transitaire local prend le relais pour le dédouanement et vos artisans locaux assurent la pose avec nos plans de montage et notre assistance WhatsApp (la pose clé en main sur site est uniquement assurée au Ghana).
+
+## Meuble sur mesure à Abidjan : cuisines, dressings et mobilier hôtelier
+
+À Cocody, Marcory, Riviera ou Assinie, les projets de villas, d'immeubles résidentiels et d'hôtels cherchent souvent un **meuble sur mesure à Abidjan** aux finitions constantes (quincaillerie à fermeture douce, panneaux résistants à l'humidité tropicale, plans de travail en quartz ou pierre frittée). Produire directement à Foshan permet d'aligner menuiserie, carrelage, portes et luminaires sur un seul cahier des charges :
+
+- **Cuisines sur mesure** : caissons contreplaqué marin ou panneau hydrofuge, façades laquées/PET/placage bois, plans quartz, évier et mitigeur coordonnés ;
+- **Dressings et placards intégrés** : découpés au millimètre selon vos relevés de chantier, emballés et numérotés par chambre ;
+- **Mobilier résidentiel et hôtelier (FF&E)** : lits, têtes de lit, bureaux, canapés contract, meubles TV et mobilier de lobby ;
+- **Expédition flexible** : sans minimum de commande, en groupage LCL pour une cuisine ou une villa, ou en conteneur complet 20GP / 40HQ pour un immeuble ou un hôtel (simulez votre volume avec notre [calculateur de conteneur](/tools/container-calculator)).
 
 ## Un interlocuteur unique pour vos finitions
 
@@ -72,6 +81,9 @@ Le BSC doit être établi avant le chargement au port d'origine. Nous préparons
 
 ## Questions fréquentes
 
+**Fabriquez-vous des meubles sur mesure pour villas, appartements et hôtels à Abidjan ?**
+Oui. Nous concevons et faisons fabriquer sur mesure à Foshan vos cuisines, dressings, meubles de salle de bain et mobilier hôtelier selon vos plans de chantier. Chaque carton est contrôlé avant chargement, numéroté par pièce et expédié au Port Autonome d'Abidjan (LCL ou conteneur 20GP/40HQ) avec plans de pose bilingues français/anglais.
+
 **Y a-t-il un minimum de commande ?**
 Non. Nous acceptons les projets d'une seule pièce comme ceux d'un immeuble entier.
 
@@ -93,4 +105,4 @@ Envoyez vos plans par WhatsApp au **+233 59 247 0446**, ou décrivez votre proje
 
 Bureau d'Accra : 15 Bermudagrass St, Dome Pillar 2, Accra (Ghana).
 
-**Internal links:** [Afrique de l'Ouest](/markets/west-africa) · [Nos projets](/projects) · [Solutions hôtels](/solutions/hotels) · [Solutions villas](/solutions/villas)
+**Internal links:** [Afrique de l'Ouest](/markets/west-africa) · [Matériaux d'appartement à Abidjan](/guides/abidjan-apartment-finishing-materials) · [Calculateur de conteneur](/tools/container-calculator) · [Nos projets](/projects) · [Solutions hôtels](/solutions/hotels) · [Solutions villas](/solutions/villas)

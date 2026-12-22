@@ -6,7 +6,7 @@ targetKeyword: "import building materials from China to Nigeria"
 category: "West Africa guides"
 country: "Nigeria"
 order: 40
-lastmod: "2026-12-09"
+lastmod: "2026-12-22"
 keyTakeaways:
   - "In Nigeria, paperwork sequence matters more than ocean transit: open Form M, obtain SONCAP certification for regulated building/electrical items and secure PAAR before arrival."
   - "Confirm with your Lagos clearing agent which gateway (Apapa, Tin Can Island or Lekki Deep Sea Port) best suits your vessel routing and site location."
@@ -59,7 +59,7 @@ Most clients consolidate several categories in one or two containers. Use this l
 | Category | Typical China sourcing | Local sourcing in Nigeria | Notes |
 |---|---|---|---|
 | Custom kitchens & wardrobes | Yes — made to your drawings | Rarely at the same finish level | Needs site measurements before production |
-| Doors & windows | Yes — aluminium and uPVC systems, interior doors | Possible for basic items | Confirm opening sizes on site |
+| Doors & windows | Yes — security steel doors, aluminium & uPVC systems, interior doors | Possible for basic items | Confirm rough opening sizes on site; steel doors often ship with tiles/cabinets |
 | Sanitaryware & hardware | Yes | Possible | SONCAP likely applies |
 | Lighting | Yes | Possible | Check voltage/plug standard; SONCAP likely applies |
 | Furniture (incl. hotel FF&E) | Yes | Possible for basic items | Volume dictates container count |
@@ -67,6 +67,15 @@ Most clients consolidate several categories in one or two containers. Use this l
 | Cement, rebar, blocks, sand | No | Yes | Never ship from China |
 
 Decoropic offers three tiers — Functional, Mid-Range and Premium — across all categories so one project can mix, for example, Premium kitchens with Functional sanitaryware in staff areas.
+
+### Importing security & steel doors from China to Nigeria
+
+Security steel doors (main entrance doors, fire-rated hotel corridor doors and armored apartment doors) are one of the highest-savings categories to import from China to Nigeria — provided four details are locked before factory production:
+
+- **Exact masonry opening & swing direction**: Confirm structural wall opening width, height, wall thickness (frame depth) and inward/outward hinge handing on site so frames install cleanly without chiselling finished walls.
+- **Steel sheet gauge & core fill**: Specify door leaf steel thickness (typically 0.8–1.2 mm for residential security doors, 1.2–1.5 mm+ for heavy commercial/armored units), frame thickness (1.5–2.0 mm), multi-point lock cylinder grade, and honeycomb vs rockwool/fire-rated core.
+- **SONCAP & Form M HS classification**: Confirm with your inspection agency whether your door HS codes require a SONCAP Product Certificate (PC) before opening Form M, and ensure commercial invoice descriptions state material (galvanised/cold-rolled steel) and quantities accurately.
+- **Export crating & consolidation**: Steel doors are heavy and dent easily if loaded loose. We inspect locks, hinges, thresholds and powder-coat finishes at our Foshan warehouse, wrap edges in foam and timber crates, and consolidate doors alongside kitchens, tiles and sanitaryware in one 20GP or 40HQ container (estimate volume with our [Global Container Calculator](/tools/container-calculator) or review [Lagos 2026–2027 Villa & Hotel FF&E Budgets](/guides/lagos-villa-hotel-ffe-budget-2026-2027)).
 
 ## A realistic timeline
 
@@ -92,6 +101,9 @@ Decoropic is the trading name of Foshan Home Style Import & Export Co., Ltd., es
 
 ## FAQ
 
+**How do you import steel doors from China to Nigeria without sizing or customs issues?**
+Lock exact masonry opening widths, heights, wall thicknesses and hinge swing directions before production; specify steel sheet thickness, core type and lockset grade in writing; verify SONCAP applicability before opening Form M at your Nigerian bank; and ship doors foam-wrapped and crated in a consolidated 20GP/40HQ container to Apapa, Tin Can Island or Lekki Deep Sea Port.
+
 **Can Decoropic open the Form M for me?**
 No. Form M is opened by the importer's Nigerian bank. We supply the pro forma invoice and product details the bank needs.
 
@@ -106,6 +118,6 @@ Your local fitters, working from our shop drawings and video guides. Units are p
 
 ## Next step
 
-Send your floor plans and target tier to [[/contact](/contact)](/contact) or WhatsApp +233 59 247 0446, and we will return a product list and pro forma invoice you can take to your bank for Form M.
+Send your floor plans and target tier via our [contact page](/contact) or WhatsApp **+233 59 247 0446**, and we will return a product list and pro forma invoice you can take to your bank for Form M.
 
-Related: [West Africa market](/markets/west-africa) · [Source from China](/source-from-china) · [Budget estimator](/estimator)
+Related: [Lagos Villa & Hotel FF&E Budget 2026–2027](/guides/lagos-villa-hotel-ffe-budget-2026-2027) · [Global Container Calculator](/tools/container-calculator) · [West Africa market](/markets/west-africa) · [Source from China](/source-from-china) · [Budget estimator](/estimator)

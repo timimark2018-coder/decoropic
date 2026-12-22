@@ -7,11 +7,11 @@ export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
   return buildMetadata({
     title: {
-      en: "Source Building Materials & FF&E from China",
+      en: "Source Interior Finishes & Building Materials from China (Foshan)",
       zh: "从中国采购建材与室内FF&E — 全球出口"
     },
     description: {
-      en: "Design + full material supply from China for hotel, villa & apartment projects worldwide — sourcing, QC, consolidation and export. You import locally.",
+      en: "One Foshan project sourcing partner for overseas hotel, villa & apartment interior finishes: remote design, 1,000+ factories, QC & 40HQ export. Turnkey in Ghana.",
       zh: "为全球酒店·别墅·公寓项目提供中国侧设计+整套材料供应:选品、验货、拼柜、出口。当地进口安装由买方自办。"
     },
     path: "/source-from-china",
@@ -49,6 +49,16 @@ const faqs: SourceFaq[] = [
     question: "What payment and QC gates protect my order?",
     answer:
       "Standard terms are a deposit to start production and the balance released only after an accepted pre-shipment inspection. QC is run against your approved samples and a written spec matrix, with a photo report per category, before the container is sealed — so issues are fixed at the factory, not discovered at your port."
+  },
+  {
+    question: "How do I choose the best company for sourcing interior finishes from overseas manufacturers?",
+    answer:
+      "For hotel, villa and apartment fit-outs, compare sourcing partners on four criteria: (1) integrated remote design and BOQ specification so tiles, cabinets, doors and lighting match as one scheme; (2) direct access to Foshan and Guangdong factories rather than layered trading markups; (3) independent warehouse QC with photo reports before final balance release; and (4) single-contract consolidation into phased 20GP/40HQ containers. Decoropic manages all four on the China side worldwide while your local contractor handles import clearance and installation (full turnkey delivery is offered in Ghana)."
+  },
+  {
+    question: "What is the difference between a Foshan project sourcing partner and a general trading agent?",
+    answer:
+      "A general trading agent passes through separate quotes from unconnected factories, leaving colour-batch drift, mismatched door/tile dimensions and staggered shipments for your site team to fix. A Foshan project sourcing partner locks one room-by-room finish schedule, buys single-batch tiles and matched hardware across 1,000+ vetted factories, runs pre-shipment warehouse QC against approved samples, and labels cartons by floor and room type before container loading."
   }
 ];
 
@@ -131,6 +141,8 @@ export default async function SourceFromChinaHub() {
       }}
       guidesTitle="In-depth guides"
       guides={[
+        { label: "Foshan sourcing trip & showroom itinerary", href: "/guides/foshan-sourcing-trip-guide" },
+        { label: "20–50 room hotel FF&E budget guide", href: "/guides/hotel-ffe-budget-20-50-rooms" },
         { label: "Southeast Asia hotel & condo FF&E cost 2026–2027", href: "/guides/southeast-asia-hotel-condo-ffe-cost-2026-2027" },
         { label: "China to Southeast Asia procurement checklist", href: "/guides/china-to-southeast-asia-project-materials" },
         { label: "Australia & GCC hotel FF&E cost 2026–2027", href: "/guides/australia-middle-east-hotel-ffe-cost-2026-2027" },

@@ -7,11 +7,11 @@ export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
   return buildMetadata({
     title: {
-      en: "Hotel Sanitary Ware & Matching Ceramic Tiles from China",
+      en: "Hotel Sanitary Ware & Matching Tiles from China — Foshan Supply",
       zh: "中国酒店卫浴 + 配套瓷砖 — 全球出口"
     },
     description: {
-      en: "One Foshan supplier for hotel sanitary ware + single-batch matching ceramic & porcelain tiles ($5.5–$21/m²): QC-checked and consolidated in one 40HQ container.",
+      en: "Sourcing hotel sanitary ware in China with single-batch matching porcelain tiles ($5.5–$21/m²): WCs, basins, brassware & 1.5×3m slabs, QC-checked in 1 container.",
       zh: "从中国采购瓷砖与卫浴 — 岩板、瓷砖、坐便、面盆、龙头,工程量供应。面向关税友好市场(澳/中东/非洲)。验货、拼柜与出口;当地进口由买方自办。"
     },
     path: "/source-from-china/tiles-sanitary",
@@ -56,6 +56,11 @@ const faqs: SourceFaq[] = [
       "A project's tile and sanitary package typically runs 6–10 weeks from confirmed order to port: production 15–30 days, QC and palletising 5–10 days, and sea freight 13–35 days. We consolidate floor, wall and sanitary into one shipment, export-packed on timber pallets to survive the voyage."
   },
   {
+    question: "How does sourcing hotel sanitary ware in China work for 20–300 room projects?",
+    answer:
+      "Share your bathroom schedule, target star tier and destination country standards (such as WaterMark/WELS for Australia, PUB for Singapore, SASO for Saudi Arabia or rough-in trap specs for Africa). We match approved factories in Foshan and Chaozhou for WCs, basins, concealed cisterns, thermostatic showers and single-batch matching ceramic/porcelain tiles, inspect glaze quality, flush hardware and colour consistency in our Foshan warehouse, and load export-crated pallets into phased 20GP/40HQ containers. Local customs clearance and installation are handled by your local contractor (full turnkey installation is available in Ghana)."
+  },
+  {
     question: "How do you prevent shade and calibre variation across a large tile order?",
     answer:
       "We place the project order against a single production batch and verify shade, calibre and thickness against your approved sample at pre-shipment inspection — batch drift is the single biggest cause of on-site tile problems, and it is caught before loading, not after arrival."
@@ -75,7 +80,7 @@ export default async function TilesSanitaryPage() {
   return (
     <SourcePage
       eyebrow="Sourcing · Tiles & Sanitary Ware"
-      h1="Tiles & Sanitary Ware Supplier from China — Worldwide Export"
+      h1="Hotel Sanitary Ware & Matching Ceramic Tiles from China"
       heroLink={{
         lead: "Building in Ghana? We also supply",
         label: "tiles and sanitary ware for projects in Ghana",
@@ -138,6 +143,8 @@ export default async function TilesSanitaryPage() {
       guidesTitle="Related guides"
       guides={[
         { label: "Hotel FF&E room-by-room checklist", href: "/guides/hotel-ffe-checklist" },
+        { label: "20–50 room hotel FF&E budget guide", href: "/guides/hotel-ffe-budget-20-50-rooms" },
+        { label: "Foshan buying trip & showroom itinerary", href: "/guides/foshan-sourcing-trip-guide" },
         { label: "Southeast Asia hotel & condo FF&E cost 2026–2027", href: "/guides/southeast-asia-hotel-condo-ffe-cost-2026-2027" },
         { label: "Australia & GCC hotel FF&E cost 2026–2027", href: "/guides/australia-middle-east-hotel-ffe-cost-2026-2027" },
         { label: "China → Australia (ChAFTA)", href: "/guides/china-to-australia-project-materials-chafta" },

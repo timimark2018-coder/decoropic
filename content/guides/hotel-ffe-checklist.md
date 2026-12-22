@@ -1,23 +1,23 @@
 ---
-title: "Hotel FF&E Checklist (2026–2027): Room-by-Room BOQ & Budget"
-description: "Complete 2026–2027 hotel FF&E vs OS&E room-by-room checklist: guestroom, bathroom, lobby & restaurant specs, $4.5k–$22k/key Foshan FOB budgets & 40HQ guide."
+title: "Hotel FF&E Checklist & Spec Tracker (2026–2027): Room-by-Room BOQ"
+description: "Complete 2026–2027 hotel FF&E list, specification tracker & installation checklist: guestroom, bathroom & lobby BOQ, $4.5k–$22k/key Foshan FOB budgets."
 slug: "hotel-ffe-checklist"
 targetKeyword: "list of FF&E items for hotels"
 category: "Ghana guides"
 order: 51
-lastmod: "2026-12-09"
+lastmod: "2026-12-22"
 keyTakeaways:
   - "Separate FF&E (capital items: beds, casegoods, vanities, lighting, curtains, porcelain tiles) from OS&E (operating supplies: linen, towels, kettles, glassware) before issuing supplier RFQs."
   - "2026–2027 Foshan factory-direct FF&E planning ranges run $4,500–$7,500/key (3-star Functional), $7,500–$12,000/key (4-star Mid-Range) and $12,000–$22,000+/key (5-star Bespoke)."
-  - "Lock one master finish schedule across guestrooms, bathrooms, corridors, lobby and restaurant — ordering single-batch tiles (+5% attic stock) and spare hardware/LED drivers."
-  - "Mixed hotel FF&E categories consolidate room-by-room into phased 40HQ containers in Foshan for worldwide export (with full turnkey installation available in Ghana)."
+  - "Track every SKU in one master FF&E specification tracker (code, room type, finish, qty +5% attic stock, factory batch, QC sign-off and container number) before paying deposits."
+  - "Follow a strict hotel FF&E installation checklist — MEP and wet finishes first, fixed millwork and sanitary next, loose casegoods and soft furnishings last — with phased 40HQ consolidation from Foshan worldwide (full turnkey installation available in Ghana)."
 ---
 
 # Hotel FF&E Checklist (2026–2027): Complete Room-by-Room Item List & Spec Matrix
 
 A complete list of FF&E items for hotels saves money twice: once when you budget, because nothing is forgotten between architectural finishes and loose furniture, and again on site, because nothing arrives out of sequence. This room-by-room checklist separates **FF&E** (furniture, fixtures and equipment) from **OS&E** (operating supplies and equipment), sets out the technical specifications to lock before paying factory deposits, and applies to 3- to 5-star hotel builds and refurbishments worldwide — with regional notes on four-star statutory room standards (such as Ghana L.I. 2239) and container consolidation from Foshan, China.
 
-**Planning container loads or regional per-key budgets?** Estimate 20GP/40HQ volume with our [Global Container & Port Transit Calculator](/tools/container-calculator), or check regional FOB benchmarks in our [Southeast Asia 2026–2027 Hotel & Condo FF&E Cost Guide](/guides/southeast-asia-hotel-condo-ffe-cost-2026-2027) and [Australia & GCC Hotel FF&E Cost Guide](/guides/australia-middle-east-hotel-ffe-cost-2026-2027).
+**Planning container loads or regional per-key budgets?** Estimate 20GP/40HQ volume with our [Global Container & Port Transit Calculator](/tools/container-calculator), review per-key totals in our [20–50 Room Hotel FF&E Budget Guide](/guides/hotel-ffe-budget-20-50-rooms), or check regional FOB benchmarks in our [Southeast Asia 2026–2027 Hotel & Condo FF&E Cost Guide](/guides/southeast-asia-hotel-condo-ffe-cost-2026-2027) and [Australia & GCC Hotel FF&E Cost Guide](/guides/australia-middle-east-hotel-ffe-cost-2026-2027).
 
 ![Hotel guest room FF&E including bed, armchairs and luggage rack](/projects/08-tamale-hotel-room-renovation/bedroom-entry.webp)
 
@@ -132,14 +132,50 @@ Whatever the room, the same decisions come up. Settling them once, in a finish s
 | Spares | Extra hinges, handles, fabric | Local matching parts may be hard to find |
 | Packing | Flat-pack or assembled, carton labelling | Container volume and site assembly time |
 
+## Hotel FF&E specification tracker template
+
+Turning this FF&E list into comparable factory quotes requires one shared **FF&E specification tracker** across your designer, procurement team and site contractor. Set up your spreadsheet with these nine columns before issuing RFQs:
+
+| Column | What to record | Why it prevents costly rework |
+|---|---|---|
+| Item code | `GR-01` (Guestroom), `BA-01` (Bath), `LB-01` (Lobby) | Keeps drawings, factory labels and site cartons synced |
+| Zone & room count | Standard King × 28, Twin × 12, Suite × 4 | Multiplies unit quantities automatically without miscounts |
+| Dimensions & finish code | Exact W×D×H (mm), veneer/laminate swatch, fabric rub rating | Stops factories substituting cheaper board or off-shade fabric |
+| Voltage / plumbing spec | 220–240V 50Hz / 110V 60Hz, rough-in trap distance | Prevents non-compliant drivers, sockets or WC traps arriving on site |
+| Qty + attic stock | Net room count + 3–5% spare tiles, handles, LED drivers | Protects single-batch colour matching for future maintenance |
+| Target FOB & lead time | Unit USD FOB, deposit date, production days (typically 25–45) | Flags long-lead custom millwork on the critical path early |
+| Mock-up & sample sign-off | Swatch approved / mock-up room photo signed | Locks visual quality before mass production starts |
+| Pre-shipment QC status | Warehouse inspection report & carton drop-test pass | Holds final balance until defects are corrected in China |
+| Container & floor tag | `40HQ-01 / Floor 2` packing list reference | Lets site crews unload directly to the right floor |
+
+## Hotel FF&E installation checklist & site sequencing
+
+Even a well-bought FF&E package gets damaged if furniture arrives before wet trades finish. Use this **7-stage hotel FF&E installation checklist** to sequence container shipments and contractor handover:
+
+1. **Pre-arrival readiness**: Confirm lifts/hoists work, room doors and corridors are clear, and a dry staging area is locked before opening any container.
+2. **Wet finishes & MEP first**: Complete waterproofing, bathroom/corridor porcelain tiling, ceiling grid, AC ducting and first-fix electrical/plumbing before millwork enters the room.
+3. **Door frames, skirting & sanitaryware**: Install guestroom acoustic/fire door frames, wall-hung WC frames, vanities, shower screens and brassware; pressure-test every trap and mixer.
+4. **Fixed millwork & lighting second-fix**: Hang wardrobes, headboards, TV panels, wall sconces and ceiling pendants after final wall painting is dry.
+5. **Loose casegoods & upholstery**: Move in desks, armchairs, beds, mattresses, luggage racks and lobby sofas room-by-room using the floor/room carton labels.
+6. **Window treatments & mirrors**: Hang blackout/sheer curtain tracks, illuminated bathroom mirrors, room signage and artwork last to keep fabrics dust-free.
+7. **Room-by-room snagging**: Test every lock, bedside USB socket, dimmer, drawer runner and shower drain against the FF&E specification tracker before operator handover.
+
+*Note on scope*: Outside Ghana, Decoropic delivers remote design, specification tracking, Foshan factory sourcing, pre-shipment QC and phased container export; local customs clearance and on-site installation are executed by your local contractor. Full turnkey delivery including on-site installation supervision is available in Ghana.
+
 ## Where Decoropic fits
 
-Decoropic sources hotel FF&E across Guangdong, including casegoods, upholstery, bathroom fittings, doors, lighting and finishes, checks it in our Foshan warehouse and consolidates it into containers for Ghana, with no minimum order. We work with clearing partners at Tema and supervise installation in Ghana. See our [hotel FF&E sourcing page](/source-from-china/hotel-ff-e) and the [Tamale hotel room renovation](/projects/08-tamale-hotel-room-renovation) for a four-star guest-room design we prepared for a 2026 renovation in Tamale.
+Decoropic sources hotel FF&E across Guangdong (Foshan & Lecong) — including casegoods, upholstery, bathroom fittings, doors, lighting and single-batch finishes — inspects every category in our Foshan warehouse and consolidates shipments room-by-room into phased 40HQ containers worldwide, with no minimum order. In Ghana, we also coordinate Tema Port clearing partners and supervise on-site installation. Explore our [hotel FF&E sourcing page](/source-from-china/hotel-ff-e), our [Foshan sourcing trip guide](/guides/foshan-sourcing-trip-guide), or our [Tamale hotel room renovation](/projects/08-tamale-hotel-room-renovation) and [Accra 24-key boutique hotel](/projects/09-accra-24-key-hotel-ffe) case studies.
 
 ## FAQ
 
 **What is the difference between FF&E and OS&E?**
 FF&E covers long-life furniture, fixtures and equipment. OS&E covers smaller operating items, such as linen and glassware, that are replaced regularly.
+
+**What columns should a hotel FF&E specification tracker include?**
+At minimum, track item code, room zone and quantity (plus 3–5% attic stock), dimensions and finish code, local voltage/plumbing standard, unit FOB price, mock-up approval date, pre-shipment QC status and container/floor carton tag.
+
+**What is the correct hotel FF&E installation sequence?**
+Always finish wet trades, tiling, ceilings and final wall paint first; then install fixed sanitaryware, doors and built-in millwork; move in loose casegoods, beds and seating next; and finish with curtains, mirrors, artwork and room-by-room snagging.
 
 **What does a four-star guest room need in Ghana?**
 The national accommodation regulations list items such as a writing desk and chair, armchairs, a luggage rack, a wardrobe, a priced minibar, remote-controlled air conditioning, TV and telephone. Confirm the current list with the grading authority.
@@ -151,7 +187,7 @@ Once the layout, finish schedule and room counts are fixed, allowing for product
 It can simplify logistics, but the two are specified differently. Many owners source FF&E as a project package and OS&E closer to opening.
 
 **Can one container carry furniture, sanitaryware and lighting together?**
-Yes, if the goods are consolidated and packed by category. Our consolidation guide explains how.
+Yes, if the goods are consolidated and packed by category. Our [QC & consolidation checklist](/guides/china-export-qc-consolidation-checklist) explains how.
 
 ## Next step
 

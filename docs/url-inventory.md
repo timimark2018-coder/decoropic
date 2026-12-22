@@ -38,7 +38,7 @@
 | https://www.decoropic.com/guides/fitted-wardrobes-ghana-custom-import | Fitted Wardrobes in Ghana: Measure, Materials, Import | fitted wardrobes Ghana | 2026-12-09 |
 | https://www.decoropic.com/guides/ghana-electrical-standards-lighting-import | Lighting Import Ghana: 230V, Type G and GSA Conformity | lighting import Ghana standards | 2026-12-09 |
 | https://www.decoropic.com/guides/ghana-house-finishing-timeline | How Long to Finish a House in Ghana: Stage Timeline | how long to finish a house in Ghana | 2026-12-09 |
-| https://www.decoropic.com/guides/hotel-ffe-checklist | Hotel FF&E Checklist (2026–2027): Room-by-Room BOQ & Budget | list of FF&E items for hotels | 2026-12-09 |
+| https://www.decoropic.com/guides/hotel-ffe-checklist | Hotel FF&E Checklist & Spec Tracker (2026–2027): Room-by-Room BOQ | list of FF&E items for hotels | 2026-12-22 |
 | https://www.decoropic.com/guides/hotel-ffe-procurement-ghana | Hotel FF&E Procurement in Ghana: A 20 to 100 Room Guide | hotel FF&E procurement Ghana | 2026-12-09 |
 | https://www.decoropic.com/guides/import-kitchen-cabinets-china-to-ghana | Import Kitchen Cabinets from China to Ghana: Full Process | import kitchen cabinets from China to Ghana | 2026-12-09 |
 | https://www.decoropic.com/guides/interior-doors-ghana-wood-vs-wpc | Interior Doors in Ghana: Wood, WPC or Steel? | interior doors Ghana | 2026-12-09 |
@@ -51,20 +51,20 @@
 | https://www.decoropic.com/guides/ship-furniture-china-to-ghana | How to Ship Furniture from China to Ghana | ship furniture from China to Ghana | 2026-11-23 |
 | https://www.decoropic.com/guides/small-hotel-renovation-ghana-guesthouse | Guest House Renovation in Ghana: Refresh in Phases | guest house renovation Ghana | 2026-12-09 |
 | https://www.decoropic.com/guides/takoradi-western-region-house-finishing | Building Materials Takoradi: Finishing Western Region Homes | building materials Takoradi | 2026-12-09 |
-| https://www.decoropic.com/guides/tema-port-clearing-building-materials | Clearing Goods at Tema Port: Building Materials Guide | clearing goods at Tema port | 2026-12-09 |
+| https://www.decoropic.com/guides/tema-port-clearing-building-materials | Clearing Charges at Tema Port (2026): ICUMS Duties & CIF Guide | clearing goods at Tema port | 2026-12-22 |
 
 ## West Africa guides(10)
 
 | URL | Title | targetKeyword | lastmod |
 |---|---|---|---|
-| https://www.decoropic.com/guides/abidjan-apartment-finishing-materials | Abidjan Apartment Finishing Materials from China | matériaux de finition Abidjan | 2026-12-09 |
-| https://www.decoropic.com/guides/abidjan-hotel-fit-out-china-supply | Hotel Fit-Out Abidjan — FF&E Supply from China | hotel fit-out Abidjan | 2026-12-09 |
-| https://www.decoropic.com/guides/hotel-ffe-nigeria-china-supply | Hotel FF&E Supply from China to Nigeria — Guide | hotel furniture suppliers Nigeria | 2026-12-09 |
-| https://www.decoropic.com/guides/import-building-materials-china-to-cote-divoire | Import Building Materials from China to Côte d'Ivoire | import building materials from China to Côte d'Ivoire | 2026-12-09 |
-| https://www.decoropic.com/guides/import-building-materials-china-to-nigeria | Import Building Materials from China to Nigeria — Guide | import building materials from China to Nigeria | 2026-12-09 |
-| https://www.decoropic.com/guides/import-building-materials-china-to-togo | Import Building Materials from China to Togo — Guide | import building materials from China to Togo | 2026-12-09 |
+| https://www.decoropic.com/guides/abidjan-apartment-finishing-materials | Abidjan Apartment Finishing Materials from China | matériaux de finition Abidjan | 2026-12-22 |
+| https://www.decoropic.com/guides/abidjan-hotel-fit-out-china-supply | Hotel Fit-Out Abidjan — FF&E Supply from China | hotel fit-out Abidjan | 2026-12-22 |
+| https://www.decoropic.com/guides/hotel-ffe-nigeria-china-supply | Hotel FF&E Supply from China to Nigeria — Guide | hotel furniture suppliers Nigeria | 2026-12-22 |
+| https://www.decoropic.com/guides/import-building-materials-china-to-cote-divoire | Import Building Materials from China to Côte d'Ivoire | import building materials from China to Côte d'Ivoire | 2026-12-22 |
+| https://www.decoropic.com/guides/import-building-materials-china-to-nigeria | Import Building Materials from China to Nigeria — Guide | import building materials from China to Nigeria | 2026-12-22 |
+| https://www.decoropic.com/guides/import-building-materials-china-to-togo | Import Building Materials from China to Togo — Guide | import building materials from China to Togo | 2026-12-22 |
 | https://www.decoropic.com/guides/lagos-villa-hotel-ffe-budget-2026-2027 | Lagos Villa & Hotel FF&E Budget 2026–2027: China Import vs Local Nigeria |  | 2026-12-02 |
-| https://www.decoropic.com/guides/lagos-villa-interior-package-from-china | Lagos Villa Interior Finishing Materials from China | interior finishing materials Lagos | 2026-12-09 |
-| https://www.decoropic.com/guides/lome-port-clearing-building-materials | Lomé Port Clearing for Building Materials — Guide | Lomé port clearing | 2026-12-09 |
-| https://www.decoropic.com/guides/lome-villa-finishing-package | Villa Finishing Lomé — Interior Package from China | villa finishing Lomé | 2026-12-09 |
+| https://www.decoropic.com/guides/lagos-villa-interior-package-from-china | Lagos Villa Interior Finishing Materials from China | interior finishing materials Lagos | 2026-12-22 |
+| https://www.decoropic.com/guides/lome-port-clearing-building-materials | Lomé Port Clearing for Building Materials — Guide | Lomé port clearing | 2026-12-22 |
+| https://www.decoropic.com/guides/lome-villa-finishing-package | Villa Finishing Lomé — Interior Package from China | villa finishing Lomé | 2026-12-22 |
 
