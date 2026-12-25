@@ -5,7 +5,7 @@ description: "Furniture packages for Ghana villas, apartments and short-let unit
 h1: "Furniture Packages for Villas, Apartments and Short-Let Units in Ghana"
 primary_keyword: "furniture packages Ghana"
 schema: Service
-lastmod: "2026-11-23"
+lastmod: "2026-12-25"
 ---
 
 Furniture packages for Ghana save you from buying a house full of furniture one piece at a time. Decoropic plans each room — living, dining, bedrooms and outdoor areas — sources the pieces in Foshan and ships everything to Tema in one container. If you want to furnish your house in Ghana from China, we handle the selection, the checks, the packing and the assembly on site, so the rooms are ready to use.
@@ -85,8 +85,3 @@ Our Ghana team supervises assembly and placement on site, room by room.
 Send your floor plan and a list of rooms on WhatsApp at **+233 59 247 0446**, or use the [estimator](/estimator). For short-let blocks and multiple units, request a [commercial quote](/contact?type=commercial).
 
 **Internal links:** [Fitted wardrobes in Ghana](/guides/fitted-wardrobes-ghana-custom-import) · [Villas](/solutions/villas) · [Apartments](/solutions/apartments) · [Projects](/projects)
-
-**Image suggestions:**
-- villa-living-room-furniture-package-accra.webp — Furnished villa living room in Accra with sofa set, rug and TV unit
-- short-let-apartment-bedroom-set-ghana.webp — Short-let apartment bedroom with bed, bedside tables and blackout curtains
-- furniture-labelled-by-room-container-loading.webp — Furniture boxes labelled by room being loaded into a container in Foshan

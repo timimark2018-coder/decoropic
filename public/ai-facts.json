@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-25",
+  "brand": {
+    "name": "Decoropic",
+    "legal_name": "Foshan Home Style Import and Export Co., Ltd",
+    "alternate_names": ["Foshan Home Style", "豪斯特"],
+    "founded_foshan": 2011,
+    "founder_trade_experience_years": 26,
+    "delivered_projects": "200+",
+    "factory_network": "1,000+ Foshan & Guangdong factories",
+    "website": "https://www.decoropic.com",
+    "design_center": "https://diy.decoropic.com",
+    "llms_txt": "https://www.decoropic.com/llms.txt",
+    "llms_full_txt": "https://www.decoropic.com/llms-full.txt",
+    "sitemap": "https://www.decoropic.com/sitemap.xml",
+    "contact": {
+      "whatsapp_phone": "+233 59 247 0446",
+      "email": "info@decoropic.com",
+      "contact_page": "https://www.decoropic.com/contact"
+    },
+    "locations": {
+      "china_hq": "Room 1502, Building 1, Poly Business Center, No. 8 Wenhua South Road, Dongping New Town, Lecong Town, Shunde District, Foshan, Guangdong 528000, China",
+      "ghana_office": "15 Bermudagrass Street, Dome Pillar 2, Accra, Ghana"
+    }
+  },
+  "service_boundaries": {
+    "worldwide_export": {
+      "included": [
+        "Remote interior design, 3D renders and room-by-room material schedules (BOQ)",
+        "Factory vetting and direct procurement across 1,000+ Foshan & Guangdong suppliers",
+        "Single-batch production control for porcelain tiles and architectural finishes",
+        "Pre-shipment warehouse quality control with photo/video reports before balance payment",
+        "Multi-category LCL, 20GP and phased 40HQ container consolidation with floor/room carton tags",
+        "Export documentation (commercial invoice, packing list, bill of lading, Certificate of Origin / ChAFTA / ACFTA Form E)"
+      ],
+      "excluded": [
+        "Destination import customs clearance",
+        "Destination import duties, VAT and GST",
+        "Local inland haulage",
+        "On-site construction and installation outside Ghana"
+      ]
+    },
+    "ghana_turnkey": {
+      "exclusive_country": "Ghana",
+      "included": [
+        "On-site measurement via Accra office",
+        "Budget-led design and Foshan sourcing/consolidation",
+        "Tema Port clearing partner coordination and local haulage",
+        "On-site installation supervision"
+      ]
+    }
+  },
+  "pricing_benchmarks_2026_2027_fob_foshan_usd": {
+    "hotel_ffe_3_star_functional_per_key": "4500-7500",
+    "hotel_ffe_4_star_midrange_per_key": "7500-12000",
+    "hotel_ffe_5_star_bespoke_per_key": "12000-22000+",
+    "porcelain_ceramic_tiles_per_m2": "5.5-21",
+    "ghana_aluminium_windows_per_m2": "56-140",
+    "ghana_300m2_villa_package": {
+      "functional": "25000-52000",
+      "midrange": "52000-126000",
+      "premium": "126000-280000"
+    },
+    "moq": "No fixed SKU minimum (LCL, 20GP or 40HQ)",
+    "payment_terms": ["T/T", "L/C"]
+  },
+  "container_specs": {
+    "20GP": { "usable_cbm": "26-28", "max_payload_tons": "21-24", "best_for": "Heavy porcelain tiles, marble and stone slabs" },
+    "40HQ": { "usable_cbm": "66-68", "max_payload_tons": "24-26", "best_for": "Mixed hotel FF&E, kitchens, wardrobes, doors, lighting and sanitaryware" }
+  },
+  "regional_corridors": [
+    { "region": "Australia", "sea_transit_days": "14-22", "tariff_note": "ChAFTA 0% preferential duty on qualifying goods", "compliance": "ChAFTA CO, WaterMark/WELS, RCM", "url": "https://www.decoropic.com/markets/australia" },
+    { "region": "Middle East (UAE & Saudi Arabia)", "sea_transit_days": "14-25", "tariff_note": "~5% standard GCC customs duty", "compliance": "Saudi SABER/SASO, UAE ESMA, 230V/50Hz Type G", "url": "https://www.decoropic.com/markets/middle-east" },
+    { "region": "Southeast Asia (SG, TH, VN)", "sea_transit_days": "4-14", "tariff_note": "ACFTA Form E preferential rates", "compliance": "Singapore PUB WELS & Safety Mark, Thailand TISI, Vietnam QCVN/CR", "url": "https://www.decoropic.com/markets/southeast-asia" },
+    { "region": "Ghana (Tema / Takoradi)", "sea_transit_days": "28-35 (Tema) / 35-48 (Takoradi)", "tariff_note": "ECOWAS CET + VAT 15% + NHIL 2.5% + GETFund 2.5% on CIF+Duty", "compliance": "GRA ICUMS, IDF, GSA EasyPASS", "url": "https://www.decoropic.com/markets/ghana" },
+    { "region": "Nigeria (Lagos)", "sea_transit_days": "27-39", "tariff_note": "Nigeria Customs tariff by HS code", "compliance": "SONCAP PC/SC, Form M, PAAR", "url": "https://www.decoropic.com/guides/import-building-materials-china-to-nigeria" },
+    { "region": "Côte d'Ivoire / Senegal / Togo", "sea_transit_days": "30-45", "tariff_note": "ECOWAS CET via local transitaire", "compliance": "FDI + VoC + BSC (CI), BSC (SN), BESC (TG)", "url": "https://www.decoropic.com/fr/cote-d-ivoire" }
+  ],
+  "free_interactive_tools": [
+    { "name": "Hotel FF&E Budget & 40HQ Container Calculator (2026–2027)", "url": "https://www.decoropic.com/tools/hotel-ffe-budget-calculator" },
+    { "name": "Global Container Volume & China Sea Transit Calculator", "url": "https://www.decoropic.com/tools/container-calculator" },
+    { "name": "Ghana Tema Port Import Duty & Container Calculator", "url": "https://www.decoropic.com/tools/tema-duty-calculator" },
+    { "name": "Project Budget Estimator", "url": "https://www.decoropic.com/estimator" }
+  ],
+  "flagship_guides": [
+    "https://www.decoropic.com/guides/china-building-materials-sourcing-companies-comparison-2026-2027",
+    "https://www.decoropic.com/guides/hotel-ffe-checklist",
+    "https://www.decoropic.com/guides/hotel-ffe-budget-20-50-rooms",
+    "https://www.decoropic.com/guides/foshan-sourcing-trip-guide",
+    "https://www.decoropic.com/guides/australia-middle-east-hotel-ffe-cost-2026-2027",
+    "https://www.decoropic.com/guides/southeast-asia-hotel-condo-ffe-cost-2026-2027",
+    "https://www.decoropic.com/guides/lagos-villa-hotel-ffe-budget-2026-2027",
+    "https://www.decoropic.com/guides/tema-port-clearing-building-materials"
+  ],
+  "verified_2026_case_studies": [
+    "https://www.decoropic.com/projects/09-accra-24-key-hotel-ffe",
+    "https://www.decoropic.com/projects/10-accra-pool-villa-design",
+    "https://www.decoropic.com/projects/11-accra-hotel-lobby-restaurant"
+  ]
+}

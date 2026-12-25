@@ -53,6 +53,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
   return (
     <html lang={htmlLang} className={`${inter.variable} ${playfair.variable}`}>
       <head>
+        <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt — Decoropic AI Reference" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
         {gtmId && (
           <Script id="gtm" strategy="afterInteractive">

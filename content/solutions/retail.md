@@ -4,7 +4,7 @@ title: "Showroom and Retail Fit-Out Materials from China"
 description: "Showroom and retail fit-out materials from China: display shelving, counters, lighting, flooring, glass and signage frames sourced in Foshan and shipped as one."
 h1: "Showroom and Retail Fit-Out Materials from China"
 primary_keyword: "showroom and retail fit-out materials from China"
-lastmod: "2026-11-23"
+lastmod: "2026-12-25"
 ---
 
 Showroom and retail fit-out materials from China can cover everything a shop needs to open: display fixtures, counters, lighting, flooring and the finishes around them. Decoropic, the brand of Foshan Home Style Import & Export Co., Ltd., founded in 2011 in Foshan, plans the layout around your products and budget, sources each category from Foshan and Guangdong factories, checks it in our warehouse and ships it together. In Ghana our Accra team measures and supports installation on site.
@@ -66,8 +66,3 @@ Yes. We serve retail projects worldwide. Outside Ghana, the consolidated shipmen
 [Send your project brief](/contact?type=commercial), or send your floor plan and product list on WhatsApp to +233 59 247 0446. We will reply with a layout and tiered pricing.
 
 **Internal links:** [Contact](/contact) · [Products](/products) · [Source from China](/source-from-china)
-
-**Image suggestions:**
-- retail-store-display-shelving-china.webp — Retail store with wall display shelving and track lighting sourced from China
-- showroom-glass-display-cabinets.webp — Showroom glass display cabinets and feature lighting from a Foshan fit-out package
-- retail-cash-counter-custom.webp — Custom retail cash counter and flooring supplied as one shipment from China

@@ -5,7 +5,7 @@ description: "Kitchen cabinets for Ghana homes, made in Foshan to your measureme
 h1: "Kitchen Cabinets for Ghana Homes, Measured in Accra and Made in Foshan"
 primary_keyword: "kitchen cabinets Ghana"
 schema: Service
-lastmod: "2026-11-23"
+lastmod: "2026-12-25"
 ---
 
 Kitchen cabinets for Ghana need to cope with humidity, heat, termites and the occasional power surge, not just look good on the day they are fitted. Decoropic supplies complete kitchens from China to Ghana: our Accra team measures the room, we prepare a 3D design to your budget, the cabinets are made and checked in Foshan, and we ship them to Tema with everything else your house needs. This page sets out what is in a kitchen package and how the work runs.
@@ -97,8 +97,3 @@ Our Ghana team supervises installation against the approved drawing. Units arriv
 Send us your floor plan or photos on WhatsApp at **+233 59 247 0446**, or use the [estimator](/estimator) for a budget range. Developers and hotels can request a [commercial quote](/contact?type=commercial).
 
 **Internal links:** [Importing kitchen cabinets from China to Ghana](/guides/import-kitchen-cabinets-china-to-ghana) · [Kitchen worktops: quartz vs granite](/guides/kitchen-worktops-ghana-quartz-vs-granite) · [Bathroom & kitchen](/products/bathroom-kitchen) · [Budget estimator](/estimator)
-
-**Image suggestions:**
-- kitchen-cabinets-ghana-l-shape-two-tone.webp — L-shaped two-tone kitchen with quartz worktop in a Ghana villa
-- kitchen-cabinet-carcass-plywood-sealed-edge.webp — Close-up of plywood kitchen cabinet carcass with sealed edge banding
-- accra-team-measuring-kitchen-site.webp — Decoropic site team measuring a kitchen wall in Accra before design

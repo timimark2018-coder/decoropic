@@ -64,6 +64,7 @@ const faqs: SourceFaq[] = [
 ];
 
 const related = [
+  { label: "Hotel FF&E Budget Calculator (2026–2027)", href: "/tools/hotel-ffe-budget-calculator" },
   { label: "Project sourcing hub", href: "/source-from-china" },
   { label: "Southeast Asia & Singapore hotels", href: "/source-from-china/southeast-asia" },
   { label: "Australia hotels (ChAFTA 0% duty)", href: "/markets/australia" },

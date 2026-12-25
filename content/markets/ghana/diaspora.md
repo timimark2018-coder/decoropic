@@ -5,7 +5,7 @@ description: "Building or furnishing a house in Ghana from the UK, USA, Canada o
 h1: "Building and Furnishing a House in Ghana from Abroad"
 primary_keyword: "building a house in Ghana from the UK/USA"
 schema: Service
-lastmod: "2026-11-23"
+lastmod: "2026-12-25"
 ---
 
 Building a house in Ghana from the UK or USA usually stalls at the finishing stage: choosing kitchens, bathrooms, doors and furniture when you cannot walk through the site or a showroom. Decoropic works with Ghanaians in the UK, USA, Canada, Germany and elsewhere to design, supply and install the interior from a distance. You approve designs over video, pay against agreed milestones, receive photo and video evidence at each stage, and our Accra team looks after the site.
@@ -91,8 +91,3 @@ Goods are photographed at loading. Any damage found on delivery is recorded with
 Message us on WhatsApp at **+233 59 247 0446** to book a video call, or use the [estimator](/estimator) for a budget range. For multiple units, request a [commercial quote](/contact?type=commercial).
 
 **Internal links:** [Paying by milestones from abroad](/guides/diaspora-building-in-ghana-pay-by-milestones) · [Managing a renovation remotely](/guides/managing-a-renovation-remotely-ghana) · [Villas](/solutions/villas) · [Projects](/projects)
-
-**Image suggestions:**
-- diaspora-client-video-design-call-ghana-house.webp — Client abroad reviewing a 3D kitchen design for their Ghana house on a video call
-- accra-site-progress-photo-installation.webp — Progress photo of bathroom installation sent to a diaspora client from an Accra site
-- foshan-warehouse-qc-video-before-loading.webp — Warehouse team filming checked goods in Foshan before container loading to Tema

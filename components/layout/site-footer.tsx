@@ -150,6 +150,7 @@ export function SiteFooter({ locale }: SiteFooterProps) {
                     { href: "/markets/australia", en: "Australia Sourcing (ChAFTA)", zh: "澳大利亚采购 (ChAFTA)" },
                     { href: "/source-from-china/hotel-ff-e", en: "Hotel FF&E", zh: "酒店FF&E" },
                     { href: "/source-from-china/tiles-sanitary", en: "Tiles & Sanitaryware", zh: "瓷砖·卫浴" },
+                    { href: "/tools/hotel-ffe-budget-calculator", en: "Hotel FF&E Budget Calculator", zh: "酒店 FF&E 预算计算器" },
                     { href: "/tools/container-calculator", en: "Container & Port Calculator", zh: "全球装柜与海运计算器" },
                     { href: "/tools/tema-duty-calculator", en: "Ghana Tema Duty Calculator", zh: "加纳 Tema 关税计算器" },
                     { href: "/guides", en: "Sourcing Guides", zh: "采购指南" }

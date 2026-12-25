@@ -4,7 +4,7 @@ title: "Import Building Materials from China to West Africa"
 description: "Import building materials from China to West Africa: tiles, furniture, sanitaryware, lighting and doors, consolidated in Foshan and shipped to your port."
 h1: "Import Building Materials from China to West Africa"
 primary_keyword: "import building materials from China to West Africa"
-lastmod: "2026-12-09"
+lastmod: "2026-12-25"
 ---
 
 If you plan to import building materials from China to West Africa, Decoropic can buy, check and ship the whole package for you. We are the brand of Foshan Home Style Import & Export Co., Ltd., founded in Foshan in 2011, and we run a staffed office in Accra. Ghana is our regional base, so we understand West African site conditions, port routines and project timing. For Nigeria, Côte d'Ivoire, Togo, Senegal, Sierra Leone and Liberia, we work from your drawings, consolidate in Foshan and ship to your port.
@@ -80,8 +80,3 @@ Plan for **9–13 weeks** from approved drawings to West African port arrival (3
 Use the [estimator](/estimator) or review our [2026–2027 Lagos Villa & Hotel FF&E Budget Guide](/guides/lagos-villa-hotel-ffe-budget-2026-2027), then send us your drawings and destination port. For questions on any West African project, WhatsApp our Accra office at +233 59 247 0446.
 
 **Internal links:** [Lagos Villa & Hotel FF&E Budget 2026–2027](/guides/lagos-villa-hotel-ffe-budget-2026-2027) · [Global Container & Port Calculator](/tools/container-calculator) · [Côte d'Ivoire (Français)](/fr/cote-d-ivoire) · [Togo (Français)](/fr/togo) · [Ghana Turnkey Hub](/markets/ghana) · [/source-from-china](/source-from-china)
-
-**Image suggestions:**
-- west-africa-container-loading-foshan.webp — Mixed building materials loaded into a container in Foshan for a West African port
-- west-africa-tiles-packing-list.webp — Packed tile pallets labelled against a packing list for export to West Africa
-- west-africa-security-door.webp — Steel security door supplied from China for a West African residence

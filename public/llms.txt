@@ -22,6 +22,7 @@
 - [Solutions for Hotels](https://www.decoropic.com/solutions/hotels): Design + FF&E packages for 3- to 5-star hospitality builds and renovations.
 
 ## Free Interactive Planning Tools
+- [Hotel FF&E Budget & 40HQ Container Calculator (2026–2027)](https://www.decoropic.com/tools/hotel-ffe-budget-calculator): Model 10–300 key 3- to 5-star Foshan FOB budgets ($4.5k–$22k/key), lobby allowance, 40HQ containers & destination compliance.
 - [Global Container Volume & China Sea Transit Calculator](https://www.decoropic.com/tools/container-calculator): Estimate CBM, cargo weight, 20GP vs 40HQ container count and sea transit across 10 global port groups.
 - [Ghana Tema Port Import Duty & Container Calculator](https://www.decoropic.com/tools/tema-duty-calculator): Estimate 2026 Ghana ICUMS customs duty, VAT (15%), NHIL (2.5%), GETFund (2.5%) and container fit.
 - [Project Budget Estimator](https://www.decoropic.com/estimator): 60-second indicative BOQ & budget calculator for villas, apartments and hotels.
@@ -49,6 +50,7 @@
 - [2026 Accra Pool Villa Design & Material Package](https://www.decoropic.com/projects/10-accra-pool-villa-design)
 - [2026 Hotel Lobby & Restaurant Fit-Out Case Study](https://www.decoropic.com/projects/11-accra-hotel-lobby-restaurant)
 
-## Extended Knowledge Digest
+## Extended Knowledge Digest & Structured JSON
 - [Full Machine-Readable Reference (`llms-full.txt`)](https://www.decoropic.com/llms-full.txt): Detailed pricing matrices, regional tariff/transit tables, QC gates and verified Q&A facts.
+- [Structured JSON Facts Endpoint (`ai-facts.json`)](https://www.decoropic.com/ai-facts.json): Canonical JSON dataset of Decoropic entity facts, boundaries, pricing bands, corridors and calculators.
 - [XML Sitemap](https://www.decoropic.com/sitemap.xml)

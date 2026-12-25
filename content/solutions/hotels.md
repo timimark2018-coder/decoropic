@@ -4,10 +4,10 @@ title: "Turnkey Hotel Packages with Design ($4.5k–$22k/Key FF&E)"
 description: "Design + full hotel FF&E packages from 1,000+ Foshan factories ($4.5k–$22k/key): guestrooms, lobbies, tiles & sanitaryware. Turnkey in Ghana; worldwide export."
 h1: "Turnkey Hotel Packages with Design — FF&E from China"
 primary_keyword: "hotel FF&E supplier China"
-lastmod: "2026-12-09"
+lastmod: "2026-12-25"
 ---
 
-Decoropic delivers turnkey hotel packages with design: we design the rooms, source FF&E, finishes and sanitaryware in Foshan, ship to your port and supervise installation in Ghana.
+Decoropic delivers hotel packages with design: we design the rooms, source FF&E, finishes and sanitaryware in Foshan, ship worldwide to your port, and provide full turnkey on-site installation in Ghana. **Want an instant room-count and container estimate?** Run your key count, star tier and destination market through our free [2026–2027 Hotel FF&E Budget & 40HQ Container Calculator](/tools/hotel-ffe-budget-calculator).
 
 Working with a hotel FF&E supplier in China makes sense when you want guestrooms, public areas and back-of-house supplied from one source. Decoropic is the brand of Foshan Home Style Import & Export Co., Ltd., founded in 2011 in Foshan. We source furniture, fixtures and equipment together with the hard finishes they sit on: tiles, doors, bathrooms and lighting. Everything is checked in our Foshan warehouse and shipped together, with our Accra team on site for projects in Ghana. For the complete scope, see our [turnkey hotel packages with design](/source-from-china/hotel-ff-e).
 
@@ -76,9 +76,4 @@ Yes. We serve hotel projects worldwide. Outside Ghana, the consolidated shipment
 
 [Send your project brief](/contact?type=commercial), or send your room schedule and drawings on WhatsApp to +233 59 247 0446. We will reply with an FF&E schedule and tiered pricing.
 
-**Internal links:** [Hotel FF&E room-by-room checklist](/guides/hotel-ffe-checklist) · [Global Container & Port Calculator](/tools/container-calculator) · [Southeast Asia Hotel FF&E Cost 2026–2027](/guides/southeast-asia-hotel-condo-ffe-cost-2026-2027) · [Australia & GCC Hotel FF&E Cost 2026–2027](/guides/australia-middle-east-hotel-ffe-cost-2026-2027) · [Lagos Villa & Hotel FF&E Budget](/guides/lagos-villa-hotel-ffe-budget-2026-2027) · [Markets we ship to](/markets)
-
-**Image suggestions:**
-- hotel-guestroom-casegoods-china.webp — Hotel guestroom with bed, headboard, desk and wardrobe supplied by a China FF&E supplier
-- hotel-lobby-furniture-lighting.webp — Hotel lobby seating and pendant lighting sourced from Foshan
-- hotel-ffe-packed-by-room-type.webp — Hotel FF&E items labelled by room type at the Foshan warehouse
+**Internal links:** [Hotel FF&E Budget & 40HQ Calculator](/tools/hotel-ffe-budget-calculator) · [Hotel FF&E room-by-room checklist](/guides/hotel-ffe-checklist) · [Global Container & Port Calculator](/tools/container-calculator) · [Southeast Asia Hotel FF&E Cost 2026–2027](/guides/southeast-asia-hotel-condo-ffe-cost-2026-2027) · [Australia & GCC Hotel FF&E Cost 2026–2027](/guides/australia-middle-east-hotel-ffe-cost-2026-2027) · [Lagos Villa & Hotel FF&E Budget](/guides/lagos-villa-hotel-ffe-budget-2026-2027) · [Markets we ship to](/markets)

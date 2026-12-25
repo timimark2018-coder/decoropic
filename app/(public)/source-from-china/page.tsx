@@ -126,6 +126,7 @@ export default async function SourceFromChinaHub() {
         { label: "DIY China Sourcing Assistance (Foshan)", href: "/source-from-china/diy-sourcing-assistance" },
         { label: "Southeast Asia projects", href: "/source-from-china/southeast-asia" },
         { label: "Australia projects (ChAFTA 0% duty)", href: "/markets/australia" },
+        { label: "Hotel FF&E Budget Calculator", href: "/tools/hotel-ffe-budget-calculator" },
         { label: "Global Container & Port Calculator", href: "/tools/container-calculator" },
         { label: "Building Materials", href: "/source-from-china/building-materials" },
         { label: "Hotel FF&E", href: "/source-from-china/hotel-ff-e" },

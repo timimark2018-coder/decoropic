@@ -4,7 +4,7 @@ title: "Restaurant Fit-Out Sourcing China | Decoropic"
 description: "Restaurant fit-out sourcing in China: dining seating, bar counters, lighting, tiles, washrooms and doors from Foshan, checked in one warehouse, shipped as one."
 h1: "Restaurant Fit-Out Sourcing from China"
 primary_keyword: "restaurant fit-out sourcing China"
-lastmod: "2026-11-23"
+lastmod: "2026-12-25"
 ---
 
 Restaurant fit-out sourcing in China lets you furnish and finish a dining room, bar and washrooms through one supplier instead of several importers. Decoropic, the brand of Foshan Home Style Import & Export Co., Ltd., founded in 2011 in Foshan, designs around your seating plan and budget, buys each category from Foshan and Guangdong factories, checks everything in our warehouse and ships it together. In Ghana our Accra team measures the space and supports installation on site.
@@ -65,8 +65,3 @@ Yes. We serve restaurant projects worldwide. Outside Ghana, the consolidated shi
 [Send your project brief](/contact?type=commercial), or send your floor plan and seat count on WhatsApp to +233 59 247 0446. We will reply with a layout and tiered pricing.
 
 **Internal links:** [Contact](/contact) · [Guides](/guides) · [Projects](/projects)
-
-**Image suggestions:**
-- restaurant-dining-room-furniture-china.webp — Restaurant dining room with tables, chairs and pendant lights sourced from China
-- restaurant-bar-counter-stools.webp — Restaurant bar counter and bar stools from a Foshan fit-out package
-- restaurant-washroom-tiles-sanitaryware.webp — Restaurant washroom finished with tiles and sanitaryware shipped from China

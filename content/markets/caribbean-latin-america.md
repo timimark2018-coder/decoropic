@@ -4,7 +4,7 @@ title: "China Building Materials Export to Caribbean & LatAm"
 description: "China building materials export to Caribbean and Latin America: tiles, furniture, sanitaryware, lighting, doors and windows, consolidated in Foshan and shipped."
 h1: "China Building Materials Export to the Caribbean and Latin America"
 primary_keyword: "China building materials export to Caribbean and Latin America"
-lastmod: "2026-12-02"
+lastmod: "2026-12-25"
 ---
 
 Decoropic handles China building materials export to Caribbean and Latin America projects, from private homes to small hotels and apartment buildings. We are the brand of Foshan Home Style Import & Export Co., Ltd., founded in Foshan in 2011. These are long routes, often with transshipment, so one consolidated, well-packed shipment matters more than usual. We buy across categories in Foshan, check every item at our warehouse, and ship to your port through your forwarder or one we recommend.
@@ -79,8 +79,3 @@ Plan for **9–13 weeks** from approved drawings to port arrival (3–5 weeks pr
 Use the [estimator](/estimator) for a first budget, then send your drawings and destination port. Tell us the island or city, the project type, and whether your forwarder or ours will book the shipment. To talk through a Caribbean or Latin American project, WhatsApp +233 59 247 0446.
 
 **Internal links:** [/source-from-china](/source-from-china) · [/solutions/villas](/solutions/villas) · [/guides](/guides)
-
-**Image suggestions:**
-- caribbean-villa-aluminium-windows.webp — Aluminium sliding doors from China for a Caribbean villa
-- latin-america-container-packing.webp — Building materials packed for transshipment from Foshan to Latin America
-- caribbean-outdoor-pool-tiles.webp — Anti-slip outdoor tiles for a pool terrace, shipped from China
