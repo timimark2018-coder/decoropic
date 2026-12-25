@@ -1,16 +1,18 @@
 ---
 url: /fr/senegal
-title: "Aménagement intérieur clé en main à Dakar | Decoropic"
-description: "Aménagement intérieur clé en main à Dakar : conception selon budget, sourcing à Foshan, contrôle qualité et expédition au port de Dakar. Sans minimum."
-h1: "Aménagement intérieur clé en main à Dakar, depuis Foshan (Chine)"
-primary_keyword: "aménagement intérieur clé en main Dakar"
+title: "Aménagement maison & matériaux sur mesure à Dakar | Decoropic"
+description: "Aménagement maison et matériaux de finition à Dakar depuis Foshan : cuisines, dressings, carrelage, sanitaires et mobilier hôtelier, QC et conteneur au port de Dakar."
+h1: "Aménagement maison & matériaux sur mesure à Dakar, depuis Foshan (Chine)"
+primary_keyword: "aménagement maison à Dakar"
 hreflang: fr-SN
 hreflang_en: /markets/west-africa
 schema: Service
-lastmod: "2026-11-16"
+lastmod: "2026-12-25"
 ---
 
-Decoropic réalise l'aménagement intérieur clé en main à Dakar pour les villas, appartements et hôtels, de la conception à l'expédition. Nous étudions vos plans, nous proposons une sélection adaptée à votre budget, puis nous achetons, contrôlons et regroupons les produits dans notre entrepôt de Foshan. Le conteneur est livré au port de Dakar, où votre transitaire, ou un transitaire que nous recommandons, gère le dédouanement. La pose est accompagnée à distance.
+Decoropic accompagne l'**aménagement de maison à Dakar**, de villas, d'immeubles d'appartements et d'hôtels au Sénégal, de la conception à distance jusqu'à l'expédition depuis Foshan (Chine). Nous étudions vos plans, proposons une sélection adaptée à votre budget parmi plus de 1 000 usines du Guangdong, puis achetons, contrôlons et regroupons vos lots dans notre entrepôt de Foshan. Le conteneur (20GP, 40HQ ou groupage LCL) arrive au Port Autonome de Dakar, où votre transitaire gère le dédouanement et vos artisans assurent la pose avec nos plans de montage et notre suivi WhatsApp (la pose clé en main sur site est uniquement assurée au Ghana).
+
+**Estimez votre volume de conteneur vers Dakar :** simulez vos m³, tonnages et délais maritimes avec notre [calculateur de conteneur 20GP / 40HQ](/tools/container-calculator).
 
 ## Pour quels projets
 
@@ -93,4 +95,4 @@ Envoyez vos plans par WhatsApp au **+233 59 247 0446**, ou remplissez notre [for
 
 Bureau d'Accra : 15 Bermudagrass St, Dome Pillar 2, Accra (Ghana).
 
-**Internal links:** [Afrique de l'Ouest](/markets/west-africa) · [Nos projets](/projects) · [Solutions hôtels](/solutions/hotels) · [Solutions villas](/solutions/villas)
+**Internal links:** [Afrique de l'Ouest](/markets/west-africa) · [Calculateur de conteneur](/tools/container-calculator) · [Côte d'Ivoire (Abidjan)](/fr/cote-d-ivoire) · [Togo (Lomé)](/fr/togo) · [Nos projets](/projects) · [Solutions hôtels](/solutions/hotels) · [Solutions villas](/solutions/villas)

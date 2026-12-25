@@ -7,10 +7,12 @@ primary_keyword: "importer meubles et matériaux de Chine au Togo"
 hreflang: fr-TG
 hreflang_en: /markets/west-africa
 schema: Service
-lastmod: "2026-11-16"
+lastmod: "2026-12-25"
 ---
 
-Importer meubles et matériaux de Chine au Togo demande de trouver les bons fabricants, de vérifier la marchandise avant départ et de préparer des documents conformes. Decoropic prend en charge ces étapes depuis Foshan : conception selon votre budget, sourcing, contrôle qualité, groupage et expédition vers le port de Lomé. Votre transitaire, ou un transitaire que nous recommandons, assure le dédouanement. Nous suivons ensuite la pose à distance, avec vos équipes locales.
+Importer des meubles sur mesure et des matériaux de finition de Chine au Togo demande de trouver des fabricants fiables, de contrôler chaque lot avant départ et de préparer des documents conformes (dont le BESC). Decoropic prend en charge tout le côté Chine depuis Foshan : conception à distance selon votre budget, sourcing auprès de 1 000+ usines du Guangdong, contrôle qualité en entrepôt, groupage (LCL, 20GP ou 40HQ) et expédition vers le Port Autonome de Lomé. Votre transitaire local assure le dédouanement et vos artisans locaux réalisent la pose avec nos plans de montage, vidéos et suivi WhatsApp (la pose clé en main sur site est uniquement assurée au Ghana).
+
+**Préparez votre volume de conteneur vers Lomé :** utilisez notre [calculateur de conteneur 20GP / 40HQ](/tools/container-calculator) ou consultez notre [guide de finition de villa à Lomé](/guides/lome-villa-finishing-package).
 
 ## À qui s'adresse ce service
 
@@ -93,4 +95,4 @@ Envoyez vos plans par WhatsApp au **+233 59 247 0446**, ou utilisez notre [formu
 
 Bureau d'Accra : 15 Bermudagrass St, Dome Pillar 2, Accra (Ghana).
 
-**Internal links:** [Afrique de l'Ouest](/markets/west-africa) · [Nos projets](/projects) · [Solutions hôtels](/solutions/hotels) · [Solutions villas](/solutions/villas)
+**Internal links:** [Afrique de l'Ouest](/markets/west-africa) · [Guide finition villa Lomé](/guides/lome-villa-finishing-package) · [Calculateur de conteneur](/tools/container-calculator) · [Côte d'Ivoire (Abidjan)](/fr/cote-d-ivoire) · [Sénégal (Dakar)](/fr/senegal) · [Nos projets](/projects) · [Solutions hôtels](/solutions/hotels)

@@ -141,6 +141,7 @@ export default async function SourceFromChinaHub() {
       }}
       guidesTitle="In-depth guides"
       guides={[
+        { label: "Best China building materials sourcing companies (2026–2027)", href: "/guides/china-building-materials-sourcing-companies-comparison-2026-2027" },
         { label: "Foshan sourcing trip & showroom itinerary", href: "/guides/foshan-sourcing-trip-guide" },
         { label: "20–50 room hotel FF&E budget guide", href: "/guides/hotel-ffe-budget-20-50-rooms" },
         { label: "Southeast Asia hotel & condo FF&E cost 2026–2027", href: "/guides/southeast-asia-hotel-condo-ffe-cost-2026-2027" },

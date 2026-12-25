@@ -1,13 +1,15 @@
 ---
 url: /markets/middle-east
-title: "China Building Materials Supplier for UAE & Saudi Projects"
-description: "China building materials supplier for UAE and Saudi projects: tiles, hotel FF&E, sanitaryware, lighting, doors, windows, checked in Foshan and shipped to port."
+title: "China Building Materials & Trade Sourcing for UAE & Saudi (GCC)"
+description: "China building materials supplier & Foshan trade sourcing for UAE, Saudi & GCC hotels, villas and distributors: tiles, FF&E, sanitaryware, ~5% duty, 14–25d sea."
 h1: "China Building Materials Supplier for UAE and Saudi Projects"
 primary_keyword: "China building materials supplier for UAE and Saudi projects"
-lastmod: "2026-12-02"
+lastmod: "2026-12-25"
 ---
 
-Decoropic is a China building materials supplier for UAE and Saudi projects, from single villas to hotels and apartment blocks. We are the brand of Foshan Home Style Import & Export Co., Ltd., founded in Foshan in 2011. Foshan is a major production base for tiles, sanitaryware, furniture and lighting, and we buy across those categories for you. Every order is checked at our Foshan warehouse, consolidated, and shipped to your Gulf or Red Sea port, with your forwarder or ours.
+Decoropic is a China building materials supplier and Foshan project trade sourcing partner for UAE, Saudi Arabia and GCC projects — from single luxury villas to 3- to 5-star hotels, apartment developments and regional building-material distributors. We are the brand of Foshan Home Style Import & Export Co., Ltd. (founded in Foshan in 2011; 26 years in international trade). Foshan is China's largest production base for porcelain slabs, sanitaryware, hotel FF&E and architectural lighting, and we consolidate across 1,000+ factories on your behalf. Every order is inspected at our Foshan warehouse, consolidated into 20GP/40HQ containers, and exported to your Gulf or Red Sea port while your local clearing agent and contractor handle customs and installation (full turnkey on-site installation is offered in Ghana only).
+
+**Estimating container loads to Jebel Ali, Khalifa Port, Jeddah or Dammam?** Check CBM, cargo tonnage and transit times with our free [Global Container & Sea Transit Calculator](/tools/container-calculator), or compare per-key hotel budgets in our [2026–2027 Australia & GCC Hotel FF&E Cost Guide](/guides/australia-middle-east-hotel-ffe-cost-2026-2027).
 
 ## Key takeaways
 
@@ -78,9 +80,4 @@ Plan for **7–11 weeks** from approved drawings/samples to Gulf or Red Sea port
 
 Start with the [estimator](/estimator) or check our [2026–2027 Australia & GCC Hotel FF&E Cost Guide](/guides/australia-middle-east-hotel-ffe-cost-2026-2027), then send us your drawings and destination port. Include the project type, room count and any consultant specification, so we can quote against the right finishes. To discuss a UAE or Saudi project directly, WhatsApp +233 59 247 0446.
 
-**Internal links:** [/solutions/hotels](/solutions/hotels) · [/guides/australia-middle-east-hotel-ffe-cost-2026-2027](/guides/australia-middle-east-hotel-ffe-cost-2026-2027) · [/source-from-china](/source-from-china)
-
-**Image suggestions:**
-- middle-east-large-format-tiles.webp — Large-format marble-look porcelain tiles checked in Foshan for a UAE project
-- middle-east-hotel-ffe-loading.webp — Hotel guestroom furniture packed for shipment from China to the Middle East
-- middle-east-bathroom-set.webp — Bathroom vanity and concealed cistern set supplied from Foshan
+**Internal links:** [Global Container Calculator](/tools/container-calculator) · [Hotel FF&E Sourcing](/source-from-china/hotel-ff-e) · [20–50 Room Hotel FF&E Budget](/guides/hotel-ffe-budget-20-50-rooms) · [Australia & GCC Hotel FF&E Cost Guide](/guides/australia-middle-east-hotel-ffe-cost-2026-2027) · [Solutions for Hotels](/solutions/hotels) · [Source from China](/source-from-china)

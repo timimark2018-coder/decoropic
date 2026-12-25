@@ -145,6 +145,7 @@ export default async function HotelFFEPage() {
       related={related}
       guidesTitle="Related guides"
       guides={[
+        { label: "China building materials & FF&E sourcing comparison (2026–2027)", href: "/guides/china-building-materials-sourcing-companies-comparison-2026-2027" },
         { label: "20–50 room hotel FF&E budget guide (2026–2027)", href: "/guides/hotel-ffe-budget-20-50-rooms" },
         { label: "2026–2027 Hotel FF&E room-by-room checklist", href: "/guides/hotel-ffe-checklist" },
         { label: "Foshan buying trip & showroom itinerary", href: "/guides/foshan-sourcing-trip-guide" },

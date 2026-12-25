@@ -37,7 +37,7 @@ export function websiteSchema(locale: Locale = "en") {
   const baseUrl = siteConfig.siteUrl;
   const description =
     locale === "zh"
-      ? "面向加纳项目客户的一站式室内装饰解决方案。"
+      ? "面向全球酒店、别墅与公寓项目的中国佛山一站式建材与 FF&E 采购出口平台，并在加纳提供全包交钥匙交付。"
       : siteConfig.description;
 
   return {
@@ -48,7 +48,7 @@ export function websiteSchema(locale: Locale = "en") {
     url: baseUrl,
     description,
     publisher: { "@id": `${baseUrl}/#organization` },
-    inLanguage: ["en-GH", "zh-CN"]
+    inLanguage: ["en", "fr", "zh-CN"]
   };
 }
 
@@ -56,8 +56,8 @@ export function organizationSchema(locale: Locale = "en") {
   const baseUrl = siteConfig.siteUrl;
   const description =
     locale === "zh"
-      ? "Decoropic 为加纳项目提供现场测量、预算导向设计、整合采购与本地落地支持。26 年国际建材贸易,深耕加纳 20 年。"
-      : "Decoropic is a project-first interior solutions partner for Ghana. With 26 years of international building-materials trade and 20 years on the ground in Accra, we deliver coordinated sourcing, design, and on-site installation for developers, hotels, designers and high-net-worth clients.";
+      ? "Decoropic（佛山豪斯特进出口有限公司）依托佛山及广东 1,000+ 合作工厂，为全球酒店、别墅与公寓项目提供远程设计选品、佛山验货拼柜与全球出口，并在加纳提供含现场测量与施工安装的全包交钥匙交付。"
+      : "Decoropic (Foshan Home Style Import & Export Co., Ltd.) is a Foshan-based building materials and hotel FF&E project sourcing partner serving overseas hotels, villas and apartments worldwide. We manage remote design/BOQ specification, procurement across 1,000+ Guangdong factories, pre-shipment warehouse QC, multi-category 20GP/40HQ consolidation and export paperwork globally, with full turnkey on-site installation available exclusively in Ghana.";
 
   return {
     "@context": "https://schema.org",
@@ -69,6 +69,7 @@ export function organizationSchema(locale: Locale = "en") {
     taxID: ORG_TAX_ID,
     foundingDate: ORG_FOUNDING_DATE,
     url: baseUrl,
+    logo: `${baseUrl}/og/default.jpg`,
     description,
     email: siteConfig.contactEmail,
     address: ORG_ADDRESS,
@@ -79,7 +80,7 @@ export function organizationSchema(locale: Locale = "en") {
         contactType: "sales",
         email: siteConfig.contactEmail,
         telephone: "+233592470446",
-        availableLanguage: ["English", "Chinese"],
+        availableLanguage: ["English", "French", "Chinese"],
         areaServed: ORG_AREA_SERVED
       },
       {
@@ -91,7 +92,67 @@ export function organizationSchema(locale: Locale = "en") {
       }
     ],
     areaServed: ORG_AREA_SERVED,
-    knowsLanguage: ["en", "zh"],
+    knowsLanguage: ["en", "fr", "zh"],
+    knowsAbout: [
+      "Hotel FF&E Procurement from China",
+      "Building Materials Sourcing in Foshan",
+      "Single-Batch Porcelain & Ceramic Tiles Export",
+      "Commercial Hotel Sanitary Ware & Brassware",
+      "Custom Kitchen Cabinets & Fitted Wardrobes",
+      "Aluminium Sliding Windows & Security Doors",
+      "Pre-Shipment Warehouse Quality Control & Container Consolidation",
+      "ChAFTA Australia Building Materials Import",
+      "GCC UAE & Saudi Arabia Building Materials Export",
+      "Southeast Asia ACFTA Form E FF&E Sourcing",
+      "Ghana Tema Port ICUMS Customs & Turnkey Fit-Out",
+      "West Africa Multi-Unit Villa & Apartment Material Packages"
+    ],
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Project Building Materials & Hotel FF&E Packages",
+      itemListElement: [
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "Hotel FF&E & Interior Finishes Sourcing from China ($4.5k–$22k+/key FOB)",
+            url: `${baseUrl}/source-from-china/hotel-ff-e`
+          }
+        },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "Hotel Sanitary Ware & Single-Batch Matching Porcelain Tiles",
+            url: `${baseUrl}/source-from-china/tiles-sanitary`
+          }
+        },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "Villa & Apartment Consolidated Material Packages Worldwide",
+            url: `${baseUrl}/source-from-china`
+          }
+        },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "DIY China Sourcing Assistance in Foshan (Modular M1–M6)",
+            url: `${baseUrl}/source-from-china/diy-sourcing-assistance`
+          }
+        },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "Ghana Full Turnkey Interior Design, Sourcing & Installation",
+            url: `${baseUrl}/markets/ghana`
+          }
+        }
+      ]
+    },
     sameAs: [
       siteConfig.productCenterUrl,
       "https://diy.decoropic.com",
@@ -129,7 +190,7 @@ export function webPageSchema({
     description,
     isPartOf: { "@id": `${siteConfig.siteUrl}/#website` },
     publisher: { "@id": `${siteConfig.siteUrl}/#organization` },
-    inLanguage: "en-GH"
+    inLanguage: "en"
   };
 }
 
