@@ -1,10 +1,10 @@
 ---
-title: "Villa & Apartment Fit-Out Materials from China: Full Package"
-description: "All seven categories in a fit-out package, the omissions that stall handover, 5–8% tile breakage allowance, ±0.5 mm calibration and a 10–12 week timeline."
+title: "Villa & Apartment Fit-Out Materials from China (2026–2027 Package)"
+description: "2026–2027 Foshan full interior material package for villas & apartments: 7 coordinated categories, $25k–$280k+ benchmarks, ±0.5mm QC, 40HQ & duty tools."
 slug: "villa-apartment-fit-out-materials-from-china"
 targetKeyword: "villa and apartment fit-out material package from China"
 order: 4
-lastmod: "2026-12-09"
+lastmod: "2026-12-26"
 keyTakeaways:
   - "A complete villa or apartment fit-out package spans seven coordinated categories: tiles, sanitaryware, kitchens, wardrobes, doors/windows, lighting and furniture."
   - "Build in 5–8% breakage and cutting allowance on tiles/stone and verify ±0.5 mm tile calibration before loading to prevent site shortages."
@@ -14,7 +14,7 @@ keyTakeaways:
 
 # Villa & Apartment Fit-out: The Complete Material Package from China
 
-Whether it's a single high-end villa or a multi-unit apartment building, the fit-out is where budgets are won or lost. Sourcing the full package from China — coordinated as one project rather than bought item by item — gives developers control over cost, consistency and timeline. This guide is the practical checklist.
+Whether it's a single high-end villa or a multi-unit apartment building, the fit-out is where budgets are won or lost. Sourcing the full package from China — coordinated as one project rather than bought item by item — gives developers control over cost, consistency and timeline. This guide is the practical checklist. **Comparing sourcing partners or estimating container loads?** See our [2026–2027 China Building Materials Sourcing Companies Comparison](/guides/china-building-materials-sourcing-companies-comparison-2026-2027), check 20GP/40HQ volume with the [Global Container Calculator](/tools/container-calculator), or run a 60-second [Project Budget Estimate](/estimator).
 
 ## What a "complete material package" actually includes
 

@@ -17,13 +17,13 @@
 | https://www.decoropic.com/guides/china-to-africa-project-materials | Project Materials from China to Africa: Ports, Duty & QC | sourcing building materials from China to Africa | 2026-12-09 |
 | https://www.decoropic.com/guides/china-to-australia-project-materials-chafta | Importing Project Materials from China to Australia (ChAFTA) | importing project materials from China to Australia ChAFTA | 2026-12-09 |
 | https://www.decoropic.com/guides/china-to-middle-east-materials-sourcing | Sourcing Project Materials from China to the Middle East | sourcing building materials from China to the Middle East | 2026-12-09 |
-| https://www.decoropic.com/guides/china-to-southeast-asia-project-materials | China to Southeast Asia: Procurement Checklist | source hotel furniture from China Southeast Asia | 2026-11-26 |
+| https://www.decoropic.com/guides/china-to-southeast-asia-project-materials | China to Southeast Asia Hotel FF&E & Materials Checklist (2026–2027) | source hotel furniture from China Southeast Asia | 2026-12-26 |
 | https://www.decoropic.com/guides/foshan-sourcing-trip-guide | Foshan Sourcing Trip Guide \| 5 Days for Villas and Hotels | Foshan sourcing trip guide | 2026-12-18 |
 | https://www.decoropic.com/guides/hotel-ffe-budget-20-50-rooms | Hotel FF&E Cost per Room \| 20–50 Key China Sourcing Guide | hotel FF&E cost per room | 2026-12-18 |
 | https://www.decoropic.com/guides/hotel-ffe-rfq-template-southeast-asia | Hotel FF&E RFQ Template for Southeast Asia Projects | hotel FF&E RFQ template Southeast Asia | 2026-11-26 |
 | https://www.decoropic.com/guides/how-to-source-hotel-ffe-from-china | How to Source Hotel FF&E from China: A Buyer's Guide | how to source hotel FF&E from China | 2026-12-09 |
 | https://www.decoropic.com/guides/southeast-asia-hotel-condo-ffe-cost-2026-2027 | Southeast Asia Hotel & Condo FF&E Cost 2026–2027 (FOB Guide) | Southeast Asia hotel condo FF&E cost from China 2026 2027 | 2026-12-08 |
-| https://www.decoropic.com/guides/villa-apartment-fit-out-materials-from-china | Villa & Apartment Fit-Out Materials from China: Full Package | villa and apartment fit-out material package from China | 2026-12-09 |
+| https://www.decoropic.com/guides/villa-apartment-fit-out-materials-from-china | Villa & Apartment Fit-Out Materials from China (2026–2027 Package) | villa and apartment fit-out material package from China | 2026-12-26 |
 
 ## Ghana guides(24)
 
@@ -36,7 +36,7 @@
 | https://www.decoropic.com/guides/cost-to-finish-4-bedroom-villa-accra | Cost to Finish a 4 Bedroom House in Ghana: Budget Guide | cost to finish a 4 bedroom house in Ghana | 2026-12-09 |
 | https://www.decoropic.com/guides/developer-show-house-finishing-ghana | Show House Finishing in Ghana: Selling Off-Plan | show house finishing Ghana developers | 2026-12-09 |
 | https://www.decoropic.com/guides/diaspora-building-in-ghana-pay-by-milestones | Building a House in Ghana from Abroad: Pay by Milestones | building a house in Ghana from abroad | 2026-12-09 |
-| https://www.decoropic.com/guides/fitted-wardrobes-ghana-custom-import | Fitted Wardrobes in Ghana: Measure, Materials, Import | fitted wardrobes Ghana | 2026-12-09 |
+| https://www.decoropic.com/guides/fitted-wardrobes-ghana-custom-import | Fitted Wardrobes Ghana (2026 Guide): Moisture-Proof Boards & Import | fitted wardrobes Ghana | 2026-12-26 |
 | https://www.decoropic.com/guides/ghana-electrical-standards-lighting-import | Lighting Import Ghana: 230V, Type G and GSA Conformity | lighting import Ghana standards | 2026-12-09 |
 | https://www.decoropic.com/guides/ghana-house-finishing-timeline | How Long to Finish a House in Ghana: Stage Timeline | how long to finish a house in Ghana | 2026-12-09 |
 | https://www.decoropic.com/guides/hotel-ffe-checklist | Hotel FF&E Checklist & Spec Tracker (2026–2027): Room-by-Room BOQ | list of FF&E items for hotels | 2026-12-25 |

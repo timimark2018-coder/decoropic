@@ -49,13 +49,20 @@ export default async function GuidePage({
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: frontmatter.title,
+    headline: frontmatter.h1 ?? frontmatter.title,
     description: frontmatter.description,
-    author: { "@type": "Organization", name: "Decoropic", url: baseUrl },
-    publisher: { "@type": "Organization", name: "Decoropic", url: baseUrl },
+    ...(frontmatter.lastmod ? { dateModified: frontmatter.lastmod, datePublished: frontmatter.lastmod } : {}),
+    ...(frontmatter.targetKeyword ? { keywords: frontmatter.targetKeyword } : {}),
+    inLanguage: "en",
+    author: { "@id": `${baseUrl}/#organization` },
+    publisher: { "@id": `${baseUrl}/#organization` },
     url,
     image: `${baseUrl}/og/default.jpg`,
-    mainEntityOfPage: { "@type": "WebPage", "@id": url }
+    mainEntityOfPage: { "@type": "WebPage", "@id": url },
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: ["h1", "article p"]
+    }
   };
 
   const breadcrumbSchema = {

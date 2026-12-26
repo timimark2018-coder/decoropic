@@ -1,11 +1,11 @@
 ---
-title: "Fitted Wardrobes in Ghana: Measure, Materials, Import"
-description: "How to plan fitted wardrobes for a Ghana home — measuring the room, choosing boards that survive humidity, and weighing imported units against local carpentry."
+title: "Fitted Wardrobes Ghana (2026 Guide): Moisture-Proof Boards & Import"
+description: "2026 fitted wardrobes in Ghana: avoid humidity swelling & termites, compare Foshan custom flat-pack vs local carpentry, measuring checklist & Tema duty tool."
 slug: "fitted-wardrobes-ghana-custom-import"
 targetKeyword: "fitted wardrobes Ghana"
 category: "Ghana guides"
 order: 20
-lastmod: "2026-12-09"
+lastmod: "2026-12-26"
 keyTakeaways:
   - "Most fitted wardrobe failures in Ghana stem from moisture swelling, termites and measuring before walls are plastered and floors are screeded."
   - "Specify moisture-resistant green-core board or marine/WBP plywood with 4-side PVC/ABS edge banding and corrosion-resistant soft-close hardware."
@@ -15,7 +15,7 @@ keyTakeaways:
 
 # Fitted Wardrobes in Ghana: Measuring, Materials and Import vs Local Carpentry
 
-Fitted wardrobes are one of the first things buyers notice when they walk into a finished bedroom, and one of the first things to fail when they are built badly. In Ghana the enemies are humidity, termites and rushed measuring. This guide explains how to measure a room for built-in wardrobes, which board and finish combinations hold up in the coastal and inland climates, and how imported wardrobe systems compare with a local carpenter's work on cost, lead time and finish.
+Fitted wardrobes are one of the first things buyers notice when they walk into a finished bedroom, and one of the first things to fail when they are built badly. In Ghana the enemies are humidity, termites and rushed measuring. This guide explains how to measure a room for built-in wardrobes, which board and finish combinations hold up in the coastal and inland climates, and how imported wardrobe systems compare with a local carpenter's work on cost, lead time and finish. **Importing wardrobes alongside kitchens and tiles?** Estimate your landed Tema Port taxes and container space with our free [Ghana Tema Duty & Container Calculator](/tools/tema-duty-calculator) or preview whole-villa pricing in our [Project Budget Estimator](/estimator).
 
 ## Why fitted wardrobes fail in Ghana
 

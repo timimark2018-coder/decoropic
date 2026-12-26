@@ -1,13 +1,13 @@
 ---
 url: /markets/ghana
-title: "Building Materials Supplier Ghana from China | Decoropic"
-description: "Tiles, furniture, sanitaryware, lighting, doors and windows from Foshan to Ghana, with an Accra office, Tema port clearing and on-site measurement and install."
+title: "Building Materials Supplier Ghana from China (2026 Turnkey & Tema)"
+description: "Foshan-to-Ghana turnkey building materials: tiles, kitchens, doors, sanitaryware & hotel FF&E. Accra office measurement, Tema duty calculator & site install."
 h1: "Building Materials Supplier for Ghana, Shipped from China"
 primary_keyword: "building materials supplier Ghana from China"
-lastmod: "2026-12-25"
+lastmod: "2026-12-26"
 ---
 
-As a building materials supplier, Ghana from China is the route we know best. Decoropic is the brand of Foshan Home Style Import & Export Co., Ltd., founded in 2011 in Foshan. Our founder has 26 years in the building-materials trade and more than 20 years working in Ghana. We buy in Foshan, check and consolidate the goods in our own warehouse, ship to Tema, and our staffed Accra office follows the job through to site: measurement before the order, clearing at Tema, and installation supervision after delivery.
+As a building materials supplier, Ghana from China is the route we know best. Decoropic is the brand of Foshan Home Style Import & Export Co., Ltd., founded in 2011 in Foshan. Our founder has 26 years in the building-materials trade and more than 20 years working in Ghana. We buy in Foshan, check and consolidate the goods in our own warehouse, ship to Tema, and our staffed Accra office follows the job through to site: measurement before the order, clearing at Tema, and installation supervision after delivery. **Planning your Ghana import budget right now?** Use our free [Tema Port Import Duty & Container Calculator](/tools/tema-duty-calculator), [Hotel FF&E Budget Calculator](/tools/hotel-ffe-budget-calculator), or 60-second [Project Budget Estimator](/estimator).
 
 ## Key takeaways
 

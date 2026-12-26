@@ -21,11 +21,14 @@ export async function generateMetadata({
   const post = getPostBySlug(slug);
   if (!post) return {};
 
+  const coverUrl = post.frontmatter.cover ?? post.frontmatter.ogImage;
+
   return buildMetadata({
     title: post.frontmatter.title,
     description: post.frontmatter.description,
     path: `/blog/${post.frontmatter.slug}`,
-    locale
+    locale,
+    ...(coverUrl ? { ogImage: { url: coverUrl, alt: post.frontmatter.coverAlt ?? post.frontmatter.title } } : {})
   });
 }
 
@@ -42,6 +45,11 @@ export default async function BlogPostPage({
   const baseUrl = siteConfig.siteUrl;
   const faqs = extractFaqs(content);
 
+  const articleKeywords = [
+    ...(frontmatter.focusKeyword ? [frontmatter.focusKeyword] : []),
+    ...(frontmatter.secondaryKeywords ?? [])
+  ];
+
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": frontmatter.schemaType ?? "Article",
@@ -49,21 +57,19 @@ export default async function BlogPostPage({
     description: frontmatter.description,
     datePublished: frontmatter.publishDate,
     dateModified: frontmatter.dateModified ?? frontmatter.publishDate,
-    author: {
-      "@type": "Organization",
-      name: "Decoropic",
-      url: baseUrl
-    },
-    publisher: {
-      "@type": "Organization",
-      name: "Decoropic",
-      url: baseUrl
-    },
+    inLanguage: "en",
+    ...(articleKeywords.length > 0 ? { keywords: articleKeywords.join(", ") } : {}),
+    author: { "@id": `${baseUrl}/#organization` },
+    publisher: { "@id": `${baseUrl}/#organization` },
     url: `${baseUrl}/blog/${frontmatter.slug}`,
     image: `${baseUrl}${frontmatter.cover ?? frontmatter.ogImage ?? "/og/default.jpg"}`,
     mainEntityOfPage: {
       "@type": "WebPage",
       "@id": `${baseUrl}/blog/${frontmatter.slug}`
+    },
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: ["h1", "article p"]
     }
   };
 

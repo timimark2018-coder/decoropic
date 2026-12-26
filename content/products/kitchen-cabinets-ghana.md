@@ -1,14 +1,14 @@
 ---
 url: /products/kitchen-cabinets-ghana
-title: "Kitchen Cabinets Ghana | Designed, Shipped & Installed"
-description: "Kitchen cabinets for Ghana homes, made in Foshan to your measurements: humidity-resistant carcasses, worktops, appliance planning and Accra install support."
+title: "Kitchen Cabinets Ghana (2026 Prices): Foshan Custom Supply & Install"
+description: "2026 custom kitchen cabinets in Ghana ($2.8k–$14k+): humidity & termite-proof Foshan carcasses, quartz tops, Tema duty tool & turnkey Accra installation."
 h1: "Kitchen Cabinets for Ghana Homes, Measured in Accra and Made in Foshan"
 primary_keyword: "kitchen cabinets Ghana"
 schema: Service
-lastmod: "2026-12-25"
+lastmod: "2026-12-26"
 ---
 
-Kitchen cabinets for Ghana need to cope with humidity, heat, termites and the occasional power surge, not just look good on the day they are fitted. Decoropic supplies complete kitchens from China to Ghana: our Accra team measures the room, we prepare a 3D design to your budget, the cabinets are made and checked in Foshan, and we ship them to Tema with everything else your house needs. This page sets out what is in a kitchen package and how the work runs.
+Kitchen cabinets for Ghana need to cope with humidity, heat, termites and the occasional power surge, not just look good on the day they are fitted. Decoropic supplies complete kitchens from China to Ghana: our Accra team measures the room, we prepare a 3D design to your budget, the cabinets are made and checked in Foshan, and we ship them to Tema with everything else your house needs. **Budgeting your kitchen or Tema clearing cost?** See our [2026 Ghana Kitchen Cabinet Cost Guide](/blog/kitchen-cabinets-ghana-cost-2026), [China-to-Ghana Kitchen Import Guide](/guides/import-kitchen-cabinets-china-to-ghana), or estimate duties and container space with our free [Ghana Tema Duty & Container Calculator](/tools/tema-duty-calculator).
 
 ## Key takeaways
 

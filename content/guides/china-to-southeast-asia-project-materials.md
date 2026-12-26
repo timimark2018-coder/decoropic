@@ -1,10 +1,10 @@
 ---
-title: "China to Southeast Asia: Procurement Checklist"
-description: "Ports, transit times, duty treatment and QC for shipping hotel and interior materials from China into Southeast Asia, with the lead times that drive programmes."
+title: "China to Southeast Asia Hotel FF&E & Materials Checklist (2026–2027)"
+description: "2026–2027 Foshan to Southeast Asia procurement checklist: 4–14d sea transit, ACFTA Form E, $4.2k–$21.5k/key hotel FF&E, PUB/TISI compliance & 40HQ tools."
 slug: "china-to-southeast-asia-project-materials"
 targetKeyword: "source hotel furniture from China Southeast Asia"
 order: 2
-lastmod: "2026-11-26"
+lastmod: "2026-12-26"
 keyTakeaways:
   - "Short South China sea routes to Southeast Asia (5–15 days to major regional ports) mean design sign-off, production and QC — not ocean freight — drive your schedule."
   - "Start with your site schedule, bill of quantities and nominated local importer/contractor so export documents and packing match destination rules."
@@ -17,6 +17,8 @@ keyTakeaways:
 A hotel refurbishment in Malaysia, a resort in the Philippines and an apartment project in Vietnam may buy from the same Chinese factories. Their receiving requirements can still be different. Start with the site, your material schedule and the person responsible for importing the goods. Then build a sourcing package around those requirements.
 
 Decoropic provides remote design and material selection, China-side sourcing, quality control, consolidation and export. Your local importer and contractor arrange customs clearance, duties, inland delivery and installation. Our published delivered hotel cases are in Ghana; they show our project experience, not a Southeast Asian office or installation team.
+
+**Planning a Southeast Asia hotel or condo budget?** Model per-key FF&E budgets and 40HQ containers with our free [Hotel FF&E Budget Calculator](/tools/hotel-ffe-budget-calculator), check 4–14 day port transits in our [Global Container Calculator](/tools/container-calculator), or read our [2026–2027 Southeast Asia Hotel & Condo FF&E Cost Guide](/guides/southeast-asia-hotel-condo-ffe-cost-2026-2027).
 
 ## 1. Turn the project into an orderable brief
 
