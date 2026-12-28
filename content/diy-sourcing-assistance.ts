@@ -566,6 +566,15 @@ export const diySourcingContent = {
             "依托逾 26 年行业合作沉淀，协助破解单套别墅/精品项目的零散起订量难题",
             "行前初步比样与高效率工厂/展厅动线排期"
           ]
+        },
+        image: "/images/diy-sourcing/foshan-factory-shortlist.jpg",
+        imageAlt: {
+          en: "Curated Foshan factory benchmark trays displaying marble tiles, thermal-break aluminum window profiles, walnut veneers, brass hardware, calipers, and structured factory itinerary at Decoropic HQ",
+          zh: "Decoropic 佛山总部行前选厂对标桌：石材瓷砖样板、断桥铝窗角样、胡桃木饰面、拉丝黄铜五金、游标卡尺与厂区路线排期"
+        },
+        imageCaption: {
+          en: "Pre-trip factory benchmarking & route planning—comparing profiles, finishes, and specs before you land.",
+          zh: "行前对口工厂初筛与路线排期——抵华前即为您比对型材壁厚、主材工艺与考察日程。"
         }
       },
       {
@@ -621,6 +630,15 @@ export const diySourcingContent = {
             "佛山顺德乐从总部周边高品质商旅酒店推荐与行程衔接",
             "来华期间本地交通、通讯及日常商旅便利指引"
           ]
+        },
+        image: "/images/diy-sourcing/foshan-airport-welcome.jpg",
+        imageAlt: {
+          en: "Decoropic bilingual coordinator welcoming an arriving international project client inside a sunlit arrival hall with a private black executive MPV waiting outside",
+          zh: "Decoropic 双语礼宾顾问在明亮的抵达大厅热情迎候远道而来的海外项目客户，门外专属黑色商务专车已就位"
+        },
+        imageCaption: {
+          en: "Warm airport & hotel concierge greeting—seamless arrivals with your private MPV waiting right outside.",
+          zh: "机场与商旅酒店专人迎候接驳——落地即享专属商务专车与全程行程贴心衔接。"
         }
       },
       {
@@ -680,6 +698,15 @@ export const diySourcingContent = {
             "安装期远程视频技术指导，并统筹协调中国原厂处理质保及补件售后",
             "大型或复杂项目可按需商定选派资深中国技术督导赴海外现场指导"
           ]
+        },
+        image: "/images/diy-sourcing/overseas-install-support.jpg",
+        imageAlt: {
+          en: "Room-coded fumigated export crates labeled Room 201 Master Suite beside English CAD wardrobe elevation drawings, sorted brass hardware, and a live video call with a Decoropic engineer in Foshan",
+          zh: "海外别墅施工现场按房间编号的熏蒸出口木箱、英文 CAD 衣柜立面安装图、分类黄铜五金及与佛山工程师实时视频连线指导"
+        },
+        imageCaption: {
+          en: "Room-coded crates, English CAD installation sheets, and live Foshan engineering support on site.",
+          zh: "按房号清晰编码的熏蒸木箱、英文 CAD 安装节点图与佛山工程师实时视频远程护航。"
         }
       }
     ] satisfies ServiceModule[]
