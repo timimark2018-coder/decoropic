@@ -26,7 +26,7 @@ export async function POST(request: Request) {
         ok: false,
         code: "lead_not_captured",
         error:
-          "We could not record your inquiry just now. Please message us on WhatsApp +233 59 247 0446 or email service@decoropic.com."
+          "We could not record your inquiry just now. Please message us on WhatsApp +86 133 9224 7649 or email service@decoropic.com."
       },
       { status: 502 }
     );

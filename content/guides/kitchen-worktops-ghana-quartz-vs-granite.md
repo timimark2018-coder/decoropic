@@ -5,7 +5,7 @@ slug: "kitchen-worktops-ghana-quartz-vs-granite"
 targetKeyword: "kitchen worktop Ghana"
 category: "Ghana guides"
 order: 25
-lastmod: "2026-12-09"
+lastmod: "2026-12-28"
 keyTakeaways:
   - "Ghanaian cooking puts worktops through heavy heat, palm oil and tomato stains — choose sintered stone or dark granite for hot pots, or engineered quartz with trivets."
   - "Pre-cut worktops shipped with Foshan kitchen cabinets save installation time, provided sink and hob models are locked before production."
@@ -107,6 +107,6 @@ Quartz or a good laminate on MR board for the Functional tier; quartz or sintere
 Common choices are 20 mm for quartz and granite with a built-up edge, and 12 mm for sintered stone. The thicknesses we supply are confirmed on your quote.
 
 ## Next step
-Use [/estimator](/estimator) to price a kitchen package with your choice of worktop, or send your kitchen plan by WhatsApp to +233 59 247 0446. Office visits via [/contact](/contact).
+Use [/estimator](/estimator) to price a kitchen package with your choice of worktop, or send your kitchen plan by WhatsApp to +86 133 9224 7649. Office visits via [/contact](/contact).
 
 Related: [Import Kitchen Cabinets from China to Ghana: Full Process](/guides/import-kitchen-cabinets-china-to-ghana) · [Apartment packages](/solutions/apartments) · [Budget estimator](/estimator)

@@ -46,7 +46,7 @@ export async function PostBody({ content, frontmatter }: PostBodyProps) {
       // 文中段情境化转化卡片（减少长文读到一半流失）
       MidArticleCta: ({
         heading = "Planning a Ghana or West Africa project?",
-        body = "Run our free Tema duty & container calculator or send your floor plan to our Accra team for a 3-tier Foshan quote."
+        body = "Run our free Tema duty & container calculator or send your floor plan to our project team for a 3-tier Foshan quote."
       }: {
         heading?: string;
         body?: string;
@@ -63,12 +63,12 @@ export async function PostBody({ content, frontmatter }: PostBodyProps) {
               Tema Duty &amp; Container Calculator →
             </Link>
             <a
-              href="https://wa.me/233592470446"
+              href="https://wa.me/8613392247649"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center rounded-[4px] border border-brand-pine-dark/25 bg-white px-5 py-2.5 text-sm font-semibold text-brand-pine-dark transition-colors hover:border-brand-gold hover:text-brand-gold"
             >
-              WhatsApp Accra Team
+              WhatsApp Project Team
             </a>
           </div>
         </aside>

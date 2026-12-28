@@ -5,7 +5,7 @@ description: "Sanitary ware, showers, vanities, taps and matched tiles for Ghana
 h1: "Tiles and Sanitary Ware for Projects in Ghana"
 primary_keyword: "tiles and sanitary ware for projects Ghana"
 schema: Service
-lastmod: "2026-12-25"
+lastmod: "2026-12-28"
 ---
 
 Tiles and sanitary ware for projects in Ghana need to arrive as complete, matching sets — every WC with its cistern and seat, every shower with its valve, every vanity with its basin and waste. Decoropic supplies bathrooms for villas, hotels and apartment developments from Foshan, checks each set against local plumbing, and ships to Tema in one consolidated container. Our main strength is sanitaryware, fittings and bathroom design; we supply tiles where it genuinely makes sense for the project.
@@ -83,6 +83,6 @@ Yes. Tell us about your tank, pump and heater, and we specify fittings to suit.
 
 ## Get started
 
-Send your drawings or room schedule on WhatsApp at **+233 59 247 0446**. Developers and hotels can request a [commercial quote](/contact?type=commercial); homeowners can start with the [estimator](/estimator).
+Send your drawings or room schedule on WhatsApp at **+86 133 9224 7649**. Developers and hotels can request a [commercial quote](/contact?type=commercial); homeowners can start with the [estimator](/estimator).
 
 **Internal links:** [Sanitaryware and bathroom import guide](/guides/sanitaryware-bathroom-import-ghana) · [Bathroom & kitchen](/products/bathroom-kitchen) · [Apartments](/solutions/apartments) · [Contact](/contact)

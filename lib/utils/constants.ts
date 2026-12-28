@@ -1,12 +1,23 @@
+const rawEnvWhatsapp = process.env.NEXT_PUBLIC_CONTACT_WHATSAPP;
+const rawEnvPhoneDisplay = process.env.NEXT_PUBLIC_CONTACT_PHONE_DISPLAY;
+
 export const siteConfig = {
   name: "Decoropic",
   description: "One-stop interior solutions for projects in Ghana.",
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://www.decoropic.com",
   productCenterUrl: process.env.NEXT_PUBLIC_PRODUCT_CENTER_URL || "https://www.decolovely.com",
-  whatsappNumber: process.env.NEXT_PUBLIC_CONTACT_WHATSAPP || "233592470446",
-  contactPhoneDisplay: process.env.NEXT_PUBLIC_CONTACT_PHONE_DISPLAY || "+233 59 247 0446",
+  whatsappNumber:
+    rawEnvWhatsapp && !rawEnvWhatsapp.includes("233592470446")
+      ? rawEnvWhatsapp
+      : "8613392247649",
+  contactPhoneDisplay:
+    rawEnvPhoneDisplay &&
+    !rawEnvPhoneDisplay.includes("233") &&
+    rawEnvPhoneDisplay !== "Available on request"
+      ? rawEnvPhoneDisplay
+      : "+86 133 9224 7649",
   contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "service@decoropic.com",
-  contactLocation: process.env.NEXT_PUBLIC_CONTACT_LOCATION || "Ghana",
+  contactLocation: process.env.NEXT_PUBLIC_CONTACT_LOCATION || "Foshan, China & Accra, Ghana",
   facebookUrl: process.env.NEXT_PUBLIC_FACEBOOK_URL || "https://www.facebook.com/decoropicdesign",
   facebookHandle: "@decoropicdesign"
 };

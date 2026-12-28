@@ -5,7 +5,7 @@ slug: "china-to-tema-shipping-cost"
 targetKeyword: "China to Tema container cost"
 category: "Ghana guides"
 order: 50
-lastmod: "2026-11-23"
+lastmod: "2026-12-28"
 keyTakeaways:
   - "A container quote to Tema is never just ocean freight: compare origin THC, BAF/surcharges, marine insurance, destination THC, ICUMS duties, clearing fees and haulage."
   - "40HQ (~76.4 m³) lowers cost per m³ for bulky furniture, doors and cabinets; 20GP (~33 m³) often suits heavy loads like tiles that hit weight limits first."
@@ -126,6 +126,6 @@ Have documents, HS codes and duty payment ready before the vessel arrives, and c
 
 ## Next step
 
-Send us your item list or drawings and we will prepare an itemised landed-cost quote. WhatsApp **+233 59 247 0446**, use our [contact page](/contact), or start with the [estimator](/estimator).
+Send us your item list or drawings and we will prepare an itemised landed-cost quote. WhatsApp **+86 133 9224 7649**, use our [contact page](/contact), or start with the [estimator](/estimator).
 
 Related: [Ghana market](/markets/ghana)

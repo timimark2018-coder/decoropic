@@ -5,7 +5,7 @@ description: "One villa interior materials package from China: tiles, doors, win
 h1: "Villa Interior Materials Package from China"
 primary_keyword: "villa interior materials package from China"
 project_cards: east-legon-villa, adjiringanor-family-villa, airport-hills-modern-build
-lastmod: "2026-12-25"
+lastmod: "2026-12-28"
 ---
 
 A villa interior materials package from China lets you buy every finish for a private house through one supplier, one contract and one consolidated shipment. Decoropic is the brand of Foshan Home Style Import & Export Co., Ltd., founded in 2011 in Foshan. We measure the house, draw a design around your budget, source each category from factories in Foshan and Guangdong, inspect the goods in our warehouse and ship them together. Our Accra team supports installation in Ghana; overseas clients get drawings, video guides and a WhatsApp line.
@@ -60,7 +60,7 @@ Villas we have delivered in Accra, with the tier, size and programme each one ra
 No minimum order. Mixed categories can be consolidated in one container.
 
 **How long does a villa package take from approved design to shipment?**
-Plan for **8–12 weeks** from approved drawings to site delivery in Ghana (4–5 weeks production and Foshan QC, 4–6 weeks sea freight to Tema and clearance). Exact timing is confirmed with your quote — talk to our team on WhatsApp +233 59 247 0446.
+Plan for **8–12 weeks** from approved drawings to site delivery in Ghana (4–5 weeks production and Foshan QC, 4–6 weeks sea freight to Tema and clearance). Exact timing is confirmed with your quote — talk to our team on WhatsApp +86 133 9224 7649.
 
 **Can doors, windows and cabinets be made to our sizes?**
 Yes. Doors, windows, kitchen cabinets and wardrobes are produced to the measurements taken on site or from your drawings. Finishes, colours and hardware are chosen during the design stage.
@@ -70,6 +70,6 @@ Yes. Ghana is our proven delivery base, and we serve overseas projects worldwide
 
 ## Start your villa budget
 
-Use our 11-step [budget estimator](/estimator?type=villa) to get a first figure for your villa, or send your drawings on WhatsApp to +233 59 247 0446. We will reply with questions, a design plan and the next step.
+Use our 11-step [budget estimator](/estimator?type=villa) to get a first figure for your villa, or send your drawings on WhatsApp to +86 133 9224 7649. We will reply with questions, a design plan and the next step.
 
 **Internal links:** [Villa estimator](/estimator?type=villa) · [Source from China](/source-from-china) · [Ghana market](/markets/ghana) · [Markets we ship to](/markets) · [Caribbean and Latin America market guide](/markets/caribbean-latin-america)

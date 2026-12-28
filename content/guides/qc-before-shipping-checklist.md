@@ -5,7 +5,7 @@ slug: "qc-before-shipping-checklist"
 targetKeyword: "what to check before ordering custom furniture from China"
 category: "Ghana guides"
 order: 52
-lastmod: "2026-11-23"
+lastmod: "2026-12-28"
 keyTakeaways:
   - "Approve shop drawings, material swatches, daylight finish panels and a first-article prototype in writing before bulk production begins."
   - "Verify supplier authenticity with a live workshop video call, matching business licence, company bank account and milestone payments tied to pre-shipment QC."
@@ -123,6 +123,6 @@ Yes. Correcting a defect in Foshan is far easier than replacing an item after sh
 
 ## Next step
 
-Have drawings or a supplier quote you want checked? Message us on WhatsApp at **+233 59 247 0446** or use our [contact page](/contact). For an early budget, try the [estimator](/estimator).
+Have drawings or a supplier quote you want checked? Message us on WhatsApp at **+86 133 9224 7649** or use our [contact page](/contact). For an early budget, try the [estimator](/estimator).
 
 Related: [Container consolidation](/guides/container-consolidation-house-finishing-ghana) · [Hotel FF&E from China](/source-from-china/hotel-ff-e)

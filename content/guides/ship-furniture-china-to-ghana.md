@@ -5,7 +5,7 @@ slug: "ship-furniture-china-to-ghana"
 targetKeyword: "ship furniture from China to Ghana"
 category: "Ghana guides"
 order: 49
-lastmod: "2026-11-23"
+lastmod: "2026-12-28"
 keyTakeaways:
   - "Sea transit from Shenzhen or Guangzhou (Nansha) to Tema runs roughly 4–6 weeks port to port, plus production, QC, ICUMS clearance and site delivery."
   - "Supplier consolidation in Foshan gives FCL-level handling for mixed categories (furniture, doors, kitchens, sanitaryware) with less damage risk than LCL."
@@ -133,6 +133,6 @@ Factories and forwarders usually do not. Decoropic supervises installation in Gh
 
 ## Next step
 
-Planning a house, apartment or hotel fit-out? Message us on WhatsApp at **+233 59 247 0446**, or send your floor plans through our [contact page](/contact). For a quick budget view, try the [estimator](/estimator).
+Planning a house, apartment or hotel fit-out? Message us on WhatsApp at **+86 133 9224 7649**, or send your floor plans through our [contact page](/contact). For a quick budget view, try the [estimator](/estimator).
 
 Related: [Ghana market](/markets/ghana)

@@ -4,7 +4,7 @@ title: "Source Interior Materials from China for Southeast Asia"
 description: "Source interior materials from China for Southeast Asia projects: tiles, furniture, bathroom, kitchen and lighting checked in Foshan, consolidated and shipped."
 h1: "Source Interior Materials from China for Southeast Asia Projects"
 primary_keyword: "source interior materials from China for Southeast Asia projects"
-lastmod: "2026-12-25"
+lastmod: "2026-12-28"
 ---
 
 When you source interior materials from China for Southeast Asia projects, short sea routes from South China keep transit time low, so most of your timeline goes into selection, production and checking. Decoropic is the brand of Foshan Home Style Import & Export Co., Ltd., founded in Foshan in 2011. We buy tiles, furniture, bathroom and kitchen products, lighting, doors and windows from Foshan and Guangdong makers, check them at our warehouse, and ship the package to your port with your forwarder or ours.
@@ -72,10 +72,10 @@ Yes. Every category is consolidated at our Foshan warehouse and loaded together,
 T/T or L/C.
 
 **What is the lead time?**
-Plan for **5–8 weeks** from approved drawings to port arrival (3–5 weeks production and Foshan QC, 5–15 days sea transit depending on destination port). Exact timing is confirmed with your quote — talk to our team on WhatsApp +233 59 247 0446.
+Plan for **5–8 weeks** from approved drawings to port arrival (3–5 weeks production and Foshan QC, 5–15 days sea transit depending on destination port). Exact timing is confirmed with your quote — talk to our team on WhatsApp +86 133 9224 7649.
 
 ## Get a quote
 
-Use the [estimator](/estimator) for a first budget, estimate 20GP/40HQ loading and sea transit with our [Global Container & Port Transit Calculator](/tools/container-calculator), or check our [2026–2027 Southeast Asia Hotel & Condo FF&E Cost Guide](/guides/southeast-asia-hotel-condo-ffe-cost-2026-2027). Also developing in Oceania? See our [Australia ChAFTA 0% duty sourcing hub](/markets/australia). To discuss your project directly, WhatsApp +233 59 247 0446.
+Use the [estimator](/estimator) for a first budget, estimate 20GP/40HQ loading and sea transit with our [Global Container & Port Transit Calculator](/tools/container-calculator), or check our [2026–2027 Southeast Asia Hotel & Condo FF&E Cost Guide](/guides/southeast-asia-hotel-condo-ffe-cost-2026-2027). Also developing in Oceania? See our [Australia ChAFTA 0% duty sourcing hub](/markets/australia). To discuss your project directly, WhatsApp +86 133 9224 7649.
 
 **Internal links:** [Southeast Asia Hotel & Condo FF&E Cost 2026–2027](/guides/southeast-asia-hotel-condo-ffe-cost-2026-2027) · [Global Container & Port Calculator](/tools/container-calculator) · [Australia Sourcing (ChAFTA)](/markets/australia) · [Southeast Asia Project Sourcing](/source-from-china/southeast-asia) · [/solutions/apartments](/solutions/apartments) · [/solutions/hotels](/solutions/hotels)

@@ -69,8 +69,8 @@ export default async function SourceFromChinaHub() {
       h1="Source Building Materials & Interior FF&E from China — Worldwide Export"
       subtitle="Design and full-material supply for hotel, villa and apartment projects — we design and specify remotely, then source, QC, consolidate and export the whole package from China. You import and install locally."
       heroLink={{
-        lead: "Flying to Foshan to source yourself?",
-        label: "See our DIY China Sourcing Assistance modules (M1–M6) →",
+        lead: "Need a Foshan buying partner or planning a 5-day China sourcing trip?",
+        label: "Explore our China Buying-Agent & Guided Foshan Trip Program (M1–M6) →",
         href: "/source-from-china/diy-sourcing-assistance"
       }}
       keyTakeaways={[

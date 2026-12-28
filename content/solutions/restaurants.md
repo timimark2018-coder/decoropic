@@ -4,7 +4,7 @@ title: "Restaurant Fit-Out Sourcing China | Decoropic"
 description: "Restaurant fit-out sourcing in China: dining seating, bar counters, lighting, tiles, washrooms and doors from Foshan, checked in one warehouse, shipped as one."
 h1: "Restaurant Fit-Out Sourcing from China"
 primary_keyword: "restaurant fit-out sourcing China"
-lastmod: "2026-12-25"
+lastmod: "2026-12-28"
 ---
 
 Restaurant fit-out sourcing in China lets you furnish and finish a dining room, bar and washrooms through one supplier instead of several importers. Decoropic, the brand of Foshan Home Style Import & Export Co., Ltd., founded in 2011 in Foshan, designs around your seating plan and budget, buys each category from Foshan and Guangdong factories, checks everything in our warehouse and ships it together. In Ghana our Accra team measures the space and supports installation on site.
@@ -52,7 +52,7 @@ Restaurant fit-out sourcing in China lets you furnish and finish a dining room, 
 No minimum order. Mixed categories can be consolidated in one container.
 
 **How long does a restaurant fit-out take to produce and ship?**
-Plan for **8–12 weeks** from approved seating and bar drawings to site delivery in Ghana (4–5 weeks production and Foshan QC, 4–6 weeks sea transit and clearance). Exact timing is confirmed with your quote — talk to our team on WhatsApp +233 59 247 0446.
+Plan for **8–12 weeks** from approved seating and bar drawings to site delivery in Ghana (4–5 weeks production and Foshan QC, 4–6 weeks sea transit and clearance). Exact timing is confirmed with your quote — talk to our team on WhatsApp +86 133 9224 7649.
 
 **Can you match our brand concept?**
 Yes. Upholstery, table finishes, the bar counter and feature walls can be specified to your concept. We send fabric and finish samples for approval before production starts.
@@ -62,6 +62,6 @@ Yes. We serve restaurant projects worldwide. Outside Ghana, the consolidated shi
 
 ## Cost your restaurant
 
-[Send your project brief](/contact?type=commercial), or send your floor plan and seat count on WhatsApp to +233 59 247 0446. We will reply with a layout and tiered pricing.
+[Send your project brief](/contact?type=commercial), or send your floor plan and seat count on WhatsApp to +86 133 9224 7649. We will reply with a layout and tiered pricing.
 
 **Internal links:** [Contact](/contact) · [Guides](/guides) · [Projects](/projects)

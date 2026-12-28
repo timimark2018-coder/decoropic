@@ -7,7 +7,7 @@ primary_keyword: "meuble sur mesure Abidjan"
 hreflang: fr-CI
 hreflang_en: /markets/west-africa
 schema: Service
-lastmod: "2026-12-22"
+lastmod: "2026-12-28"
 ---
 
 Decoropic accompagne les propriétaires, promoteurs et hôteliers pour la fabrication de **meubles sur mesure à Abidjan** (cuisines équipées, dressings, meubles vasques et mobilier hôtelier FF&E) ainsi que l'approvisionnement complet en matériaux de finition depuis Foshan, en Chine. Nous partons de vos plans et de votre budget, assurons la conception à distance, sélectionnons et fabriquons vos lots auprès de plus de 1 000 usines partenaires du Guangdong, réalisons le contrôle qualité dans notre entrepôt de Foshan, puis expédions vers le Port Autonome d'Abidjan. Votre transitaire local prend le relais pour le dédouanement et vos artisans locaux assurent la pose avec nos plans de montage et notre assistance WhatsApp (la pose clé en main sur site est uniquement assurée au Ghana).
@@ -101,7 +101,7 @@ Oui. Cuisines, portes, sanitaires, luminaires, mobilier et carrelage peuvent par
 
 ## Parlons de votre projet à Abidjan
 
-Envoyez vos plans par WhatsApp au **+233 59 247 0446**, ou décrivez votre projet via notre [formulaire de contact](/contact). Nous revenons vers vous avec une première proposition de gamme et de liste de produits.
+Envoyez vos plans par WhatsApp au **+86 133 9224 7649**, ou décrivez votre projet via notre [formulaire de contact](/contact). Nous revenons vers vous avec une première proposition de gamme et de liste de produits.
 
 Bureau d'Accra : 15 Bermudagrass St, Dome Pillar 2, Accra (Ghana).
 

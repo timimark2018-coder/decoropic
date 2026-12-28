@@ -4,7 +4,7 @@ title: "China Building Materials Export to Caribbean & LatAm"
 description: "China building materials export to Caribbean and Latin America: tiles, furniture, sanitaryware, lighting, doors and windows, consolidated in Foshan and shipped."
 h1: "China Building Materials Export to the Caribbean and Latin America"
 primary_keyword: "China building materials export to Caribbean and Latin America"
-lastmod: "2026-12-25"
+lastmod: "2026-12-28"
 ---
 
 Decoropic handles China building materials export to Caribbean and Latin America projects, from private homes to small hotels and apartment buildings. We are the brand of Foshan Home Style Import & Export Co., Ltd., founded in Foshan in 2011. These are long routes, often with transshipment, so one consolidated, well-packed shipment matters more than usual. We buy across categories in Foshan, check every item at our warehouse, and ship to your port through your forwarder or one we recommend.
@@ -72,10 +72,10 @@ Yes. Tiles, doors, windows, sanitaryware, furniture and lighting are consolidate
 T/T or L/C.
 
 **What lead time should I plan for?**
-Plan for **9–13 weeks** from approved drawings to port arrival (3–5 weeks production and Foshan QC, 25–45 days sea transit depending on port and transshipment). Exact timing is confirmed with your quote — talk to our team on WhatsApp +233 59 247 0446.
+Plan for **9–13 weeks** from approved drawings to port arrival (3–5 weeks production and Foshan QC, 25–45 days sea transit depending on port and transshipment). Exact timing is confirmed with your quote — talk to our team on WhatsApp +86 133 9224 7649.
 
 ## Get a quote
 
-Use the [estimator](/estimator) for a first budget, then send your drawings and destination port. Tell us the island or city, the project type, and whether your forwarder or ours will book the shipment. To talk through a Caribbean or Latin American project, WhatsApp +233 59 247 0446.
+Use the [estimator](/estimator) for a first budget, then send your drawings and destination port. Tell us the island or city, the project type, and whether your forwarder or ours will book the shipment. To talk through a Caribbean or Latin American project, WhatsApp +86 133 9224 7649.
 
 **Internal links:** [/source-from-china](/source-from-china) · [/solutions/villas](/solutions/villas) · [/guides](/guides)

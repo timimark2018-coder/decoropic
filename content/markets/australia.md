@@ -4,7 +4,7 @@ title: "China Building Materials Supplier for Australia (ChAFTA)"
 description: "China building materials and hotel FF&E supplier for Australia: ChAFTA preferential 0% duty, WaterMark & RCM compliance checks, Foshan QC and consolidated shipping."
 h1: "China Building Materials & Hotel FF&E Supplier for Australia"
 primary_keyword: "China building materials supplier for Australia"
-lastmod: "2026-12-02"
+lastmod: "2026-12-28"
 ---
 
 Decoropic is a China building materials and hotel FF&E supplier for Australian builders, developers, hospitality operators and homeowners. We are the brand of Foshan Home Style Import & Export Co., Ltd., founded in Foshan in 2011. Under the China–Australia Free Trade Agreement (ChAFTA), qualifying Chinese-origin porcelain tiles, kitchens, wardrobes, lighting and furniture enter Australia at preferential zero customs duty. We specify remotely from your architectural drawings, source across Foshan and Guangdong factories, run pre-shipment QC at our warehouse, and export consolidated containers to your Australian port.
@@ -69,10 +69,10 @@ No. Our China-side service covers remote design/specification, factory sourcing,
 T/T or L/C against agreed project milestones.
 
 **What lead time should I plan for Australia?**
-Plan for **7–11 weeks** from approved drawings and samples to Australian port arrival (3–5 weeks production and Foshan QC, 14–24 days sea transit). Exact timing is confirmed with your quote — talk to our team on WhatsApp +233 59 247 0446.
+Plan for **7–11 weeks** from approved drawings and samples to Australian port arrival (3–5 weeks production and Foshan QC, 14–24 days sea transit). Exact timing is confirmed with your quote — talk to our team on WhatsApp +86 133 9224 7649.
 
 ## Get a quote
 
-Estimate your container size and port transit with our [Global Container & Port Transit Calculator](/tools/container-calculator), or check our [2026–2027 Australia & GCC Hotel FF&E Cost Guide](/guides/australia-middle-east-hotel-ffe-cost-2026-2027). To discuss an Australian project directly, WhatsApp +233 59 247 0446.
+Estimate your container size and port transit with our [Global Container & Port Transit Calculator](/tools/container-calculator), or check our [2026–2027 Australia & GCC Hotel FF&E Cost Guide](/guides/australia-middle-east-hotel-ffe-cost-2026-2027). To discuss an Australian project directly, WhatsApp +86 133 9224 7649.
 
 **Internal links:** [/guides/china-to-australia-project-materials-chafta](/guides/china-to-australia-project-materials-chafta) · [/guides/australia-middle-east-hotel-ffe-cost-2026-2027](/guides/australia-middle-east-hotel-ffe-cost-2026-2027) · [/tools/container-calculator](/tools/container-calculator) · [/source-from-china/hotel-ff-e](/source-from-china/hotel-ff-e)

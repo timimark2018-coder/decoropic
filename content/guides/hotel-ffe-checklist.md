@@ -5,7 +5,7 @@ slug: "hotel-ffe-checklist"
 targetKeyword: "list of FF&E items for hotels"
 category: "Ghana guides"
 order: 51
-lastmod: "2026-12-25"
+lastmod: "2026-12-28"
 keyTakeaways:
   - "Separate FF&E (capital items: beds, casegoods, vanities, lighting, curtains, porcelain tiles) from OS&E (operating supplies: linen, towels, kettles, glassware) before issuing supplier RFQs."
   - "2026–2027 Foshan factory-direct FF&E planning ranges run $4,500–$7,500/key (3-star Functional), $7,500–$12,000/key (4-star Mid-Range) and $12,000–$22,000+/key (5-star Bespoke)."
@@ -191,4 +191,4 @@ Yes, if the goods are consolidated and packed by category. Our [QC & consolidati
 
 ## Next step
 
-Send us your room schedule or drawings and we will help turn this checklist into a priced item list. WhatsApp **+233 59 247 0446**, or use our [contact page](/contact). For hotel projects, see [Solutions for hotels](/solutions/hotels).
+Send us your room schedule or drawings and we will help turn this checklist into a priced item list. WhatsApp **+86 133 9224 7649**, or use our [contact page](/contact). For hotel projects, see [Solutions for hotels](/solutions/hotels).

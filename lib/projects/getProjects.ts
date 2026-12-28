@@ -60,7 +60,7 @@ export function getAllProjects(): ProjectFrontmatter[] {
   if (!fs.existsSync(PROJECTS_DIR)) return [];
   return fs
     .readdirSync(PROJECTS_DIR)
-    .filter((f) => f.endsWith(".md"))
+    .filter((f) => !f.startsWith(".") && f.endsWith(".md"))
     .map((f) => read(path.join(PROJECTS_DIR, f)).frontmatter)
     .sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
 }

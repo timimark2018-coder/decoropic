@@ -5,7 +5,7 @@ slug: "tema-port-clearing-building-materials"
 targetKeyword: "clearing goods at Tema port"
 category: "Ghana guides"
 order: 14
-lastmod: "2026-12-22"
+lastmod: "2026-12-28"
 keyTakeaways:
   - "Importers do not self-clear at Tema — a GRA-licensed customs house agent lodges your declaration in ICUMS, pays bank duties/levies and secures terminal release."
   - "Prepare consistent commercial invoice, packing list, bill of lading, HS codes and any required GSA conformity documents before the vessel arrives to avoid holds."
@@ -123,6 +123,6 @@ Port storage is charged by the terminal for the container sitting in the yard be
 
 ## Next step
 
-If you are planning a finishing shipment and want clearance handled as part of the delivery, message the Accra office on WhatsApp at +233 59 247 0446 or use [/contact](/contact). For a budget that includes the goods, run your floor plan through [/estimator](/estimator).
+If you are planning a finishing shipment and want clearance handled as part of the delivery, message our project team on WhatsApp at +86 133 9224 7649 or use [/contact](/contact). For a budget that includes the goods, run your floor plan through [/estimator](/estimator).
 
 Related: [Ghana market](/markets/ghana) · [Source from China](/source-from-china) · [Contact](/contact)

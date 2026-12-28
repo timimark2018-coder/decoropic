@@ -52,7 +52,7 @@ function withCover(fm: PostFrontmatter): PostFrontmatter {
 
 export function getAllPosts(): PostFrontmatter[] {
   if (!fs.existsSync(BLOG_DIR)) return [];
-  const files = fs.readdirSync(BLOG_DIR).filter((f) => f.endsWith(".mdx"));
+  const files = fs.readdirSync(BLOG_DIR).filter((f) => !f.startsWith(".") && f.endsWith(".mdx"));
   return files
     .map((filename) => {
       const raw = fs.readFileSync(path.join(BLOG_DIR, filename), "utf-8");
@@ -81,7 +81,7 @@ export function getAllSlugs(): string[] {
   if (!fs.existsSync(BLOG_DIR)) return [];
   return fs
     .readdirSync(BLOG_DIR)
-    .filter((f) => f.endsWith(".mdx"))
+    .filter((f) => !f.startsWith(".") && f.endsWith(".mdx"))
     .map((f) => f.replace(/\.mdx$/, ""));
 }
 

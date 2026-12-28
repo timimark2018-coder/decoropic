@@ -18,7 +18,7 @@ related:
   - "/solutions/apartments"
   - "/guides/ghana-house-finishing-timeline"
   - "/contact"
-lastmod: "2026-10-26"
+lastmod: "2026-12-28"
 ---
 
 ## At a glance
@@ -62,4 +62,4 @@ A three-bedroom penthouse in Cantonments, delivered by the developer as a bare s
 The penthouse went from shell to finished home in 11 weeks, with open-plan living, three fitted bedrooms and two complete bathrooms delivered as one order.
 
 ## Next step
-Fitting out an apartment in Accra? Price the three tiers at /estimator, or message the Accra office on WhatsApp +233 59 247 0446.
+Fitting out an apartment in Accra? Price the three tiers at /estimator, or message our project team on WhatsApp +86 133 9224 7649.

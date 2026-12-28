@@ -5,7 +5,7 @@ slug: "cost-to-finish-4-bedroom-villa-accra"
 targetKeyword: "cost to finish a 4 bedroom house in Ghana"
 category: "Ghana guides"
 order: 10
-lastmod: "2026-12-09"
+lastmod: "2026-12-28"
 keyTakeaways:
   - "Finishing a 4-bedroom house in Ghana starts once the shell is weather-tight (roof on, external render, slabs cured, first-fix MEP in) and stacks 8–9 independent category budgets."
   - "Kitchens, bathrooms, doors/windows, wardrobes and tiles carry the largest spend variance — lock specifications by tier (Functional, Mid-Range, Premium) before ordering."
@@ -119,6 +119,6 @@ Only if you add it. Material quotations, including Decoropic's, are for goods. I
 
 ## Next step
 
-Run your floor plan through the villa and apartment estimator at [/estimator](/estimator) to see a category-by-category budget at each tier. If you would rather talk it through first, message the Accra office on WhatsApp at +233 59 247 0446.
+Run your floor plan through the villa and apartment estimator at [/estimator](/estimator) to see a category-by-category budget at each tier. If you would rather talk it through first, message our project team on WhatsApp at +86 133 9224 7649.
 
 Related: [Budget estimator](/estimator) · [Villa packages](/solutions/villas) · [Ghana market](/markets/ghana)

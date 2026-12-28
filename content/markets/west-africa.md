@@ -4,7 +4,7 @@ title: "Import Building Materials from China to West Africa"
 description: "Import building materials from China to West Africa: tiles, furniture, sanitaryware, lighting and doors, consolidated in Foshan and shipped to your port."
 h1: "Import Building Materials from China to West Africa"
 primary_keyword: "import building materials from China to West Africa"
-lastmod: "2026-12-25"
+lastmod: "2026-12-28"
 ---
 
 If you plan to import building materials from China to West Africa, Decoropic can buy, check and ship the whole package for you. We are the brand of Foshan Home Style Import & Export Co., Ltd., founded in Foshan in 2011, and we run a staffed office in Accra. Ghana is our regional base, so we understand West African site conditions, port routines and project timing. For Nigeria, Côte d'Ivoire, Togo, Senegal, Sierra Leone and Liberia, we work from your drawings, consolidate in Foshan and ship to your port.
@@ -73,10 +73,10 @@ Yes. Tiles, doors, sanitaryware, furniture and lighting are consolidated at our 
 T/T or L/C.
 
 **What lead time should I plan for?**
-Plan for **9–13 weeks** from approved drawings to West African port arrival (3–5 weeks production and Foshan QC, 30–45 days sea transit depending on port). Exact timing is confirmed with your quote — talk to our team on WhatsApp +233 59 247 0446.
+Plan for **9–13 weeks** from approved drawings to West African port arrival (3–5 weeks production and Foshan QC, 30–45 days sea transit depending on port). Exact timing is confirmed with your quote — talk to our team on WhatsApp +86 133 9224 7649.
 
 ## Get a quote
 
-Use the [estimator](/estimator) or review our [2026–2027 Lagos Villa & Hotel FF&E Budget Guide](/guides/lagos-villa-hotel-ffe-budget-2026-2027), then send us your drawings and destination port. For questions on any West African project, WhatsApp our Accra office at +233 59 247 0446.
+Use the [estimator](/estimator) or review our [2026–2027 Lagos Villa & Hotel FF&E Budget Guide](/guides/lagos-villa-hotel-ffe-budget-2026-2027), then send us your drawings and destination port. For questions on any West African project, WhatsApp our project team at +86 133 9224 7649.
 
 **Internal links:** [Lagos Villa & Hotel FF&E Budget 2026–2027](/guides/lagos-villa-hotel-ffe-budget-2026-2027) · [Global Container & Port Calculator](/tools/container-calculator) · [Côte d'Ivoire (Français)](/fr/cote-d-ivoire) · [Togo (Français)](/fr/togo) · [Ghana Turnkey Hub](/markets/ghana) · [/source-from-china](/source-from-china)

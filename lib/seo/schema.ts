@@ -27,7 +27,7 @@ const ORG_ACCRA_LOCATION = {
     addressLocality: "Accra",
     addressCountry: "GH"
   },
-  telephone: "+233592470446"
+  telephone: "+8613392247649"
 };
 
 // 服务范围从"仅加纳"放开到实际出口市场 —— 锁加纳会让 Google 判定为本地站。
@@ -79,16 +79,16 @@ export function organizationSchema(locale: Locale = "en") {
         "@type": "ContactPoint",
         contactType: "sales",
         email: siteConfig.contactEmail,
-        telephone: "+233592470446",
+        telephone: "+8613392247649",
         availableLanguage: ["English", "French", "Chinese"],
         areaServed: ORG_AREA_SERVED
       },
       {
         "@type": "ContactPoint",
         contactType: "customer service",
-        telephone: "+233592470446",
-        availableLanguage: ["English"],
-        areaServed: "GH"
+        telephone: "+8613392247649",
+        availableLanguage: ["English", "Chinese"],
+        areaServed: ORG_AREA_SERVED
       }
     ],
     areaServed: ORG_AREA_SERVED,

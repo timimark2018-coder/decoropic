@@ -16,7 +16,7 @@ related:
   - "/solutions/villas"
   - "/guides/ghana-house-finishing-timeline"
   - "/markets/ghana"
-lastmod: "2026-10-26"
+lastmod: "2026-12-28"
 ---
 
 ## At a glance
@@ -59,4 +59,4 @@ A five-bedroom villa in Adjiringanor for a family, with the structure complete a
 A five-bedroom family villa delivered as a finished interior in 13 weeks: a feature entrance stair, a living room with integrated lighting control, a family kitchen and fitted wardrobes in every bedroom, all coordinated through one Premium-tier order and installed under supervision.
 
 ## Next step
-Finishing a family villa in Accra? Get a Premium-tier estimate at /estimator, or message the Accra office on WhatsApp +233 59 247 0446.
+Finishing a family villa in Accra? Get a Premium-tier estimate at /estimator, or message our project team on WhatsApp +86 133 9224 7649.

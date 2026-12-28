@@ -4,7 +4,7 @@ title: "Office Fit-Out Furniture and Materials from China"
 description: "Office fit-out furniture and materials from China: workstations, meeting rooms, partitions, flooring, lighting and doors sourced in Foshan, inspected, shipped."
 h1: "Office Fit-Out Furniture and Materials from China"
 primary_keyword: "office fit-out furniture and materials from China"
-lastmod: "2026-12-25"
+lastmod: "2026-12-28"
 ---
 
 Office fit-out furniture and materials from China can be bought as one package covering the workspace, meeting rooms, reception and washrooms. Decoropic, the brand of Foshan Home Style Import & Export Co., Ltd., founded in 2011 in Foshan, plans the layout around your headcount and budget, sources each category from Foshan and Guangdong factories, checks the goods in our warehouse and ships them together. In Ghana our Accra team measures and supervises on site; overseas we work from drawings and video.
@@ -52,7 +52,7 @@ Office fit-out furniture and materials from China can be bought as one package c
 No minimum order. Mixed categories can be consolidated in one container.
 
 **How long does an office fit-out order take?**
-Plan for **8–12 weeks** from layout approval to delivery in Ghana (3–5 weeks production and Foshan QC, 4–6 weeks sea freight and clearance). Exact timing is confirmed with your quote — talk to our team on WhatsApp +233 59 247 0446.
+Plan for **8–12 weeks** from layout approval to delivery in Ghana (3–5 weeks production and Foshan QC, 4–6 weeks sea freight and clearance). Exact timing is confirmed with your quote — talk to our team on WhatsApp +86 133 9224 7649.
 
 **Can furniture match our company colours?**
 Yes. Desk finishes, chair fabrics, partition film and the reception counter can be specified in your colours. We confirm samples before production.
@@ -62,6 +62,6 @@ Yes. We serve office projects worldwide. Outside Ghana, we hand the consolidated
 
 ## Plan your office budget
 
-[Send your project brief](/contact?type=commercial), or send your floor plan and headcount on WhatsApp to +233 59 247 0446. We will reply with a layout and tiered pricing.
+[Send your project brief](/contact?type=commercial), or send your floor plan and headcount on WhatsApp to +86 133 9224 7649. We will reply with a layout and tiered pricing.
 
 **Internal links:** [Contact](/contact) · [Source from China](/source-from-china) · [Products](/products)

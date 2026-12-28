@@ -27,7 +27,7 @@ related:
   - "/source-from-china/hotel-ff-e"
   - "/guides/hotel-ffe-checklist"
   - "/guides/hotel-ffe-procurement-ghana"
-lastmod: "2026-11-26"
+lastmod: "2026-12-28"
 ---
 
 Repeating one coordinated guestroom and bathroom specification across 24 keys is the fastest way for a hotel owner in Accra to control per-room budget, guarantee visual consistency, and shorten installation time. This 2026 design proposal pairs warm timber-tone casegoods with moisture-resistant bathroom finishes engineered for Foshan factory consolidation.
@@ -59,4 +59,4 @@ Instead of sourcing loose retail pieces locally, every wall-mounted and freestan
 
 ## Planning a multi-room hotel fit-out?
 
-Share your room matrix or floor plan on WhatsApp +233 59 247 0446 or start with our [60-second budget estimator](/estimator). You can also test your landed port cost with our [Ghana Tema Port Duty & Container Calculator](/tools/tema-duty-calculator).
+Share your room matrix or floor plan on WhatsApp +86 133 9224 7649 or start with our [60-second budget estimator](/estimator). You can also test your landed port cost with our [Ghana Tema Port Duty & Container Calculator](/tools/tema-duty-calculator).

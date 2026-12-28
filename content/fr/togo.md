@@ -7,7 +7,7 @@ primary_keyword: "importer meubles et matériaux de Chine au Togo"
 hreflang: fr-TG
 hreflang_en: /markets/west-africa
 schema: Service
-lastmod: "2026-12-25"
+lastmod: "2026-12-28"
 ---
 
 Importer des meubles sur mesure et des matériaux de finition de Chine au Togo demande de trouver des fabricants fiables, de contrôler chaque lot avant départ et de préparer des documents conformes (dont le BESC). Decoropic prend en charge tout le côté Chine depuis Foshan : conception à distance selon votre budget, sourcing auprès de 1 000+ usines du Guangdong, contrôle qualité en entrepôt, groupage (LCL, 20GP ou 40HQ) et expédition vers le Port Autonome de Lomé. Votre transitaire local assure le dédouanement et vos artisans locaux réalisent la pose avec nos plans de montage, vidéos et suivi WhatsApp (la pose clé en main sur site est uniquement assurée au Ghana).
@@ -91,7 +91,7 @@ Oui. Nous regroupons cuisines, menuiseries aluminium, sanitaires, luminaires, mo
 
 ## Parlons de votre projet au Togo
 
-Envoyez vos plans par WhatsApp au **+233 59 247 0446**, ou utilisez notre [formulaire de contact](/contact). Nous vous proposons une première sélection de produits par gamme.
+Envoyez vos plans par WhatsApp au **+86 133 9224 7649**, ou utilisez notre [formulaire de contact](/contact). Nous vous proposons une première sélection de produits par gamme.
 
 Bureau d'Accra : 15 Bermudagrass St, Dome Pillar 2, Accra (Ghana).
 

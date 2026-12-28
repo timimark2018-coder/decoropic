@@ -5,7 +5,7 @@ slug: "container-consolidation-house-finishing-ghana"
 targetKeyword: "shipping container house materials Ghana"
 category: "Ghana guides"
 order: 26
-lastmod: "2026-12-09"
+lastmod: "2026-12-28"
 keyTakeaways:
   - "One 40HQ container (~76.4 m³ nominal) can carry the complete finishing package for a villa or multiple apartments — kitchens, wardrobes, doors, sanitaryware, lighting and furniture."
   - "Consolidating mixed categories at one Foshan warehouse cuts logistics overhead by combining into one bill of lading, one Tema clearance and one site delivery."
@@ -107,6 +107,6 @@ Marine insurance covers transit damage when the goods were packed properly; repo
 Yes. Cartons are labelled by house and room, and the packing list separates them.
 
 ## Next step
-Size your container with [/estimator](/estimator), or send a room list by WhatsApp to +233 59 247 0446 and ask whether your project is LCL or FCL. Office details at [/contact](/contact).
+Size your container with [/estimator](/estimator), or send a room list by WhatsApp to +86 133 9224 7649 and ask whether your project is LCL or FCL. Office details at [/contact](/contact).
 
 Related: [Clearing Goods at Tema Port: Building Materials Guide](/guides/tema-port-clearing-building-materials) · [Import Kitchen Cabinets from China to Ghana: Full Process](/guides/import-kitchen-cabinets-china-to-ghana) · [Ghana market](/markets/ghana)

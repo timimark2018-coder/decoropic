@@ -37,11 +37,7 @@ export async function GuideBody({ content, frontmatter, children }: GuideBodyPro
   });
 
   const waText = `Hi Decoropic, I read your guide "${frontmatter.title}" and would like a project material proposal.`;
-
-  const forFoshan = ["foshan-sourcing-trip-guide", "hotel-ffe-budget-20-50-rooms"].includes(frontmatter.slug);
-  const contactUrl = forFoshan
-    ? `https://wa.me/8613392247649?text=${encodeURIComponent(waText)}`
-    : WHATSAPP_LINK(waText);
+  const contactUrl = WHATSAPP_LINK(waText);
 
   return (
     <div className="bg-brand-ivory">
@@ -96,7 +92,7 @@ export async function GuideBody({ content, frontmatter, children }: GuideBodyPro
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center rounded-[4px] border border-brand-pine-dark/25 bg-white px-5 py-2.5 text-sm font-semibold text-brand-pine-dark transition-colors hover:border-brand-gold hover:text-brand-gold"
                 >
-                  {forFoshan ? "WhatsApp Foshan Team" : "WhatsApp Accra Team"}
+                  WhatsApp Project Team
                 </a>
               </div>
             </div>

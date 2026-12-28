@@ -4,7 +4,7 @@ description: "2026–2027 Foshan full interior material package for villas & apa
 slug: "villa-apartment-fit-out-materials-from-china"
 targetKeyword: "villa and apartment fit-out material package from China"
 order: 4
-lastmod: "2026-12-26"
+lastmod: "2026-12-28"
 keyTakeaways:
   - "A complete villa or apartment fit-out package spans seven coordinated categories: tiles, sanitaryware, kitchens, wardrobes, doors/windows, lighting and furniture."
   - "Build in 5–8% breakage and cutting allowance on tiles/stone and verify ±0.5 mm tile calibration before loading to prevent site shortages."
@@ -107,7 +107,7 @@ The fix for all five is the same: one specification, one schedule, one shipment,
 ---
 
 **Fitting out a villa or apartment project?** Send your plans and we'll prepare a complete material package proposal.
-👉 [Request a project material proposal](/contact) · [WhatsApp +233 59 247 0446](https://wa.me/233592470446)
+👉 [Request a project material proposal](/contact) · [WhatsApp +86 133 9224 7649](https://wa.me/8613392247649)
 
 *Scope note: remote design/selection and complete material supply exported from China. Local import, customs clearance and installation are the buyer's own; full turnkey is available in Ghana only. Duty figures are reported estimates — verify before ordering.*
 

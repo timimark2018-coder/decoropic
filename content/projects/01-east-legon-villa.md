@@ -18,7 +18,7 @@ related:
   - "/solutions/villas"
   - "/guides/cost-to-finish-4-bedroom-villa-accra"
   - "/markets/ghana"
-lastmod: "2026-10-26"
+lastmod: "2026-12-28"
 ---
 
 ## At a glance
@@ -61,4 +61,4 @@ A four-bedroom villa in East Legon with the structure complete and the interior 
 A finished four-bedroom villa handed over in 14 weeks from first measurement, with every finish — floors, doors, kitchen, wardrobes, bathrooms and lighting — supplied from one coordinated order and installed under Decoropic supervision.
 
 ## Next step
-Planning a villa in Accra? Get a tier-by-tier estimate at /estimator, or message the Accra office on WhatsApp +233 59 247 0446.
+Planning a villa in Accra? Get a tier-by-tier estimate at /estimator, or message our project team on WhatsApp +86 133 9224 7649.

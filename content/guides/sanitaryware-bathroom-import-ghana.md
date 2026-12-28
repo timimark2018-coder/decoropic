@@ -5,7 +5,7 @@ slug: "sanitaryware-bathroom-import-ghana"
 targetKeyword: "bathroom fittings suppliers in Ghana"
 category: "Ghana guides"
 order: 18
-lastmod: "2026-12-09"
+lastmod: "2026-12-28"
 keyTakeaways:
   - "2026 planning ranges for a complete Foshan-sourced bathroom package (tiles, vanity bundle, WC, shower enclosure & PVD mixers): $1,200–$2,200 (Functional), $2,200–$3,800 (Mid-Range) and $3,800–$6,500+ (Premium) FOB."
   - "Import complete matched bathroom sets (vanity bundles, wall-hung WCs, concealed cisterns, shower enclosures and mixers) from Foshan; buy PPR/PVC pipes, consumables and installation labour locally in Ghana."
@@ -121,6 +121,6 @@ Frameless enclosures with matched hardware are an import item and must be measur
 
 ## Next step
 
-See what each bathroom tier adds to a whole-house finishing budget with our [60-Second Budget Estimator](/estimator), check landed customs duties with the [Tema Duty & Container Calculator](/tools/tema-duty-calculator), or message the Accra office on WhatsApp at +233 59 247 0446 to book a measurement that records your water supply and drainage positions.
+See what each bathroom tier adds to a whole-house finishing budget with our [60-Second Budget Estimator](/estimator), check landed customs duties with the [Tema Duty & Container Calculator](/tools/tema-duty-calculator), or message our project team on WhatsApp at +86 133 9224 7649 to book a measurement that records your water supply and drainage positions.
 
 Related: [Tiles & sanitary ware in Ghana](/products/tiles-sanitary-ware-ghana) · [Bathroom & kitchen systems](/products/bathroom-kitchen) · [Budget estimator](/estimator) · [Local services in Ghana](/local-services)

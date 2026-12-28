@@ -27,7 +27,7 @@ related:
   - "/markets/ghana/diaspora"
   - "/blog/ghana-villa-renovation-budget-2026"
   - "/tools/tema-duty-calculator"
-lastmod: "2026-11-26"
+lastmod: "2026-12-28"
 ---
 
 High-ceiling private villas in Greater Accra often lose visual cohesion when tiles, aluminium glazing, dining furniture and feature lighting are bought from unrelated local shops. This 2026 design proposal coordinates the entire indoor-outdoor finish palette — from anti-slip pool-deck slabs to the double-height entrance foyer — into one consolidated Foshan shipment.
@@ -56,4 +56,4 @@ High-ceiling private villas in Greater Accra often lose visual cohesion when til
 
 ## Building or finishing a villa in Ghana?
 
-Whether you are in Accra or coordinating remotely from the UK, USA or Canada, send your floor plans on WhatsApp +233 59 247 0446 or estimate your total package with our [60-second budget estimator](/estimator).
+Whether you are in Accra or coordinating remotely from the UK, USA or Canada, send your floor plans on WhatsApp +86 133 9224 7649 or estimate your total package with our [60-second budget estimator](/estimator).

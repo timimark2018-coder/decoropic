@@ -16,7 +16,7 @@ related:
   - "/solutions/villas"
   - "/guides/cost-to-finish-4-bedroom-villa-accra"
   - "/contact"
-lastmod: "2026-10-26"
+lastmod: "2026-12-28"
 ---
 
 ## At a glance
@@ -60,4 +60,4 @@ A newly built four-bedroom house in Airport Hills with a modern, minimal exterio
 A modern four-bedroom house finished in 11 weeks with a living-room feature wall, a kitchen with walk-in pantry, four fitted bedrooms and three bathrooms.
 
 ## Next step
-Building a modern house in Accra? Compare tiers at /estimator, or message the Accra office on WhatsApp +233 59 247 0446.
+Building a modern house in Accra? Compare tiers at /estimator, or message our project team on WhatsApp +86 133 9224 7649.

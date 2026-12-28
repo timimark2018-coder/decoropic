@@ -5,7 +5,7 @@ slug: "developer-show-house-finishing-ghana"
 targetKeyword: "show house finishing Ghana developers"
 category: "Ghana guides"
 order: 29
-lastmod: "2026-12-09"
+lastmod: "2026-12-28"
 keyTakeaways:
   - "A fully finished show house or sample apartment turns off-plan drawings into tangible proof for local walk-ins and diaspora buyers reviewing by video."
   - "Prioritise the kitchen, bathrooms, fitted wardrobes, doors and warm lighting — these are the spaces buyers photograph and judge quality on."
@@ -113,6 +113,6 @@ Allow them only before the production cut-off date and price them individually; 
 For large phased estates, yes, because it is available throughout the sales period. For a single block, finish one real unit.
 
 ## Next step
-Price a show unit package at [/estimator](/estimator), or send your unit plans by WhatsApp to +233 59 247 0446 and ask for a tiered finishing schedule. Developer enquiries via [/contact](/contact).
+Price a show unit package at [/estimator](/estimator), or send your unit plans by WhatsApp to +86 133 9224 7649 and ask for a tiered finishing schedule. Developer enquiries via [/contact](/contact).
 
 Related: [Apartment packages](/solutions/apartments) · [Villa packages](/solutions/villas) · [Kitchen Worktops in Ghana: Quartz vs Granite vs Sintered](/guides/kitchen-worktops-ghana-quartz-vs-granite)

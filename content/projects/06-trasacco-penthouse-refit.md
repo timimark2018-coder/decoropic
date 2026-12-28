@@ -16,7 +16,7 @@ related:
   - "/solutions/apartments"
   - "/guides/ghana-house-finishing-timeline"
   - "/contact"
-lastmod: "2026-10-26"
+lastmod: "2026-12-28"
 ---
 
 ## At a glance
@@ -61,4 +61,4 @@ An existing three-bedroom penthouse in Trasacco, around ten years old and fully 
 A ten-year-old penthouse refitted to a Luxury standard in 16 weeks: a new entrance door and floors, a custom kitchen, a complete master suite, three bathrooms, furniture, and lighting with smart-home control throughout.
 
 ## Next step
-Refitting an existing apartment in Accra? Start with an estimate at /estimator, or message the Accra office on WhatsApp +233 59 247 0446.
+Refitting an existing apartment in Accra? Start with an estimate at /estimator, or message our project team on WhatsApp +86 133 9224 7649.

@@ -44,6 +44,40 @@ export type WorkflowStep = {
   body: LocalizedText;
 };
 
+export type WalkAwayIconKey =
+  | "factory"
+  | "pricing"
+  | "compare"
+  | "samples"
+  | "milestone"
+  | "roadmap";
+
+export type WalkAwayDeliverable = {
+  numeral: string;
+  icon: WalkAwayIconKey;
+  title: LocalizedText;
+  body: LocalizedText;
+};
+
+export type RouteComparisonColumn = {
+  id: "local" | "unassisted" | "agent";
+  badge: LocalizedText;
+  title: LocalizedText;
+  highlight?: boolean;
+  points: { en: string[]; zh: string[] };
+};
+
+export type ItineraryDay = {
+  day: string;
+  hub: LocalizedText;
+  title: LocalizedText;
+  morningLabel: LocalizedText;
+  morning: LocalizedText;
+  afternoonLabel: LocalizedText;
+  afternoon: LocalizedText;
+  outcome: LocalizedText;
+};
+
 export type DiyFaqItem = {
   question: LocalizedText;
   answer: LocalizedText;
@@ -52,26 +86,38 @@ export type DiyFaqItem = {
 export const diySourcingContent = {
   meta: {
     title: {
-      en: "DIY China Sourcing Assistance in Foshan",
-      zh: "DIY 来华采购协助服务 — 佛山建材家具选厂、验货与拼柜出口"
+      en: "China Sourcing Agent & Guided Foshan Buying Trip",
+      zh: "中国建材家具采购代理与佛山专车陪同看厂服务 — 选厂、合同护航、验货与拼柜出口"
     },
     description: {
-      en: "Planning to source building materials and furniture in Foshan yourself? Decoropic supports overseas DIY buyers with CAD detailing, vetted factory matching, guided showroom visits, factory QC, consolidation and export.",
-      zh: "计划亲自来中国佛山采购别墅、酒店或项目建材家具？Decoropic 为海外 DIY 采购业主提供深化设计、标准选厂对接、佛山专车陪同、驻厂验货、精细算柜装柜及合规出口一站式协助。"
+      en: "Source directly from verified Foshan manufacturers with an experienced local buying partner. Decoropic offers guided 5-day factory sourcing trips, transparent factory-level pricing, milestone contract protection, pre-shipment QC, and container consolidation.",
+      zh: "携手佛山本地资深采购伙伴，直达珠三角认证源头工厂。Decoropic 提供 5 天高效专车看厂行程、透明工厂级报价、合同与节点风控、驻厂验货及多厂集货拼柜出口服务。"
     }
   },
   hero: {
     eyebrow: {
-      en: "Foshan HQ · Since 1999 · Over 26 Years in Building Materials",
-      zh: "佛山总部 · 创始人 1999 年入行 · 逾 26 年建材装修深耕经验"
+      en: "China Buying Partner · Foshan HQ · Since 1999 · 1,000+ Vetted Factories",
+      zh: "佛山本地采购代理伙伴 · 创始人 1999 年入行 · 1,000+ 严选合作工厂"
     },
     h1: {
-      en: "Planning to Source in China Yourself? We Help You Do It Right.",
-      zh: "计划亲自来中国采购建材家具？我们助您把每一步做准、做稳。"
+      en: "Source Direct at Factory Level—Guided by Your Trusted Foshan Buying Partner.",
+      zh: "直达佛山制造源头：由资深本地采购伙伴为您全程护航。"
     },
     subtitle: {
-      en: "Flying to Foshan to furnish a villa, boutique hotel, or development on your own is exciting—until mismatched finishes, uncooperative factories, under-filled containers, and missing installation drawings turn savings into costly rework. Choose only the support modules you need, backed by a modest, transparent service fee.",
-      zh: "亲自飞来佛山为别墅、精品酒店或自建项目选材采购，原本是为了提升品质与性价比；但若缺乏专业落地支持，往往会陷入风格错乱、找不到合适厂家、装柜浪费与破损、收货后装不上的困境。按需选配模块，仅收小额合理服务费，让您的来华采购省心可控。"
+      en: "Whether you are flying to Foshan for a guided 5-day sourcing trip or appointing us to coordinate your procurement remotely, we turn complex multi-category sourcing into a clear, well-managed supply chain—from CAD detailing and side-by-side factory comparisons to milestone-gated QC and room-coded container loading.",
+      zh: "无论您计划亲飞佛山开启 5 天高效看厂采购之旅，还是委托我们远程统筹您的中国采购，我们都能将跨品类寻源转化为清晰、稳健的供应链交付——从图纸深化、多厂实地比选封样，到驻厂验货把关与按房号编码拼柜出口。"
+    },
+    highlights: {
+      en: [
+        "Direct Factory-Floor Access — Streamlined connection to verified Foshan, Lecong & Zhongshan manufacturers",
+        "Guided 5-Day China Sourcing Trip or Full Remote Buying-Agent Coordination (M1–M6 modular)",
+        "Transparent Factory-Level Pricing + Bilingual Milestone Protection, On-Site QC & Hub Consolidation"
+      ],
+      zh: [
+        "直连源头制造产线 —— 高效对接佛山、乐从、中山经过实地核验的实力生产厂家",
+        "5 天珠三角专车陪同高效采购行程，或全委托远程采购代理协同（M1–M6 模块化按需选配）",
+        "透明工厂级报价体系 + 清晰合同节点保障、100% 出货前驻厂验货与佛山总仓一柜集运"
+      ]
     },
     heroImage: "/images/diy-sourcing/hero-villa-salon.jpg",
     heroImageAlt: {
@@ -83,17 +129,105 @@ export const diySourcingContent = {
       zh: "从佛山制造源头到海外项目现场，让整屋风格、尺寸与品质严丝合缝。"
     },
     primaryCta: {
-      en: "Free Pre-Trip Plan Review",
-      zh: "免费行前图纸评估"
+      en: "Apply for Free Pre-Trip Review",
+      zh: "申请免费行前图纸与采购评估"
     },
     whatsappCta: {
       en: "WhatsApp Foshan HQ",
-      zh: "WhatsApp 联系佛山总部"
+      zh: "WhatsApp 直连佛山总部"
     },
     whatsappMessage: {
-      en: "Hi Decoropic Foshan team, I'm planning a DIY sourcing trip to China for my project and would like to share my floor plans and learn about your assistance modules.",
-      zh: "您好 Decoropic 佛山团队，我计划来中国/佛山自行采购项目建材家具，想发平面图了解一下你们的来华采购协助模块。"
+      en: "Hi Decoropic Foshan team, I'm looking for a China buying agent / guided Foshan sourcing trip for my project and would like to share my floor plans.",
+      zh: "您好 Decoropic 佛山团队，我正在了解你们的中国采购代理 / 佛山看厂陪同服务，想发项目平面图评估一下。"
     }
+  },
+  walkAway: {
+    eyebrow: {
+      en: "Tangible Buying-Agent Deliverables",
+      zh: "采购代理核心交付成果"
+    },
+    title: {
+      en: "What You Walk Away With",
+      zh: "无论是 5 天来华看厂还是委托代采，您将收获六大确定性成果"
+    },
+    subtitle: {
+      en: "A well-structured China sourcing trip saves weeks of guesswork—moving your villa, hotel, or development from initial concepts to confirmed manufacturers, clear specifications, and a practical shipping roadmap.",
+      zh: "一次规划得当的中国采购之旅能为您省去数周摸索时间——在短短数日内协助您的别墅、酒店或工程项目完成源头选厂、规格锁定与集运落地规划。"
+    },
+    items: [
+      {
+        numeral: "01",
+        icon: "factory",
+        title: {
+          en: "Direct Access to Verified Factories",
+          zh: "直连实地核验的源头工厂"
+        },
+        body: {
+          en: "Connect directly with vetted Foshan, Lecong, and Zhongshan production plants matched to your target quality tier, customization depth, and project scale.",
+          zh: "直接走进我们在佛山、乐从及中山实地核验、且愿意深度配合单套别墅与工程订单的源头生产厂家，精准匹配您的品质定位与定制需求。"
+        }
+      },
+      {
+        numeral: "02",
+        icon: "pricing",
+        title: {
+          en: "Transparent Factory-Level Pricing",
+          zh: "清晰透明的工厂级报价"
+        },
+        body: {
+          en: "Work from clear ex-factory project quotations tied to verified material specifications, with our agreed service fee documented separately and transparently in writing.",
+          zh: "基于明确的材质与工艺标准获取源头工厂级项目报价；我们的专业服务费独立书面列明，构成清晰、易于核算对比。"
+        }
+      },
+      {
+        numeral: "03",
+        icon: "compare",
+        title: {
+          en: "Side-by-Side Product & Supplier Comparison",
+          zh: "同品类多厂横向比质比价"
+        },
+        body: {
+          en: "Compare 2–3 pre-qualified manufacturers per category side by side—testing core boards, aluminum wall thickness, glazes, hardware, and joinery firsthand before committing.",
+          zh: "每个核心品类为您安排 2–3 家对口优质厂家横向对比，亲手查验板材基材、铝材壁厚、釉面质感与五金工艺，用事实而非画册做决定。"
+        }
+      },
+      {
+        numeral: "04",
+        icon: "samples",
+        title: {
+          en: "Final Supplier Lock-In & Sealed Master Samples",
+          zh: "敲定供应商与总部签字封样"
+        },
+        body: {
+          en: "Finalize every supplier with full confidence. We tag, photograph, and archive signed physical master samples at our Foshan HQ as the binding benchmark for pre-shipment QC.",
+          zh: "从容拍板各品类最终供应商；所有选定主材均在佛山总部登记编号、双方签字封存实体大样，作为后续大货驻厂验货的铁律依据。"
+        }
+      },
+      {
+        numeral: "05",
+        icon: "milestone",
+        title: {
+          en: "Contract Protection & Structured Payment Milestones",
+          zh: "采购合同护航与分阶段付款风控"
+        },
+        body: {
+          en: "Never lose leverage after paying a deposit. Orders are placed under structured bilingual specs and payment gates—final balances are released only after passing our on-site QC inspection.",
+          zh: "告别付完定金就失去掌控的被动局面：以明确中英文技术规格书与分期节点锁单，必须通过我们驻厂实拍质检合格后，方可放行尾款。"
+        }
+      },
+      {
+        numeral: "06",
+        icon: "roadmap",
+        title: {
+          en: "Consolidation & Global Export Roadmap",
+          zh: "多厂集货拼柜与全球出口路线图"
+        },
+        body: {
+          en: "Walk away with a synchronized production calendar, Foshan warehouse consolidation plan, 20GP/40HQ container loading strategy, compliant export paperwork, and room-coded packing map.",
+          zh: "带走清晰的各厂交期统筹表、佛山集货仓归集计划、20GP/40HQ 精细配柜方案、全套合规出口单证清单以及按房间编号的落地拆箱指引。"
+        }
+      }
+    ] satisfies WalkAwayDeliverable[]
   },
   keyTakeaways: {
     heading: {
@@ -115,10 +249,92 @@ export const diySourcingContent = {
       ]
     }
   },
+  routeComparison: {
+    eyebrow: {
+      en: "Choosing the Right Procurement Approach",
+      zh: "跨国项目选材：不同采购方式的特点对比"
+    },
+    title: {
+      en: "Three Ways Projects Source Materials—and Where Each Fits",
+      zh: "三种常见采购模式与各自适用场景"
+    },
+    columns: [
+      {
+        id: "local",
+        badge: {
+          en: "Best for Small or Urgent Needs",
+          zh: "适合小体量或现货急单"
+        },
+        title: {
+          en: "Local Retail & Regional Stockists",
+          zh: "目的国本地展厅与现货渠道"
+        },
+        points: {
+          en: [
+            "Immediate local viewing and quick pickup for single rooms or urgent replacement items",
+            "Retail pricing naturally includes overseas warehousing, import financing, and showroom overhead",
+            "Selection focuses on standard local stock rather than bespoke whole-project architectural finishes"
+          ],
+          zh: [
+            "即看即提，非常适合局部翻新、零星补货或工期极紧的现货需求",
+            "终端售价自然包含海外仓储、资金周转与门店运营等综合渠道成本",
+            "以当地常规现货款式为主，全屋深度定制与跨品类整体配色空间相对有限"
+          ]
+        }
+      },
+      {
+        id: "unassisted",
+        badge: {
+          en: "High Self-Management Load",
+          zh: "适合熟悉产地的买手 · 精力投入大"
+        },
+        title: {
+          en: "Independent Online or Self-Guided Trips",
+          zh: "自主线上寻源或独立赴华考察"
+        },
+        points: {
+          en: [
+            "Full autonomy for experienced buyers who enjoy researching thousands of showrooms firsthand",
+            "Requires substantial time to verify export specs, voltage/plumbing standards, and factory capabilities",
+            "Coordinating production schedules, pre-shipment QC, and container consolidation across 10+ suppliers falls on you"
+          ],
+          zh: [
+            "自由度高，适合熟悉珠三角产业带、且有充裕时间逐家甄别展厅的资深买手",
+            "需自行核对各国电压水电规范、深化图纸尺寸与各厂出口交付能力",
+            "跨十余家供应商跟单催期、出货前验货及集货拼柜均需投入大量时间与沟通精力"
+          ]
+        }
+      },
+      {
+        id: "agent",
+        badge: {
+          en: "Factory-Direct + Local Execution",
+          zh: "源头直连 · 全程省心协同"
+        },
+        title: {
+          en: "Partnering with Decoropic in Foshan",
+          zh: "携手 Decoropic 佛山本地采购伙伴"
+        },
+        highlight: true,
+        points: {
+          en: [
+            "Direct access to 1,000+ vetted Foshan, Lecong & Zhongshan manufacturers with clear factory-level pricing",
+            "Bilingual technical specs, archived master samples & milestone gates (balance released after passing on-site QC)",
+            "Single-hub Foshan warehouse consolidation, seasoned 20GP/40HQ crating & room-coded English shop drawings"
+          ],
+          zh: [
+            "直连 1,000+ 家佛山/乐从/中山严选源头工厂，享受清晰的工厂级项目价格体系",
+            "中英文技术规格书 + 总部签字封样 + 节点付款保障（驻厂实拍验货合格后放行尾款）",
+            "佛山总仓统一集货精算配柜、熏蒸木箱加固，配套英文按房号贴唛与 CAD 安装图"
+          ]
+        }
+      }
+    ] satisfies RouteComparisonColumn[]
+  },
   pitfalls: {
     eyebrow: {
-      en: "01 · Why DIY Trips Go Wrong",
-      zh: "01 · 海外 DIY 自行来华采购的四大真实痛点"
+      en: "01 · Why Unassisted Trips Go Wrong",
+      zh: "01 · 缺乏专业采购代理护航的四大真实痛点"
     },
     title: {
       en: "Four Real Pitfalls—and How Structured Local Support Prevents Them",
@@ -468,10 +684,151 @@ export const diySourcingContent = {
       }
     ] satisfies ServiceModule[]
   },
+  itinerary: {
+    eyebrow: {
+      en: "03 · Sample 5-Day Guided Sourcing Trip Blueprint",
+      zh: "03 · 5 天佛山及珠三角高效采购行程范本"
+    },
+    title: {
+      en: "Five Focused Days from Arrival to Locked Suppliers & Execution Plan",
+      zh: "五天结构化实战动线：从抵华对标图纸，到敲定源头厂家与发运路线图"
+    },
+    intro: {
+      en: "When floor plans and target tiers are reviewed before your flight, five structured working days across Foshan, Lecong, and Zhongshan accomplish more than three weeks of wandering wholesale malls. Pacing flexes from 4 to 10 days for larger villas, boutique hotels, or multi-unit developments.",
+      zh: "只要在起飞前完成平面图梳理与工厂初筛，5 个结构化工作日即可高效跑完佛山、乐从与中山核心产业带——效率远超毫无准备盲逛两三周。针对大型别墅、精品酒店或多套开发项目，亦可灵活定制 4–10 天专属行程。"
+    },
+    days: [
+      {
+        day: "Day 01",
+        hub: {
+          en: "Guangzhou Airport (CAN) → Shunde, Foshan HQ",
+          zh: "广州白云机场接机 → 佛山顺德总部"
+        },
+        title: {
+          en: "Arrival, Project Scope Briefing & Master Finish Alignment",
+          zh: "专车抵华接驳、平面图复核与全屋主材定调"
+        },
+        morningLabel: { en: "Arrival & Check-In", zh: "接机与入住" },
+        morning: {
+          en: "Private executive MPV pickup from Guangzhou Baiyun Airport (CAN) or rail hub and check-in near our Shunde/Lecong headquarters.",
+          zh: "7 座商务专车于广州白云机场（CAN）或高铁站迎候接驳，协助入住佛山顺德/乐从总部周边品质酒店。"
+        },
+        afternoonLabel: { en: "Foshan HQ Strategy Session", zh: "总部图纸与样板统筹" },
+        afternoon: {
+          en: "Review architectural plans over tea in our material salon—confirm room-by-room quantities, voltage/plumbing specs, budget allocation, and pre-vetted factory schedule.",
+          zh: "在佛山总部主材对标室逐房梳理图纸与工程量、目的国水电标准及预算分配，锁定接下来四天的精准看厂动线。"
+        },
+        outcome: {
+          en: "Outcome: Locked BOQ priorities, cohesive finish palette & confirmed factory appointments.",
+          zh: "当日成果：锁定全屋风格色板、分项预算优先级与源头工厂预约单。"
+        }
+      },
+      {
+        day: "Day 02",
+        hub: {
+          en: "Foshan Ceramic, Stone & Aluminum Systems Hubs",
+          zh: "佛山陶瓷岩板产区 & 系统门窗制造基地"
+        },
+        title: {
+          en: "Tiles, Sintered Stone, Wall Panels & Doors / Windows",
+          zh: "瓷砖岩板、护墙饰面与全屋系统门窗考察"
+        },
+        morningLabel: { en: "Morning · Surfaces & Cladding", zh: "上午 · 地面与墙面主材" },
+        morning: {
+          en: "Inspect large-format porcelain slabs, floor/wall tiles, natural marble, and acoustic/wood wall panels directly at vetted Foshan manufacturers.",
+          zh: "深入佛山实力源头厂展厅，实地比选大规格岩板、全屋地砖墙砖、天然石材及木饰面/格栅护墙板。"
+        },
+        afternoonLabel: { en: "Afternoon · Architectural Envelope", zh: "下午 · 建筑外围护与门类" },
+        afternoon: {
+          en: "Evaluate heavy-duty aluminum windows, hurricane/thermal double-glazing, panoramic sliding systems, pivot entrance doors, and interior wood/WPC doors.",
+          zh: "考察重型断桥/抗风压铝合金门窗、中空钢化玻璃配置、极简推拉门、入户装甲枢轴门及室内木门/防水门。"
+        },
+        outcome: {
+          en: "Outcome: Surface & window/door specs matched to opening schedules and climate demands.",
+          zh: "当日成果：敲定全屋砖石花色与门窗型材壁厚、玻璃及五金配置。"
+        }
+      },
+      {
+        day: "Day 03",
+        hub: {
+          en: "Foshan Sanitaryware & Custom Millwork Plants",
+          zh: "佛山卫浴洁具产区 & 全屋高定木作工厂"
+        },
+        title: {
+          en: "Bathrooms, Kitchen Cabinetry, Wardrobes & Vanities",
+          zh: "卫浴洁具五金与全屋定制橱柜、衣柜看厂"
+        },
+        morningLabel: { en: "Morning · Sanitaryware & Brassware", zh: "上午 · 卫浴与五金系统" },
+        morning: {
+          en: "Compare smart and rimless toilets, freestanding tubs, basins, concealed shower systems, and PVD brassware matched to your plumbing rough-ins.",
+          zh: "横向对比智能马桶、独立浴缸、台盆、暗装花洒与 PVD 电镀龙头五金，同步核对现场排水距与水压要求。"
+        },
+        afternoonLabel: { en: "Afternoon · Custom Millwork Floor", zh: "下午 · 定制木作车间与展厅" },
+        afternoon: {
+          en: "Walk custom cabinetry production lines—verifying moisture-resistant plywood/ENF cores, lacquer/veneer finishes, stone countertops, and Blum/Hettich hardware.",
+          zh: "走进定制橱柜与衣帽间工厂车间，亲验多层实木防潮基材、烤漆/木皮封边工艺、台面石材及阻尼五金。"
+        },
+        outcome: {
+          en: "Outcome: Cabinetry materials selected and mapped to verified CAD elevation drawings.",
+          zh: "当日成果：选定卫浴套系与全屋定制柜板材花色，无缝对接 CAD 深化立面图。"
+        }
+      },
+      {
+        day: "Day 04",
+        hub: {
+          en: "Lecong Furniture District & Zhongshan Guzhen Lighting Hub",
+          zh: "顺德乐从家具产业带 & 中山古镇照明源头基地"
+        },
+        title: {
+          en: "Loose Furniture, Hospitality FF&E & Architectural Lighting",
+          zh: "全屋活动家具、户外软装与全宅灯光照明选品"
+        },
+        morningLabel: { en: "Morning · Indoor & Outdoor Furniture", zh: "上午 · 室内外家具实测" },
+        morning: {
+          en: "Sit-test sofas, dining tables, upholstered beds, mattresses, and weatherproof outdoor/poolside furniture across shortlisted Lecong factories.",
+          zh: "在精选乐从源头家具厂实地试坐沙发、餐桌椅、软包床具床垫及防晒防雨户外庭院/泳池家具，确认皮布面料色卡。"
+        },
+        afternoonLabel: { en: "Afternoon · Zhongshan Lighting Hub", zh: "下午 · 中山专业灯饰产区" },
+        afternoon: {
+          en: "Select statement chandeliers, magnetic track systems, architectural downlights (2700K–4000K CRI 90+), and landscape fixtures certified for 110V or 220V.",
+          zh: "前往中山照明产区选配挑空艺术主灯、磁吸轨道无主灯（高显指防眩）、壁灯及户外亮化灯具，锁定目的国电压与认证。"
+        },
+        outcome: {
+          en: "Outcome: Complete room-by-room furniture & lighting schedule aligned in tone and scale.",
+          zh: "当日成果：配齐室内外家具与全宅照明清单，确保尺度、色温与空间格调高度统一。"
+        }
+      },
+      {
+        day: "Day 05",
+        hub: {
+          en: "Decoropic Foshan HQ · Contract & Logistics Desk",
+          zh: "Decoropic 佛山顺德总部 · 核算签约与集运中心"
+        },
+        title: {
+          en: "Supplier Decision, Contract Milestones & Shipping Roadmap",
+          zh: "多厂报价复盘、签字封样、合同风控与拼柜出口排期"
+        },
+        morningLabel: { en: "Morning · Side-by-Side Quote Audit", zh: "上午 · 横向比价与价值工程优化" },
+        morning: {
+          en: "Lay every factory quote and physical sample together on one table—audit total FOB budget, fine-tune value engineering, and lock final suppliers.",
+          zh: "将四天采集的所有材质小样与各厂明细报价同桌铺开，复核总货值预算、优化性价比配置，拍板最终入选厂家。"
+        },
+        afternoonLabel: { en: "Afternoon · Milestones & Export Plan", zh: "下午 · 封样锁单与装柜路线图" },
+        afternoon: {
+          en: "Sign and archive master QC samples, set deposit/pre-shipment inspection payment milestones, and map Foshan hub consolidation & 20GP/40HQ shipping dates.",
+          zh: "双方签字归档大货质检封样，确立“定金排产 + 驻厂验货合格付尾款”风控节点，排定佛山总仓集货与海运装柜时间表。"
+        },
+        outcome: {
+          en: "Outcome: Fly home with signed contracts, archived QC benchmarks & a clear delivery schedule.",
+          zh: "当日成果：安心踏上归程——后续跟单催货、驻厂质检、集货加固装柜与报关单证交由我们全程落地。"
+        }
+      }
+    ] satisfies ItineraryDay[]
+  },
   tracks: {
     eyebrow: {
-      en: "03 · Three Ways to Work With Us",
-      zh: "03 · 三种灵活协作模式，匹配您的实际行程"
+      en: "04 · Three Ways to Work With Us",
+      zh: "04 · 三种灵活协作模式，匹配您的实际行程"
     },
     title: {
       en: "Whether You Are Flying Next Month or Sourcing Remotely",
@@ -539,8 +896,8 @@ export const diySourcingContent = {
   },
   categories: {
     eyebrow: {
-      en: "04 · What You Can Consolidate in One Shipment",
-      zh: "04 · 一站式可协同采购与拼柜的核心品类"
+      en: "05 · What You Can Consolidate in One Shipment",
+      zh: "05 · 一站式可协同采购与拼柜的核心品类"
     },
     title: {
       en: "Whole-House Architectural Finishes, Furniture & Project Systems",
@@ -593,8 +950,8 @@ export const diySourcingContent = {
   },
   workflow: {
     eyebrow: {
-      en: "05 · How We Start",
-      zh: "05 · 合作启动四步法"
+      en: "06 · How We Start",
+      zh: "06 · 合作启动四步法"
     },
     title: {
       en: "Meet Us at Our Foshan Office First—Decide Only When It Feels Right",
@@ -649,14 +1006,34 @@ export const diySourcingContent = {
   },
   faqs: {
     eyebrow: {
-      en: "06 · Frequently Asked Questions",
-      zh: "06 · DIY 来华采购常见问题解答"
+      en: "07 · Frequently Asked Questions",
+      zh: "07 · 中国采购代理与来华看厂常见问题"
     },
     title: {
-      en: "Straight Answers Before You Book Your Flight",
-      zh: "订机票来佛山前，您最关心的核心问题"
+      en: "Straight Answers Before You Appoint an Agent or Book Your Flight",
+      zh: "委托采购代理或订机票来佛山前，您最关心的核心问题"
     },
     items: [
+      {
+        question: {
+          en: "How does your buying-agent fee model keep pricing clear and aligned?",
+          zh: "你们的采购代理合作模式是如何保持报价清晰与立场一致的？"
+        },
+        answer: {
+          en: "We work on an open, consultative basis from our Foshan headquarters. During guided factory visits or remote sourcing, you review factory-level quotations tied directly to clear material specifications, while our agreed service fee is documented separately in writing. That structure keeps our team completely aligned with your goals—helping you compare options objectively, confirm technical specs, and inspect every batch thoroughly before shipment.",
+          zh: "我们在佛山总部采用公开、透明的顾问式协作机制。无论专车陪同看厂还是远程代采，您看到的都是与具体材质工艺规格对应的工厂级报价，而我们约定的专业服务费独立写入协议。这种清晰的机制让我们的团队与您的目标高度一致——专注于协助您客观比选方案、落实技术参数，并在出运前严格把关每一批货物。"
+        }
+      },
+      {
+        question: {
+          en: "How do you balance factory-level cost efficiency with reliable quality?",
+          zh: "你们如何在帮项目优化采购成本的同时，确保产品品质长期可靠？"
+        },
+        answer: {
+          en: "Rather than chasing the lowest unverified quote on the market, we match you with vetted manufacturers whose factory-level pricing aligns strictly with your target quality tier. Before any order is placed, we clarify core specifications—such as aluminum profile thickness, moisture-resistant cabinet cores, hardware brands, and destination voltage certifications—so you capture the value advantage of sourcing in China while protecting durability and smooth on-site installation.",
+          zh: "我们不盲目追求脱离品质标准的表面低价，而是为您精准匹配定位吻合、具备工厂级高性价比的实力生产厂家。在下单前，我们会先行明确铝材壁厚、定制柜防潮环保基材、五金配置及目的国认证等核心参数，让您在充分发挥中国供应链成本优势的同时，稳妥保障耐用度与海外现场落地品质。"
+        }
+      },
       {
         question: {
           en: "Do I have to buy all six modules, or can I just hire Decoropic for factory visits or consolidation?",

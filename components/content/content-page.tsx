@@ -94,16 +94,16 @@ export function ContentPage({ page, locale, eyebrow, heroImage, relatedGuides, r
                     : "Get a 60-Second Estimate →"}
               </Link>
               <a
-                href="https://wa.me/233592470446"
+                href="https://wa.me/8613392247649"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center rounded-[4px] border border-brand-pine-dark/25 bg-white px-6 py-3 text-sm font-semibold text-brand-pine-dark transition-colors hover:border-brand-gold hover:text-brand-gold"
               >
                 {page.group === "fr"
-                  ? "WhatsApp équipe Accra"
+                  ? "WhatsApp notre équipe"
                   : locale === "zh"
-                    ? "WhatsApp 联系阿克拉团队"
-                    : "WhatsApp Accra Team"}
+                    ? "WhatsApp 联系项目团队"
+                    : "WhatsApp Project Team"}
               </a>
             </div>
           </Reveal>

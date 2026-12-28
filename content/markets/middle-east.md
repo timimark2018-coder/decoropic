@@ -4,7 +4,7 @@ title: "China Building Materials & Trade Sourcing for UAE & Saudi (GCC)"
 description: "China building materials supplier & Foshan trade sourcing for UAE, Saudi & GCC hotels, villas and distributors: tiles, FF&E, sanitaryware, ~5% duty, 14–25d sea."
 h1: "China Building Materials Supplier for UAE and Saudi Projects"
 primary_keyword: "China building materials supplier for UAE and Saudi projects"
-lastmod: "2026-12-25"
+lastmod: "2026-12-28"
 ---
 
 Decoropic is a China building materials supplier and Foshan project trade sourcing partner for UAE, Saudi Arabia and GCC projects — from single luxury villas to 3- to 5-star hotels, apartment developments and regional building-material distributors. We are the brand of Foshan Home Style Import & Export Co., Ltd. (founded in Foshan in 2011; 26 years in international trade). Foshan is China's largest production base for porcelain slabs, sanitaryware, hotel FF&E and architectural lighting, and we consolidate across 1,000+ factories on your behalf. Every order is inspected at our Foshan warehouse, consolidated into 20GP/40HQ containers, and exported to your Gulf or Red Sea port while your local clearing agent and contractor handle customs and installation (full turnkey on-site installation is offered in Ghana only).
@@ -74,10 +74,10 @@ Yes. All categories are consolidated at our Foshan warehouse and loaded together
 T/T or L/C.
 
 **What is the lead time?**
-Plan for **7–11 weeks** from approved drawings/samples to Gulf or Red Sea port arrival (3–5 weeks production and Foshan QC, 14–25 days sea transit). Exact timing is confirmed with your quote — talk to our team on WhatsApp +233 59 247 0446.
+Plan for **7–11 weeks** from approved drawings/samples to Gulf or Red Sea port arrival (3–5 weeks production and Foshan QC, 14–25 days sea transit). Exact timing is confirmed with your quote — talk to our team on WhatsApp +86 133 9224 7649.
 
 ## Get a quote
 
-Start with the [estimator](/estimator) or check our [2026–2027 Australia & GCC Hotel FF&E Cost Guide](/guides/australia-middle-east-hotel-ffe-cost-2026-2027), then send us your drawings and destination port. Include the project type, room count and any consultant specification, so we can quote against the right finishes. To discuss a UAE or Saudi project directly, WhatsApp +233 59 247 0446.
+Start with the [estimator](/estimator) or check our [2026–2027 Australia & GCC Hotel FF&E Cost Guide](/guides/australia-middle-east-hotel-ffe-cost-2026-2027), then send us your drawings and destination port. Include the project type, room count and any consultant specification, so we can quote against the right finishes. To discuss a UAE or Saudi project directly, WhatsApp +86 133 9224 7649.
 
 **Internal links:** [Global Container Calculator](/tools/container-calculator) · [Hotel FF&E Sourcing](/source-from-china/hotel-ff-e) · [20–50 Room Hotel FF&E Budget](/guides/hotel-ffe-budget-20-50-rooms) · [Australia & GCC Hotel FF&E Cost Guide](/guides/australia-middle-east-hotel-ffe-cost-2026-2027) · [Solutions for Hotels](/solutions/hotels) · [Source from China](/source-from-china)

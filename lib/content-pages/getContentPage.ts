@@ -245,7 +245,7 @@ export function getContentSlugs(group: ContentGroup): string[] {
   if (!fs.existsSync(dir)) return [];
   return fs
     .readdirSync(dir)
-    .filter((f) => f.endsWith(".md"))
+    .filter((f) => !f.startsWith(".") && f.endsWith(".md"))
     .map((f) => f.replace(/\.md$/, ""));
 }
 

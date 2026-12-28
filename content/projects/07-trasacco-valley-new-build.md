@@ -15,7 +15,7 @@ related:
   - "/solutions/villas"
   - "/guides/cost-to-finish-4-bedroom-villa-accra"
   - "/markets/ghana"
-lastmod: "2026-10-26"
+lastmod: "2026-12-28"
 ---
 
 ## At a glance
@@ -58,4 +58,4 @@ A new villa in Trasacco Valley, with Decoropic working alongside the architect f
 A Luxury-tier villa interior delivered in step with a four-month build and shipped in three containers, with a double-height living room, a custom kitchen and fully fitted bedrooms and bathrooms arriving on site when the builder needed them.
 
 ## Next step
-Building a villa in Accra? Bring us in before the shell is finished — estimate at /estimator, or message the Accra office on WhatsApp +233 59 247 0446.
+Building a villa in Accra? Bring us in before the shell is finished — estimate at /estimator, or message our project team on WhatsApp +86 133 9224 7649.

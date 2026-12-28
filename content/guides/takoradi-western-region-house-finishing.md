@@ -5,7 +5,7 @@ slug: "takoradi-western-region-house-finishing"
 targetKeyword: "building materials Takoradi"
 category: "Ghana guides"
 order: 23
-lastmod: "2026-12-09"
+lastmod: "2026-12-28"
 keyTakeaways:
   - "Takoradi has its own seaport (~35–48 days from South China, often transshipped), but most mixed house loads clear faster via Tema with onward road haulage."
   - "Coastal Takoradi salt air corrodes standard hardware quickly — specify stainless or powder-coated aluminium railings, marine-grade hinges and solid brass sanitaryware."
@@ -98,6 +98,6 @@ Yes, if the profiles and coatings are specified for marine exposure and stainles
 There is no fixed line; exposure depends on wind and shelter. As a rule, sites within sight of the sea or in the prevailing wind should be treated as coastal.
 
 ## Next step
-Use [/estimator](/estimator) for an indicative package figure, or send plans and site photographs by WhatsApp to +233 59 247 0446 and ask for a Takoradi delivery comparison. Contact details at [/contact](/contact).
+Use [/estimator](/estimator) for an indicative package figure, or send plans and site photographs by WhatsApp to +86 133 9224 7649 and ask for a Takoradi delivery comparison. Contact details at [/contact](/contact).
 
 Related: [Aluminium Windows Ghana Price Guide: Spec and Import](/guides/aluminium-windows-doors-ghana-import-guide) · [Clearing Goods at Tema Port: Building Materials Guide](/guides/tema-port-clearing-building-materials) · [Apartment packages](/solutions/apartments)

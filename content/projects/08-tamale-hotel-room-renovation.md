@@ -30,7 +30,7 @@ related:
   - "/solutions/hotels"
   - "/source-from-china/hotel-ff-e"
   - "/guides/small-hotel-renovation-ghana-guesthouse"
-lastmod: "2026-10-28"
+lastmod: "2026-12-28"
 ---
 
 A boutique hotel in Tamale asked us to bring its standard rooms up to four-star level without changing the building. Room 105 is the sample room: 22 m² of bedroom and a 6.6 m² bathroom with no shower. We redesigned it in a Transitional American style and specified it to the Ghana Tourism Authority four-star requirements. The other five rooms on the floor will follow the same design.
@@ -98,6 +98,6 @@ Rooms can run in parallel once all materials are on site.
 
 ## Planning a hotel renovation?
 
-We design to Ghana Tourism Authority grading, supply finishes and furniture from Foshan, and guide your contractor on site. Send us your floor plan on WhatsApp +233 59 247 0446 or use the [project brief form](/contact?type=commercial).
+We design to Ghana Tourism Authority grading, supply finishes and furniture from Foshan, and guide your contractor on site. Send us your floor plan on WhatsApp +86 133 9224 7649 or use the [project brief form](/contact?type=commercial).
 
 Read the design story: [How we fit a four-star room into 22 m² in Tamale](/blog/four-star-hotel-room-22-m2-tamale-renovation-design).

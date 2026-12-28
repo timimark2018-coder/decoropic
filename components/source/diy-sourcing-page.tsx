@@ -1,15 +1,37 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Check, MapPin, MessageCircle, ShieldCheck } from "lucide-react";
+import {
+  ArrowRight,
+  BadgeDollarSign,
+  Building2,
+  CalendarDays,
+  Check,
+  FileCheck2,
+  MapPin,
+  MessageCircle,
+  Scale,
+  ShieldCheck,
+  Ship
+} from "lucide-react";
 import type { Locale } from "@/content/types";
 import {
   FOSHAN_WHATSAPP_LINK,
+  type WalkAwayIconKey,
   diySourcingContent
 } from "@/content/diy-sourcing-assistance";
 import { t } from "@/lib/i18n/content";
 import { localizePath } from "@/lib/utils/site-links";
 import { breadcrumbListSchema, faqPageSchema } from "@/lib/seo/schema";
 import { HandDrawnLine, Reveal } from "@/components/ui";
+
+const WALK_AWAY_ICONS: Record<WalkAwayIconKey, typeof Building2> = {
+  factory: Building2,
+  pricing: BadgeDollarSign,
+  compare: Scale,
+  samples: FileCheck2,
+  milestone: ShieldCheck,
+  roadmap: Ship
+};
 
 type Props = {
   locale: Locale;
@@ -90,7 +112,7 @@ export function DiySourcingPage({ locale }: Props) {
               </div>
 
               <p
-                className="text-brand-pine-dark/80 mb-8 max-w-[650px]"
+                className="text-brand-pine-dark/80 mb-6 max-w-[650px]"
                 style={{
                   fontFamily: "var(--serif)",
                   fontSize: "clamp(1.04rem, 1.5vw, 1.28rem)",
@@ -99,6 +121,18 @@ export function DiySourcingPage({ locale }: Props) {
               >
                 {t(c.hero.subtitle, locale)}
               </p>
+
+              <ul className="mb-8 space-y-2.5 max-w-[650px]">
+                {c.hero.highlights[locale].map((point, idx) => (
+                  <li
+                    key={idx}
+                    className="flex items-start gap-2.5 text-[0.94rem] leading-[1.6] text-brand-pine-dark/90"
+                  >
+                    <Check size={17} className="mt-1 shrink-0 text-brand-gold" strokeWidth={2.4} />
+                    <span className="font-medium">{point}</span>
+                  </li>
+                ))}
+              </ul>
 
               <div className="flex flex-wrap gap-3">
                 <Link
@@ -180,11 +214,95 @@ export function DiySourcingPage({ locale }: Props) {
         </div>
       </section>
 
-      {/* GEO KEY TAKEAWAYS */}
-      <section className="bg-[#f7f3ec] pt-14 pb-4">
-        <div className="container-wide max-w-[1040px]">
+      {/* WHAT YOU WALK AWAY WITH — 6 BUYING-AGENT DELIVERABLES */}
+      <section className="bg-[#f7f3ec] py-20 lg:py-24">
+        <div className="container-wide max-w-[1160px]">
           <Reveal>
-            <div className="rounded-lg border-l-4 border-brand-gold bg-white p-6 shadow-sm sm:p-9">
+            <p
+              className="text-brand-gold mb-4"
+              style={{
+                fontSize: "0.78rem",
+                fontWeight: 700,
+                letterSpacing: "0.28em",
+                textTransform: "uppercase"
+              }}
+            >
+              ━━ {t(c.walkAway.eyebrow, locale)}
+            </p>
+          </Reveal>
+          <Reveal delay={100}>
+            <h2
+              className="text-brand-pine-dark mb-5 max-w-[820px]"
+              style={{
+                fontFamily: "var(--serif)",
+                fontSize: "clamp(1.875rem, 3.6vw, 3rem)",
+                fontWeight: 700,
+                lineHeight: 1.12
+              }}
+            >
+              {t(c.walkAway.title, locale)}
+            </h2>
+          </Reveal>
+          <Reveal delay={180}>
+            <p
+              className="text-brand-pine-dark/75 mb-12 max-w-[780px]"
+              style={{ fontSize: "1.03rem", lineHeight: 1.75 }}
+            >
+              {t(c.walkAway.subtitle, locale)}
+            </p>
+          </Reveal>
+
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 lg:gap-8">
+            {c.walkAway.items.map((item, idx) => {
+              const Icon = WALK_AWAY_ICONS[item.icon];
+              return (
+                <Reveal key={item.numeral} delay={idx * 70}>
+                  <div className="flex h-full flex-col rounded-xl border border-brand-pine-dark/10 bg-white p-7 shadow-sm transition-colors hover:border-brand-gold/60 sm:p-8">
+                    <div className="mb-5 flex items-center justify-between">
+                      <span className="inline-flex h-12 w-12 items-center justify-center rounded-lg border border-brand-gold/35 bg-[#f7f3ec] text-brand-gold">
+                        <Icon size={23} strokeWidth={1.7} />
+                      </span>
+                      <span
+                        className="text-brand-gold/75"
+                        style={{
+                          fontFamily: "var(--serif)",
+                          fontSize: "1.35rem",
+                          fontWeight: 700
+                        }}
+                      >
+                        {item.numeral}
+                      </span>
+                    </div>
+                    <h3
+                      className="text-brand-pine-dark mb-3"
+                      style={{
+                        fontFamily: "var(--serif)",
+                        fontSize: "1.3rem",
+                        fontWeight: 700,
+                        lineHeight: 1.28
+                      }}
+                    >
+                      {t(item.title, locale)}
+                    </h3>
+                    <p
+                      className="text-brand-pine-dark/80"
+                      style={{ fontSize: "0.95rem", lineHeight: 1.7 }}
+                    >
+                      {t(item.body, locale)}
+                    </p>
+                  </div>
+                </Reveal>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* GEO KEY TAKEAWAYS + 3-WAY SOURCING ROUTE COMPARISON */}
+      <section className="bg-[#efe7d9] py-16 lg:py-24">
+        <div className="container-wide max-w-[1160px]">
+          <Reveal>
+            <div className="mb-16 rounded-lg border-l-4 border-brand-gold bg-[#f7f3ec] p-6 shadow-sm sm:p-9">
               <p
                 className="text-brand-gold mb-4"
                 style={{
@@ -212,6 +330,98 @@ export function DiySourcingPage({ locale }: Props) {
               </ul>
             </div>
           </Reveal>
+
+          <Reveal>
+            <p
+              className="text-brand-gold mb-3"
+              style={{
+                fontSize: "0.76rem",
+                fontWeight: 700,
+                letterSpacing: "0.26em",
+                textTransform: "uppercase"
+              }}
+            >
+              ━━ {t(c.routeComparison.eyebrow, locale)}
+            </p>
+          </Reveal>
+          <Reveal delay={100}>
+            <h2
+              className="text-brand-pine-dark mb-10 max-w-[780px]"
+              style={{
+                fontFamily: "var(--serif)",
+                fontSize: "clamp(1.75rem, 3.2vw, 2.65rem)",
+                fontWeight: 700,
+                lineHeight: 1.15
+              }}
+            >
+              {t(c.routeComparison.title, locale)}
+            </h2>
+          </Reveal>
+
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-3 lg:gap-7">
+            {c.routeComparison.columns.map((col, idx) => (
+              <Reveal key={col.id} delay={idx * 90}>
+                <div
+                  className={
+                    col.highlight
+                      ? "flex h-full flex-col rounded-xl border-2 border-brand-gold bg-brand-pine-dark p-7 text-brand-ivory shadow-[0_18px_40px_rgba(17,40,36,0.16)] sm:p-8"
+                      : "flex h-full flex-col rounded-xl border border-brand-pine-dark/12 bg-[#f7f3ec] p-7 text-brand-pine-dark sm:p-8"
+                  }
+                >
+                  <div className="mb-4">
+                    <span
+                      className={
+                        col.highlight
+                          ? "inline-block rounded-full bg-brand-gold px-3.5 py-1 text-brand-pine-dark"
+                          : "inline-block rounded-full border border-brand-pine-dark/20 bg-white px-3.5 py-1 text-brand-pine-dark/75"
+                      }
+                      style={{
+                        fontSize: "0.7rem",
+                        fontWeight: 700,
+                        letterSpacing: "0.14em",
+                        textTransform: "uppercase"
+                      }}
+                    >
+                      {t(col.badge, locale)}
+                    </span>
+                  </div>
+                  <h3
+                    className={col.highlight ? "text-brand-ivory mb-5" : "text-brand-pine-dark mb-5"}
+                    style={{
+                      fontFamily: "var(--serif)",
+                      fontSize: "1.32rem",
+                      fontWeight: 700,
+                      lineHeight: 1.28
+                    }}
+                  >
+                    {t(col.title, locale)}
+                  </h3>
+                  <ul className="space-y-3.5">
+                    {col.points[locale].map((pt, pIdx) => (
+                      <li
+                        key={pIdx}
+                        className={
+                          col.highlight
+                            ? "flex items-start gap-2.5 text-[0.93rem] leading-[1.65] text-brand-ivory/90"
+                            : "flex items-start gap-2.5 text-[0.93rem] leading-[1.65] text-brand-pine-dark/80"
+                        }
+                      >
+                        {col.highlight ? (
+                          <Check size={17} className="mt-1 shrink-0 text-brand-gold" strokeWidth={2.4} />
+                        ) : (
+                          <span
+                            aria-hidden
+                            className="mt-[0.62em] h-[6px] w-[6px] shrink-0 rounded-full bg-brand-gold/70"
+                          />
+                        )}
+                        <span>{pt}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </Reveal>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -513,8 +723,135 @@ export function DiySourcingPage({ locale }: Props) {
         </div>
       </section>
 
-      {/* CHAPTER 03 — THREE ENGAGEMENT TRACKS */}
+      {/* CHAPTER 03 — SAMPLE 5-DAY GUIDED SOURCING TRIP BLUEPRINT */}
       <section className="bg-[#f7f3ec] py-20 lg:py-28">
+        <div className="container-wide max-w-[1160px]">
+          <Reveal>
+            <p
+              className="text-brand-gold mb-4"
+              style={{
+                fontSize: "0.78rem",
+                fontWeight: 700,
+                letterSpacing: "0.28em",
+                textTransform: "uppercase"
+              }}
+            >
+              ━━ {t(c.itinerary.eyebrow, locale)}
+            </p>
+          </Reveal>
+          <Reveal delay={120}>
+            <h2
+              className="text-brand-pine-dark mb-6 max-w-[840px]"
+              style={{
+                fontFamily: "var(--serif)",
+                fontSize: "clamp(1.875rem, 3.6vw, 3rem)",
+                fontWeight: 700,
+                lineHeight: 1.12
+              }}
+            >
+              {t(c.itinerary.title, locale)}
+            </h2>
+          </Reveal>
+          <Reveal delay={200}>
+            <p
+              className="text-brand-pine-dark/75 mb-14 max-w-[780px]"
+              style={{ fontSize: "1.03rem", lineHeight: 1.75 }}
+            >
+              {t(c.itinerary.intro, locale)}
+            </p>
+          </Reveal>
+
+          <div className="space-y-6">
+            {c.itinerary.days.map((d, idx) => (
+              <Reveal key={d.day} delay={idx * 70}>
+                <article className="rounded-xl border border-brand-pine-dark/10 bg-white p-6 shadow-sm sm:p-8">
+                  <div className="mb-5 flex flex-col gap-3 border-b border-brand-pine-dark/10 pb-5 md:flex-row md:items-center md:justify-between">
+                    <div className="flex flex-wrap items-center gap-3.5">
+                      <span
+                        className="inline-flex items-center gap-2 rounded bg-brand-pine-dark px-3.5 py-1.5 text-brand-gold"
+                        style={{
+                          fontFamily: "var(--serif)",
+                          fontSize: "0.95rem",
+                          fontWeight: 700,
+                          letterSpacing: "0.06em"
+                        }}
+                      >
+                        <CalendarDays size={15} strokeWidth={1.8} />
+                        <span>{d.day}</span>
+                      </span>
+                      <h3
+                        className="text-brand-pine-dark"
+                        style={{
+                          fontFamily: "var(--serif)",
+                          fontSize: "clamp(1.2rem, 1.9vw, 1.5rem)",
+                          fontWeight: 700,
+                          lineHeight: 1.25
+                        }}
+                      >
+                        {t(d.title, locale)}
+                      </h3>
+                    </div>
+                    <span
+                      className="inline-flex items-center gap-1.5 text-brand-gold"
+                      style={{
+                        fontSize: "0.78rem",
+                        fontWeight: 700,
+                        letterSpacing: "0.1em",
+                        textTransform: "uppercase"
+                      }}
+                    >
+                      <MapPin size={14} className="shrink-0" />
+                      <span>{t(d.hub, locale)}</span>
+                    </span>
+                  </div>
+
+                  <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+                    <div className="rounded-lg bg-[#f7f3ec] p-5">
+                      <p
+                        className="text-brand-gold mb-2"
+                        style={{
+                          fontSize: "0.74rem",
+                          fontWeight: 700,
+                          letterSpacing: "0.18em",
+                          textTransform: "uppercase"
+                        }}
+                      >
+                        {t(d.morningLabel, locale)}
+                      </p>
+                      <p className="text-brand-pine-dark/85 text-[0.94rem] leading-[1.68]">
+                        {t(d.morning, locale)}
+                      </p>
+                    </div>
+                    <div className="rounded-lg bg-[#f7f3ec] p-5">
+                      <p
+                        className="text-brand-gold mb-2"
+                        style={{
+                          fontSize: "0.74rem",
+                          fontWeight: 700,
+                          letterSpacing: "0.18em",
+                          textTransform: "uppercase"
+                        }}
+                      >
+                        {t(d.afternoonLabel, locale)}
+                      </p>
+                      <p className="text-brand-pine-dark/85 text-[0.94rem] leading-[1.68]">
+                        {t(d.afternoon, locale)}
+                      </p>
+                    </div>
+                  </div>
+
+                  <p className="mt-4 border-l-2 border-brand-gold pl-3.5 text-[0.9rem] font-semibold text-brand-pine-dark">
+                    {t(d.outcome, locale)}
+                  </p>
+                </article>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CHAPTER 04 — THREE ENGAGEMENT TRACKS */}
+      <section className="bg-[#efe7d9] py-20 lg:py-28">
         <div className="container-wide max-w-[1160px]">
           <Reveal>
             <p
@@ -601,8 +938,8 @@ export function DiySourcingPage({ locale }: Props) {
         </div>
       </section>
 
-      {/* CHAPTER 04 — CATEGORIES CONSOLIDATED */}
-      <section className="bg-[#efe7d9] py-20 lg:py-24">
+      {/* CHAPTER 05 — CATEGORIES CONSOLIDATED */}
+      <section className="bg-[#f7f3ec] py-20 lg:py-24">
         <div className="container-wide max-w-[1100px]">
           <Reveal>
             <p
@@ -634,7 +971,7 @@ export function DiySourcingPage({ locale }: Props) {
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {c.categories.items.map((cat, idx) => (
               <Reveal key={idx} delay={idx * 50}>
-                <div className="h-full border-l-2 border-brand-gold bg-[#f7f3ec] px-5 py-4 text-brand-pine-dark">
+                <div className="h-full border-l-2 border-brand-gold bg-white px-5 py-4 text-brand-pine-dark shadow-sm">
                   <p style={{ fontSize: "0.95rem", lineHeight: 1.55, fontWeight: 600 }}>
                     {t(cat, locale)}
                   </p>

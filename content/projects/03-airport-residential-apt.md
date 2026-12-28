@@ -16,7 +16,7 @@ related:
   - "/solutions/apartments"
   - "/markets/ghana"
   - "/contact"
-lastmod: "2026-10-26"
+lastmod: "2026-12-28"
 ---
 
 ## At a glance
@@ -60,4 +60,4 @@ A two-bedroom apartment in Airport Residential, bought for rental and needing a 
 A rental apartment refreshed in six weeks with a new kitchen, two bathrooms, doors, wardrobes, floors and replacement furniture, all from one Foshan order.
 
 ## Next step
-Need a fast, budget-led apartment refresh? Get a Functional-tier estimate at /estimator, or message the Accra office on WhatsApp +233 59 247 0446.
+Need a fast, budget-led apartment refresh? Get a Functional-tier estimate at /estimator, or message our project team on WhatsApp +86 133 9224 7649.

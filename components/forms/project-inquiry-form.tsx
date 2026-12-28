@@ -25,7 +25,7 @@ const copy = {
     // 服务端两条留档通路都失败时用这条 —— 必须给出可立即改用的联系方式，
     // 否则访客只会以为是网络问题而默默离开。
     notCaptured:
-      "We could not record your inquiry just now. Please message us on WhatsApp +233 59 247 0446 or email service@decoropic.com — we will pick it up straight away.",
+      "We could not record your inquiry just now. Please message us on WhatsApp +86 133 9224 7649 or email service@decoropic.com — we will pick it up straight away.",
     submitting: "Submitting..."
   },
   zh: {
@@ -34,7 +34,7 @@ const copy = {
     retry: "请检查高亮字段后重新提交。",
     fail: "暂时无法提交，请稍后再试。",
     notCaptured:
-      "您的咨询暂时未能记录。请通过 WhatsApp +233 59 247 0446 或邮件 service@decoropic.com 联系我们，我们会立即跟进。",
+      "您的咨询暂时未能记录。请通过 WhatsApp +86 133 9224 7649 或邮件 service@decoropic.com 联系我们，我们会立即跟进。",
     submitting: "提交中..."
   }
 } as const;

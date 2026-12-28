@@ -6,7 +6,7 @@ targetKeyword: "import building materials from China to Nigeria"
 category: "West Africa guides"
 country: "Nigeria"
 order: 40
-lastmod: "2026-12-22"
+lastmod: "2026-12-28"
 keyTakeaways:
   - "In Nigeria, paperwork sequence matters more than ocean transit: open Form M, obtain SONCAP certification for regulated building/electrical items and secure PAAR before arrival."
   - "Confirm with your Lagos clearing agent which gateway (Apapa, Tin Can Island or Lekki Deep Sea Port) best suits your vessel routing and site location."
@@ -118,6 +118,6 @@ Your local fitters, working from our shop drawings and video guides. Units are p
 
 ## Next step
 
-Send your floor plans and target tier via our [contact page](/contact) or WhatsApp **+233 59 247 0446**, and we will return a product list and pro forma invoice you can take to your bank for Form M.
+Send your floor plans and target tier via our [contact page](/contact) or WhatsApp **+86 133 9224 7649**, and we will return a product list and pro forma invoice you can take to your bank for Form M.
 
 Related: [Lagos Villa & Hotel FF&E Budget 2026–2027](/guides/lagos-villa-hotel-ffe-budget-2026-2027) · [Global Container Calculator](/tools/container-calculator) · [West Africa market](/markets/west-africa) · [Source from China](/source-from-china) · [Budget estimator](/estimator)

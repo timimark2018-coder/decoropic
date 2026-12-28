@@ -29,7 +29,7 @@ related:
   - "/solutions/restaurants"
   - "/source-from-china/hotel-ff-e"
   - "/guides/hotel-ffe-checklist"
-lastmod: "2026-11-26"
+lastmod: "2026-12-28"
 ---
 
 Public areas set a hotel's room rate before guests ever see a bedroom. This 2026 hospitality proposal coordinates four high-traffic zones — the double-height reception lobby, tropical lounge, buffet restaurant and bar — into a single Foshan millwork, stone, lighting and contract-seating package.
@@ -58,4 +58,4 @@ Public areas set a hotel's room rate before guests ever see a bedroom. This 2026
 
 ## Planning a hotel lobby or restaurant fit-out?
 
-Send your layout drawings to our team on WhatsApp +233 59 247 0446, or explore our [Hotel FF&E solutions](/solutions/hotels) and [Restaurant fit-out packages](/solutions/restaurants).
+Send your layout drawings to our team on WhatsApp +86 133 9224 7649, or explore our [Hotel FF&E solutions](/solutions/hotels) and [Restaurant fit-out packages](/solutions/restaurants).

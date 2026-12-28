@@ -85,7 +85,7 @@ function buildApprovedBoqText(data: LeadNotificationData): string {
     ``,
     `Best regards,`,
     `Decoropic Project Team`,
-    `WhatsApp: +233 59 247 0446 | www.decoropic.com`
+    `WhatsApp: +86 133 9224 7649 | www.decoropic.com`
   ].join("\n");
 }
 

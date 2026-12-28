@@ -7,7 +7,7 @@ primary_keyword: "aménagement maison à Dakar"
 hreflang: fr-SN
 hreflang_en: /markets/west-africa
 schema: Service
-lastmod: "2026-12-25"
+lastmod: "2026-12-28"
 ---
 
 Decoropic accompagne l'**aménagement de maison à Dakar**, de villas, d'immeubles d'appartements et d'hôtels au Sénégal, de la conception à distance jusqu'à l'expédition depuis Foshan (Chine). Nous étudions vos plans, proposons une sélection adaptée à votre budget parmi plus de 1 000 usines du Guangdong, puis achetons, contrôlons et regroupons vos lots dans notre entrepôt de Foshan. Le conteneur (20GP, 40HQ ou groupage LCL) arrive au Port Autonome de Dakar, où votre transitaire gère le dédouanement et vos artisans assurent la pose avec nos plans de montage et notre suivi WhatsApp (la pose clé en main sur site est uniquement assurée au Ghana).
@@ -91,7 +91,7 @@ Oui. Nous regroupons les différentes catégories de votre projet dans un même 
 
 ## Parlons de votre projet à Dakar
 
-Envoyez vos plans par WhatsApp au **+233 59 247 0446**, ou remplissez notre [formulaire de contact](/contact). Nous revenons vers vous avec une proposition de gamme et une première liste de produits.
+Envoyez vos plans par WhatsApp au **+86 133 9224 7649**, ou remplissez notre [formulaire de contact](/contact). Nous revenons vers vous avec une proposition de gamme et une première liste de produits.
 
 Bureau d'Accra : 15 Bermudagrass St, Dome Pillar 2, Accra (Ghana).
 

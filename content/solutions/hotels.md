@@ -4,7 +4,7 @@ title: "Turnkey Hotel Packages with Design ($4.5k–$22k/Key FF&E)"
 description: "Design + full hotel FF&E packages from 1,000+ Foshan factories ($4.5k–$22k/key): guestrooms, lobbies, tiles & sanitaryware. Turnkey in Ghana; worldwide export."
 h1: "Turnkey Hotel Packages with Design — FF&E from China"
 primary_keyword: "hotel FF&E supplier China"
-lastmod: "2026-12-25"
+lastmod: "2026-12-28"
 ---
 
 Decoropic delivers hotel packages with design: we design the rooms, source FF&E, finishes and sanitaryware in Foshan, ship worldwide to your port, and provide full turnkey on-site installation in Ghana. **Want an instant room-count and container estimate?** Run your key count, star tier and destination market through our free [2026–2027 Hotel FF&E Budget & 40HQ Container Calculator](/tools/hotel-ffe-budget-calculator).
@@ -64,7 +64,7 @@ Decoropic delivers turnkey hotel packages with design: we design the rooms, sour
 No minimum order. Mixed categories can be consolidated in one container.
 
 **What is the lead time for a hotel FF&E order?**
-Plan for **10–14 weeks** from sample-room approval to site delivery in Ghana (5–6 weeks production and QC in Foshan, 4–6 weeks sea transit and Tema clearance). Exact timing is confirmed with your quote — talk to our team on WhatsApp +233 59 247 0446.
+Plan for **10–14 weeks** from sample-room approval to site delivery in Ghana (5–6 weeks production and QC in Foshan, 4–6 weeks sea transit and Tema clearance). Exact timing is confirmed with your quote — talk to our team on WhatsApp +86 133 9224 7649.
 
 **Can you build to our designer's drawings and brand standards?**
 Yes. We can produce casegoods and seating to your interior designer's drawings, materials and finishes. We recommend approving one sample room before full production.
@@ -74,6 +74,6 @@ Yes. We serve hotel projects worldwide. Outside Ghana, the consolidated shipment
 
 ## Get an FF&E budget
 
-[Send your project brief](/contact?type=commercial), or send your room schedule and drawings on WhatsApp to +233 59 247 0446. We will reply with an FF&E schedule and tiered pricing.
+[Send your project brief](/contact?type=commercial), or send your room schedule and drawings on WhatsApp to +86 133 9224 7649. We will reply with an FF&E schedule and tiered pricing.
 
 **Internal links:** [Hotel FF&E Budget & 40HQ Calculator](/tools/hotel-ffe-budget-calculator) · [Hotel FF&E room-by-room checklist](/guides/hotel-ffe-checklist) · [Global Container & Port Calculator](/tools/container-calculator) · [Southeast Asia Hotel FF&E Cost 2026–2027](/guides/southeast-asia-hotel-condo-ffe-cost-2026-2027) · [Australia & GCC Hotel FF&E Cost 2026–2027](/guides/australia-middle-east-hotel-ffe-cost-2026-2027) · [Lagos Villa & Hotel FF&E Budget](/guides/lagos-villa-hotel-ffe-budget-2026-2027) · [Markets we ship to](/markets)

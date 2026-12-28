@@ -6,7 +6,7 @@ slug: "southeast-asia-hotel-condo-ffe-cost-2026-2027"
 targetKeyword: "Southeast Asia hotel condo FF&E cost from China 2026 2027"
 category: "Global guides"
 order: 55
-lastmod: "2026-12-08"
+lastmod: "2026-12-28"
 keyTakeaways:
   - "2026–2027 Foshan FOB hotel FF&E planning ranges for Singapore, Thailand and Vietnam: 3-star Functional $4,200–$7,200/key, 4-star Mid-Range $7,200–$11,800/key, and 5-star Premium Bespoke $12,000–$21,500+/key."
   - "1–3 bedroom condo and serviced-apartment interior packages (tiles, kitchens, wardrobes, sanitaryware, doors, lighting & loose furniture) run $5,800–$11,500 (1-bed) up to $14,500–$36,000+ (3-bed) FOB Foshan."
@@ -75,7 +75,7 @@ We issue consistent commercial invoices, itemised packing lists, bills of lading
 No. For Singapore, Thailand, Vietnam and all global markets outside Ghana, Decoropic provides remote design/specification, Foshan factory sourcing, pre-shipment photo/video QC, multi-category consolidation and export from China. Local import clearance, duties/GST/VAT, inland haulage and installation are arranged by you or your local contractor. Full turnkey delivery with on-site installation is offered only in Ghana.
 
 **What is the minimum order to consolidate a condo or boutique hotel package in Foshan?**
-There is no fixed SKU minimum. Single condo refurbishments or mock-up rooms can ship via consolidated LCL or a single 20GP container (~28 m³), while multi-unit condos and 20–200 key hotels ship in phased 40HQ containers (~68 m³) packed and labelled floor by floor. To review your BOQ or drawings, message our team on WhatsApp +233 59 247 0446.
+There is no fixed SKU minimum. Single condo refurbishments or mock-up rooms can ship via consolidated LCL or a single 20GP container (~28 m³), while multi-unit condos and 20–200 key hotels ship in phased 40HQ containers (~68 m³) packed and labelled floor by floor. To review your BOQ or drawings, message our team on WhatsApp +86 133 9224 7649.
 
 ## Related resources
 

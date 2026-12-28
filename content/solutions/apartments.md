@@ -5,7 +5,7 @@ description: "Apartment fit-out materials from China for developers: repeatable 
 h1: "Apartment Fit-Out Materials from China"
 primary_keyword: "apartment fit-out materials from China"
 project_cards: cantonments-penthouse, airport-residential-apartment
-lastmod: "2026-12-25"
+lastmod: "2026-12-28"
 ---
 
 Apartment fit-out materials from China work best when every unit is specified once and supplied as a repeatable pack. Decoropic, the brand of Foshan Home Style Import & Export Co., Ltd., founded in 2011 in Foshan, helps developers and contractors define a standard unit specification, source it across categories, check it in our Foshan warehouse and ship it in planned batches. Our Accra team measures sites in Ghana; for projects elsewhere we work from drawings and video walk-throughs.
@@ -60,7 +60,7 @@ Apartment and penthouse projects we have delivered in Accra.
 No minimum order. Mixed categories can be consolidated in one container.
 
 **How long does production take for a full block?**
-Plan for **8–12 weeks** from approved unit specification to first delivery in Ghana (a show unit can ship first, with production units phased by floor). Exact timing is confirmed with your quote — talk to our team on WhatsApp +233 59 247 0446.
+Plan for **8–12 weeks** from approved unit specification to first delivery in Ghana (a show unit can ship first, with production units phased by floor). Exact timing is confirmed with your quote — talk to our team on WhatsApp +86 133 9224 7649.
 
 **Can we use different specifications for different unit types?**
 Yes. Studios, two-bedroom and penthouse units can each have their own specification. We keep a separate schedule and packing list for each type.
@@ -70,6 +70,6 @@ Yes. We work on overseas projects worldwide. Outside Ghana, goods go through you
 
 ## Price your units
 
-Run your unit numbers through our 11-step [budget estimator](/estimator?type=apartment), or send floor plans on WhatsApp to +233 59 247 0446. We will come back with a unit specification and a tiered budget.
+Run your unit numbers through our 11-step [budget estimator](/estimator?type=apartment), or send floor plans on WhatsApp to +86 133 9224 7649. We will come back with a unit specification and a tiered budget.
 
 **Internal links:** [Apartment estimator](/estimator?type=apartment) · [Products](/products) · [Projects](/projects) · [Markets we ship to](/markets) · [Southeast Asia market guide](/markets/southeast-asia)
