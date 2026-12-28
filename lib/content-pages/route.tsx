@@ -7,6 +7,7 @@ import { breadcrumbListSchema, faqPageSchema } from "@/lib/seo/schema";
 import { ContentPage } from "@/components/content/content-page";
 import { RecentHotelProject } from "@/components/projects/RecentHotelProject";
 import { FrenchVersion } from "@/components/content/french-version";
+import { FfeTrackerCta } from "@/components/shared/FfeTrackerCta";
 import { placeholderCard } from "@/lib/placeholder-card";
 import { getAllGuides, type GuideFrontmatter } from "@/lib/guides/getGuides";
 import { getContentPage, type ContentGroup } from "./getContentPage";
@@ -41,6 +42,14 @@ const AUSTRALIA_GUIDE_SLUGS = [
   "australia-middle-east-hotel-ffe-cost-2026-2027",
   "china-to-australia-project-materials-chafta",
   "villa-apartment-fit-out-materials-from-china",
+  "china-export-qc-consolidation-checklist"
+];
+
+const MIDDLE_EAST_GUIDE_SLUGS = [
+  "australia-middle-east-hotel-ffe-cost-2026-2027",
+  "china-to-middle-east-materials-sourcing",
+  "china-building-materials-sourcing-companies-comparison-2026-2027",
+  "hotel-ffe-budget-20-50-rooms",
   "china-export-qc-consolidation-checklist"
 ];
 
@@ -86,6 +95,17 @@ const MARKET_GUIDES: Record<string, {
       heading: {
         en: "ChAFTA 0% duty rules, 2026–2027 FF&E budgets and compliance checks",
         zh: "ChAFTA 零关税规则、2026–2027 FF&E 预算与合规核对"
+      }
+    }
+  },
+  "middle-east": {
+    pick: (g) => MIDDLE_EAST_GUIDE_SLUGS.includes(g.slug),
+    order: MIDDLE_EAST_GUIDE_SLUGS,
+    copy: {
+      eyebrow: { en: "Guides for UAE & Saudi Arabia", zh: "中东（阿联酋/沙特）采购指南" },
+      heading: {
+        en: "GCC hotel FF&E budgets, ~5% duty rules, SABER/ESMA & Foshan consolidation",
+        zh: "中东酒店 FF&E 预算、~5% 关税规则、SABER/ESMA 合规与佛山拼柜"
       }
     }
   }
@@ -208,6 +228,19 @@ export async function ContentRoute({ group, slug }: { group: ContentGroup; slug:
 
   const schemas: object[] = [breadcrumb];
   if (page.schema === "Service") {
+    const isGhanaOnly = slug === "ghana" || slug.startsWith("ghana/") || slug.endsWith("-ghana");
+    const serviceAreaServed = isGhanaOnly
+      ? { "@type": "Country", name: "Ghana" }
+      : slug === "australia"
+        ? { "@type": "Country", name: "Australia" }
+        : slug === "middle-east"
+          ? ["AE", "SA", "QA"]
+          : slug === "southeast-asia"
+            ? ["SG", "TH", "VN", "MY", "PH"]
+            : slug === "west-africa"
+              ? ["GH", "NG", "CI", "TG", "SN"]
+              : "Worldwide";
+
     schemas.unshift({
       "@context": "https://schema.org",
       "@type": "Service",
@@ -215,7 +248,7 @@ export async function ContentRoute({ group, slug }: { group: ContentGroup; slug:
       description: page.description,
       serviceType: page.primaryKeyword,
       url: `${baseUrl}${page.url}`,
-      areaServed: { "@type": "Country", name: "Ghana" },
+      areaServed: serviceAreaServed,
       provider: { "@id": `${baseUrl}/#organization` }
     });
   }
@@ -238,7 +271,12 @@ export async function ContentRoute({ group, slug }: { group: ContentGroup; slug:
         relatedGuidesCopy={guidesModule?.copy}
         extraSection={
           group === "solutions" && slug === "hotels" ? (
-            <RecentHotelProject locale={locale} />
+            <>
+              <div className="container-wide max-w-[1000px]">
+                <FfeTrackerCta sourcePage="/solutions/hotels" variant="hotel" />
+              </div>
+              <RecentHotelProject locale={locale} />
+            </>
           ) : group === "markets" && slug === "west-africa" ? (
             <FrenchVersion />
           ) : undefined

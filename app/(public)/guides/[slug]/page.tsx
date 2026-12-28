@@ -6,6 +6,7 @@ import { getLocale } from "@/lib/i18n/server";
 import { getGuideBySlug, getAllGuideSlugs, getGuideFaq } from "@/lib/guides/getGuides";
 import { GuideBody } from "@/components/guides/GuideBody";
 import { RecentHotelProject } from "@/components/projects/RecentHotelProject";
+import { FfeTrackerCta } from "@/components/shared/FfeTrackerCta";
 import { siteConfig } from "@/lib/utils/constants";
 
 // 这两篇酒店指南在正文后挂「Recent hotel project」模块
@@ -111,6 +112,16 @@ export default async function GuidePage({
       </nav>
 
       <GuideBody content={content} frontmatter={frontmatter}>
+        {frontmatter.slug === "hotel-ffe-checklist" && (
+          <div className="container-narrow pb-8">
+            <FfeTrackerCta sourcePage="/guides/hotel-ffe-checklist" variant="hotel" />
+          </div>
+        )}
+        {frontmatter.slug === "villa-apartment-fit-out-materials-from-china" && (
+          <div className="container-narrow pb-8">
+            <FfeTrackerCta sourcePage="/guides/villa-apartment-fit-out-materials-from-china" variant="villa" />
+          </div>
+        )}
         {HOTEL_GUIDES.includes(frontmatter.slug) && <RecentHotelProject locale={await getLocale()} />}
       </GuideBody>
     </>
