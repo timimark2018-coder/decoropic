@@ -156,6 +156,7 @@ export function organizationSchema(locale: Locale = "en") {
     sameAs: [
       siteConfig.productCenterUrl,
       "https://diy.decoropic.com",
+      "https://github.com/timimark2018-coder/decoropic-hotel-ffe-spec-tracker",
       siteConfig.facebookUrl,
       "https://www.instagram.com/decoropic"
     ]

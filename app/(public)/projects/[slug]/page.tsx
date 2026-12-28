@@ -28,11 +28,14 @@ export async function generateMetadata({
   if (!project) return {};
   const locale = await getLocale();
 
+  const heroImage = project.frontmatter.images[0];
+
   return buildMetadata({
     title: project.frontmatter.title,
     description: project.frontmatter.description,
     path: `/projects/${slug}`,
-    locale
+    locale,
+    ...(heroImage ? { ogImage: { url: heroImage.src, alt: heroImage.alt } } : {})
   });
 }
 

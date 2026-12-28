@@ -26,6 +26,7 @@
 - [Global Container Volume & China Sea Transit Calculator](https://www.decoropic.com/tools/container-calculator): Estimate CBM, cargo weight, 20GP vs 40HQ container count and sea transit across 10 global port groups.
 - [Ghana Tema Port Import Duty & Container Calculator](https://www.decoropic.com/tools/tema-duty-calculator): Estimate 2026 Ghana ICUMS customs duty, VAT (15%), NHIL (2.5%), GETFund (2.5%) and container fit.
 - [Project Budget Estimator](https://www.decoropic.com/estimator): 60-second indicative BOQ & budget calculator for villas, apartments and hotels.
+- [Downloadable Hotel FF&E & Villa BOQ Spec Tracker (CSV)](https://www.decoropic.com/downloads/decoropic-hotel-ffe-spec-tracker-2026.csv): Free 14-column Excel/Google Sheets specification tracker template (open-source copy at https://github.com/timimark2018-coder/decoropic-hotel-ffe-spec-tracker).
 
 ## Regional Market Hubs
 - [Australia (ChAFTA 0% Preferential Duty)](https://www.decoropic.com/markets/australia): Foshan sourcing with ChAFTA Certificate of Origin, WaterMark/WELS and RCM compliance checks.
