@@ -7,19 +7,37 @@ import { WHATSAPP_LINK } from "@/lib/constants/contact";
 type FfeTrackerCtaProps = {
   sourcePage: string;
   variant?: "hotel" | "villa";
+  lang?: "en" | "es";
 };
 
-export function FfeTrackerCta({ sourcePage, variant = "hotel" }: FfeTrackerCtaProps) {
+export function FfeTrackerCta({ sourcePage, variant = "hotel", lang = "en" }: FfeTrackerCtaProps) {
   const isHotel = variant === "hotel";
-  const heading = isHotel
-    ? "Free 2026–2027 Hotel FF&E Specification Tracker (Excel / CSV)"
-    : "Free 2026–2027 Villa & Apartment BOQ & Spec Tracker (Excel / CSV)";
-  const description = isHotel
-    ? "Download our ready-to-use 14-column room-by-room FF&E BOQ template (item codes, +5% attic stock, voltage/plumbing checks, mock-up sign-off, Foshan QC & 40HQ floor tags) — or send us your room schedule for a 24-hour Foshan FOB pricing table."
-    : "Download our 7-category villa & apartment material specification tracker (single-batch porcelain tiles, sanitaryware, kitchens, wardrobes, doors, lighting & container tags) — or send your floor plans for a 24-hour Foshan FOB package quote.";
-  const waText = isHotel
-    ? "Hi Decoropic, I downloaded your 2026 Hotel FF&E Specification Tracker and would like a priced Foshan FOB BOQ and 40HQ container plan for my hotel project."
-    : "Hi Decoropic, I downloaded your 2026 Villa & Apartment Material Spec Tracker and would like a priced Foshan FOB package quote for my project.";
+  const isEs = lang === "es";
+
+  const eyebrow = isEs
+    ? "Plantilla Gratuita de Compras · Lista para Excel y Google Sheets"
+    : "Free Procurement Template · Ready for Excel & Google Sheets";
+  const heading = isEs
+    ? isHotel
+      ? "Plantilla Gratuita 2026–2027: Matriz BOQ de FF&E Hotelero y Acabados (Excel / CSV)"
+      : "Plantilla Gratuita 2026–2027: Lista BOQ para Villas y Condominios desde China (Excel / CSV)"
+    : isHotel
+      ? "Free 2026–2027 Hotel FF&E Specification Tracker (Excel / CSV)"
+      : "Free 2026–2027 Villa & Apartment BOQ & Spec Tracker (Excel / CSV)";
+  const description = isEs
+    ? "Descargue nuestra matriz de 14 columnas (códigos por habitación, +5% stock de reposición, voltaje 110V/220V, control QC en Foshan y etiquetado para contenedor 40HQ) — o envíenos sus planos por WhatsApp para recibir una cotización FOB Foshan en 24 horas."
+    : isHotel
+      ? "Download our ready-to-use 14-column room-by-room FF&E BOQ template (item codes, +5% attic stock, voltage/plumbing checks, mock-up sign-off, Foshan QC & 40HQ floor tags) — or send us your room schedule for a 24-hour Foshan FOB pricing table."
+      : "Download our 7-category villa & apartment material specification tracker (single-batch porcelain tiles, sanitaryware, kitchens, wardrobes, doors, lighting & container tags) — or send your floor plans for a 24-hour Foshan FOB package quote.";
+  const waText = isEs
+    ? "Hola Decoropic, descargué su plantilla 2026 de BOQ / FF&E y quisiera recibir una cotización FOB Foshan y plan de contenedor 40HQ para mi proyecto en Latinoamérica."
+    : isHotel
+      ? "Hi Decoropic, I downloaded your 2026 Hotel FF&E Specification Tracker and would like a priced Foshan FOB BOQ and 40HQ container plan for my hotel project."
+      : "Hi Decoropic, I downloaded your 2026 Villa & Apartment Material Spec Tracker and would like a priced Foshan FOB package quote for my project.";
+  const downloadLabel = isEs ? "Descargar Plantilla CSV Gratis ↓" : "Download Free CSV Tracker ↓";
+  const waLabel = isEs ? "Cotizar BOQ en 24h (WhatsApp) →" : "Get 24h Priced BOQ (WhatsApp) →";
+  const calcLabel = isEs ? "Calculadora FF&E Hotelero" : "Hotel FF&E Calculator";
+  const contactLabel = isEs ? "Enviar Planos / BOQ" : "Upload Drawings / BOQ";
 
   function handleDownload() {
     trackEvent("lead_magnet_download", {
@@ -34,7 +52,7 @@ export function FfeTrackerCta({ sourcePage, variant = "hotel" }: FfeTrackerCtaPr
       <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
         <div className="max-w-2xl">
           <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-gold">
-            Free Procurement Template · Ready for Excel &amp; Google Sheets
+            {eyebrow}
           </p>
           <h2
             className="mt-2 text-brand-ivory"
@@ -52,7 +70,7 @@ export function FfeTrackerCta({ sourcePage, variant = "hotel" }: FfeTrackerCtaPr
             onClick={handleDownload}
             className="bg-brand-gold px-6 py-3.5 text-center text-xs font-bold uppercase tracking-[0.16em] text-brand-pine-dark transition-colors hover:bg-brand-gold/90"
           >
-            Download Free CSV Tracker ↓
+            {downloadLabel}
           </a>
           <a
             href={WHATSAPP_LINK(waText)}
@@ -61,14 +79,14 @@ export function FfeTrackerCta({ sourcePage, variant = "hotel" }: FfeTrackerCtaPr
             data-source-page={sourcePage}
             className="border border-brand-ivory/35 px-6 py-3 text-center text-xs font-bold uppercase tracking-[0.16em] text-brand-ivory transition-colors hover:border-brand-gold hover:text-brand-gold"
           >
-            Get 24h Priced BOQ (WhatsApp) →
+            {waLabel}
           </a>
           <div className="flex flex-wrap justify-center gap-4 pt-1 text-xs">
             <Link href="/tools/hotel-ffe-budget-calculator" className="text-brand-gold underline underline-offset-2 hover:text-brand-ivory">
-              Hotel FF&amp;E Calculator
+              {calcLabel}
             </Link>
             <Link href="/contact?type=commercial" className="text-brand-ivory/80 underline underline-offset-2 hover:text-brand-gold">
-              Upload Drawings / BOQ
+              {contactLabel}
             </Link>
           </div>
         </div>

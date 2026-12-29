@@ -110,8 +110,26 @@ const MARKETS: MarketProfile[] = [
     marketHref: "/fr/cote-d-ivoire"
   },
   {
+    id: "latam-pacific",
+    label: "Latin America Pacific & FTA (Mexico, Panama, Costa Rica, Colombia, Ecuador, Peru, Chile)",
+    transit: "18–38 days sea freight",
+    dutyNote: "Preferential or 0% customs duty on qualifying goods under China FTAs with Chile (0% Form F), Peru, Costa Rica & Ecuador; verify Mexico/Colombia HS codes locally.",
+    compliance: "Lock exact destination voltage (110–127V/60Hz in MX/PA/CR/CO/EC vs 220V/60Hz in PE vs 220V/50Hz in CL), NOM/RETIE/SEC electrical checks & marine-grade coastal hardware.",
+    turnkeyNote: "China-side remote design, Foshan sourcing, QC & phased 40HQ export; local customs broker & contractor handle import clearance and installation.",
+    marketHref: "/markets/caribbean-latin-america"
+  },
+  {
+    id: "caribbean-atlantic",
+    label: "Caribbean & Atlantic South America (Dominican Rep., Jamaica, Trinidad, Brazil)",
+    transit: "28–45 days sea freight",
+    dutyNote: "Duties vary by destination (CARICOM CET in Jamaica/Trinidad, DR-CAFTA/local rates in Dominican Republic, Brazil Mercosur/II+IPI+ICMS) — confirm HS codes with your broker.",
+    compliance: "Specify transshipment-proof crating (Panama hub routing), marine-grade 316 coastal hardware, UV-stable outdoor finishes & 110V/60Hz or Brazil 127V/220V specs.",
+    turnkeyNote: "China-side remote design, Foshan sourcing, QC & phased 40HQ export; local import clearance and on-site installation by your local team.",
+    marketHref: "/markets/caribbean-latin-america"
+  },
+  {
     id: "other",
-    label: "Caribbean / Europe / North America / Other",
+    label: "Europe / North America / Other Markets",
     transit: "25–40 days sea freight",
     dutyNote: "Furniture & lighting generally carry milder duties; EU/US buyers must verify anti-dumping / Section 301 tariffs on ceramic tiles first.",
     compliance: "Specify destination voltage (110V/60Hz or 230V/50Hz), fire-retardant upholstery standards (BS 5852 / CAL 117) and reinforced export crating.",

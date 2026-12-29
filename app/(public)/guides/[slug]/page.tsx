@@ -122,6 +122,11 @@ export default async function GuidePage({
             <FfeTrackerCta sourcePage="/guides/villa-apartment-fit-out-materials-from-china" variant="villa" />
           </div>
         )}
+        {frontmatter.slug === "latin-america-hotel-villa-ffe-cost-2026-2027" && (
+          <div className="container-narrow pb-8">
+            <FfeTrackerCta sourcePage="/guides/latin-america-hotel-villa-ffe-cost-2026-2027" variant="hotel" />
+          </div>
+        )}
         {HOTEL_GUIDES.includes(frontmatter.slug) && <RecentHotelProject locale={await getLocale()} />}
       </GuideBody>
     </>

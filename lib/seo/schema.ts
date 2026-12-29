@@ -31,7 +31,33 @@ const ORG_ACCRA_LOCATION = {
 };
 
 // 服务范围从"仅加纳"放开到实际出口市场 —— 锁加纳会让 Google 判定为本地站。
-const ORG_AREA_SERVED = ["Worldwide", "GH", "NG", "CI", "TG", "AE", "SA", "AU", "SG", "TH", "VN", "KE", "TZ", "ZA"];
+const ORG_AREA_SERVED = [
+  "Worldwide",
+  "GH",
+  "NG",
+  "CI",
+  "TG",
+  "SN",
+  "AE",
+  "SA",
+  "AU",
+  "SG",
+  "TH",
+  "VN",
+  "MX",
+  "PA",
+  "CR",
+  "CO",
+  "EC",
+  "PE",
+  "CL",
+  "BR",
+  "DO",
+  "JM",
+  "KE",
+  "TZ",
+  "ZA"
+];
 
 export function websiteSchema(locale: Locale = "en") {
   const baseUrl = siteConfig.siteUrl;
@@ -48,7 +74,7 @@ export function websiteSchema(locale: Locale = "en") {
     url: baseUrl,
     description,
     publisher: { "@id": `${baseUrl}/#organization` },
-    inLanguage: ["en", "fr", "zh-CN"]
+    inLanguage: ["en", "es", "fr", "zh-CN"]
   };
 }
 
@@ -80,7 +106,7 @@ export function organizationSchema(locale: Locale = "en") {
         contactType: "sales",
         email: siteConfig.contactEmail,
         telephone: "+8613392247649",
-        availableLanguage: ["English", "French", "Chinese"],
+        availableLanguage: ["English", "Spanish", "French", "Chinese"],
         areaServed: ORG_AREA_SERVED
       },
       {
@@ -92,7 +118,7 @@ export function organizationSchema(locale: Locale = "en") {
       }
     ],
     areaServed: ORG_AREA_SERVED,
-    knowsLanguage: ["en", "fr", "zh"],
+    knowsLanguage: ["en", "es", "fr", "zh"],
     knowsAbout: [
       "Hotel FF&E Procurement from China",
       "Building Materials Sourcing in Foshan",
@@ -101,6 +127,8 @@ export function organizationSchema(locale: Locale = "en") {
       "Custom Kitchen Cabinets & Fitted Wardrobes",
       "Aluminium Sliding Windows & Security Doors",
       "Pre-Shipment Warehouse Quality Control & Container Consolidation",
+      "Latin America & Caribbean Building Materials Export (Mexico, Colombia, Peru, Chile, Panama, Costa Rica, Ecuador, Brazil)",
+      "China-LATAM FTA Building Materials Sourcing (Chile 0%, Peru, Costa Rica & Ecuador FTAs)",
       "ChAFTA Australia Building Materials Import",
       "GCC UAE & Saudi Arabia Building Materials Export",
       "Southeast Asia ACFTA Form E FF&E Sourcing",

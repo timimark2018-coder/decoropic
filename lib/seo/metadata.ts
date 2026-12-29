@@ -3,6 +3,7 @@ import type { Locale, LocalizedText } from "@/content/types";
 import { siteConfig } from "@/lib/utils/constants";
 import { isZhTranslated } from "@/lib/seo/zh-translated";
 import { frHreflangCluster } from "@/lib/seo/fr-pages";
+import { esHreflangCluster } from "@/lib/seo/es-pages";
 
 type MetadataOgImage = {
   url: string;
@@ -48,11 +49,13 @@ export function buildMetadata({
   const zhUrl = `${baseUrl}/zh${normalizedPath}`;
   const url = locale === "zh" ? zhUrl : enUrl;
   const zhOpen = isZhTranslated(path);
-  // 英文页如果有法语版(/fr/*)，把那一组 hreflang 并进来
+  // 英文页如果有法语版(/fr/*)或西语版(/es/*)，把那一组 hreflang 并进来
   const frCluster = locale === "en" ? frHreflangCluster(normalizedPath || "/") : null;
+  const esCluster = locale === "en" ? esHreflangCluster(normalizedPath || "/") : null;
   const languages = {
     ...(zhOpen ? { en: enUrl, zh: zhUrl, "x-default": enUrl } : {}),
-    ...(frCluster ?? {})
+    ...(frCluster ?? {}),
+    ...(esCluster ?? {})
   };
   const rawOgUrl = ogImage?.url ?? "/og/default.jpg";
   const ogImageUrl =

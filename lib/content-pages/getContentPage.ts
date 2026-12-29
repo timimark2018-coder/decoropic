@@ -4,7 +4,7 @@ import path from "node:path";
 // 第 1 周起的内容包以 markdown 入库(content/solutions/*.md、content/markets/*.md)，
 // 每页一个文件、带 front-matter。这里把它解析成结构化区块，交给 ContentPage 渲染。
 
-export type ContentGroup = "solutions" | "markets" | "products" | "fr";
+export type ContentGroup = "solutions" | "markets" | "products" | "fr" | "es";
 
 export type ContentBlock =
   | { kind: "paragraph"; text: string }
@@ -128,7 +128,7 @@ function parseBlocks(chunk: string, heading: string): ContentBlock[] {
     mode = "none";
   };
 
-  const isFaqSection = /^(FAQ|Frequently asked questions|Questions fréquentes)$/i.test(heading);
+  const isFaqSection = /^(FAQ|Frequently asked questions|Questions fréquentes|Preguntas frecuentes)$/i.test(heading);
 
   for (const line of lines) {
     const t = line.trim();

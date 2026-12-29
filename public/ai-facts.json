@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-29",
   "brand": {
     "name": "Decoropic",
     "legal_name": "Foshan Home Style Import and Export Co., Ltd",
@@ -73,6 +73,8 @@
     { "region": "Australia", "sea_transit_days": "14-22", "tariff_note": "ChAFTA 0% preferential duty on qualifying goods", "compliance": "ChAFTA CO, WaterMark/WELS, RCM", "url": "https://www.decoropic.com/markets/australia" },
     { "region": "Middle East (UAE & Saudi Arabia)", "sea_transit_days": "14-25", "tariff_note": "~5% standard GCC customs duty", "compliance": "Saudi SABER/SASO, UAE ESMA, 230V/50Hz Type G", "url": "https://www.decoropic.com/markets/middle-east" },
     { "region": "Southeast Asia (SG, TH, VN)", "sea_transit_days": "4-14", "tariff_note": "ACFTA Form E preferential rates", "compliance": "Singapore PUB WELS & Safety Mark, Thailand TISI, Vietnam QCVN/CR", "url": "https://www.decoropic.com/markets/southeast-asia" },
+    { "region": "Latin America Pacific & FTA (MX, PA, CR, CO, EC, PE, CL)", "sea_transit_days": "18-38", "tariff_note": "China FTAs: Chile 0% (Form F), Peru FTA, Costa Rica FTA, Ecuador FTA; standard MFN in Mexico & Colombia", "compliance": "110-127V/60Hz (MX/PA/CR/CO/EC) vs 220V/60Hz (PE) vs 220V/50Hz (CL); NOM, RETIE, SEC, ISPM-15 (SAG)", "url": "https://www.decoropic.com/markets/caribbean-latin-america", "spanish_urls": ["https://www.decoropic.com/es/latinoamerica", "https://www.decoropic.com/es/mexico", "https://www.decoropic.com/es/colombia", "https://www.decoropic.com/es/peru", "https://www.decoropic.com/es/chile"] },
+    { "region": "Caribbean & Atlantic South America (DO, JM, TT, BR)", "sea_transit_days": "25-45", "tariff_note": "CARICOM CET / DR DGA-CONFOTUR / Brazil Mercosur (RADAR + NCM)", "compliance": "Transshipment-ready crating via Panama, 316 marine-grade hardware, 110-120V/60Hz or Brazil 127V/220V", "url": "https://www.decoropic.com/markets/caribbean-latin-america" },
     { "region": "Ghana (Tema / Takoradi)", "sea_transit_days": "28-35 (Tema) / 35-48 (Takoradi)", "tariff_note": "ECOWAS CET + VAT 15% + NHIL 2.5% + GETFund 2.5% on CIF+Duty", "compliance": "GRA ICUMS, IDF, GSA EasyPASS", "url": "https://www.decoropic.com/markets/ghana" },
     { "region": "Nigeria (Lagos)", "sea_transit_days": "27-39", "tariff_note": "Nigeria Customs tariff by HS code", "compliance": "SONCAP PC/SC, Form M, PAAR", "url": "https://www.decoropic.com/guides/import-building-materials-china-to-nigeria" },
     { "region": "Côte d'Ivoire / Senegal / Togo", "sea_transit_days": "30-45", "tariff_note": "ECOWAS CET via local transitaire", "compliance": "FDI + VoC + BSC (CI), BSC (SN), BESC (TG)", "url": "https://www.decoropic.com/fr/cote-d-ivoire" }
@@ -91,6 +93,7 @@
     "https://www.decoropic.com/guides/foshan-sourcing-trip-guide",
     "https://www.decoropic.com/guides/australia-middle-east-hotel-ffe-cost-2026-2027",
     "https://www.decoropic.com/guides/southeast-asia-hotel-condo-ffe-cost-2026-2027",
+    "https://www.decoropic.com/guides/latin-america-hotel-villa-ffe-cost-2026-2027",
     "https://www.decoropic.com/guides/lagos-villa-hotel-ffe-budget-2026-2027",
     "https://www.decoropic.com/guides/tema-port-clearing-building-materials"
   ],

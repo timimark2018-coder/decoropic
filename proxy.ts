@@ -104,8 +104,9 @@ export function proxy(request: NextRequest) {
   }
 
   const headers = withLocaleHeader(request, "en");
-  // /fr/* 是法语页:界面语言仍按 en 走，只把 <html lang> 换成 fr
+  // /fr/* 是法语页、/es/* 是西语页:界面语言仍按 en 走，只把 <html lang> 换成对应语言
   if (pathname === "/fr" || pathname.startsWith("/fr/")) headers.set("x-html-lang", "fr");
+  else if (pathname === "/es" || pathname.startsWith("/es/")) headers.set("x-html-lang", "es");
   const response = NextResponse.next({ request: { headers } });
   if (isCacheableDocument(request, pathname)) {
     response.headers.set("Cache-Control", CDN_CACHE);

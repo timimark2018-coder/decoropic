@@ -7,6 +7,7 @@ import { getContentPage } from "@/lib/content-pages/getContentPage";
 import { getAllProjects } from "@/lib/projects/getProjects";
 import { isZhTranslated } from "@/lib/seo/zh-translated";
 import { frHreflangCluster } from "@/lib/seo/fr-pages";
+import { esHreflangCluster } from "@/lib/seo/es-pages";
 import { getAllContentPages } from "@/lib/content-pages/getContentPage";
 
 // 每个页面登记英文版。中文版只有 zhTranslated 的页面才登记，两条互指 hreflang
@@ -32,7 +33,17 @@ function localizedPair(
 
   if (!isZhTranslated(routePath || "/")) {
     const frCluster = frHreflangCluster(routePath || "/");
-    return [{ url: enUrl, ...stamp, changeFrequency, priority, ...(frCluster ? { alternates: { languages: frCluster } } : {}) }];
+    const esCluster = esHreflangCluster(routePath || "/");
+    const regionalCluster = frCluster || esCluster ? { ...(frCluster ?? {}), ...(esCluster ?? {}) } : null;
+    return [
+      {
+        url: enUrl,
+        ...stamp,
+        changeFrequency,
+        priority,
+        ...(regionalCluster ? { alternates: { languages: regionalCluster } } : {})
+      }
+    ];
   }
 
   return [
@@ -79,7 +90,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/markets/middle-east", changeFrequency: "monthly", priority: 0.8 },
     { path: "/markets/australia", changeFrequency: "monthly", priority: 0.85 },
     { path: "/markets/southeast-asia", changeFrequency: "monthly", priority: 0.8 },
-    { path: "/markets/caribbean-latin-america", changeFrequency: "monthly", priority: 0.8 },
+    { path: "/markets/caribbean-latin-america", changeFrequency: "monthly", priority: 0.85 },
     { path: "/markets/ghana/diaspora", changeFrequency: "monthly", priority: 0.8 },
     { path: "/solutions/apartments", changeFrequency: "monthly", priority: 0.85 },
     { path: "/solutions/offices", changeFrequency: "monthly", priority: 0.8 },
@@ -155,5 +166,17 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     };
   });
 
-  return [...staticEntries, ...blogEntries, ...guideEntries, ...projectEntries, ...frEntries];
+  // 西语拉美核心页(content/es/*.md):与 /markets/caribbean-latin-america 组成一组 hreflang
+  const esEntries: MetadataRoute.Sitemap = getAllContentPages("es").map((p) => {
+    const cluster = p.hreflangEn ? esHreflangCluster(p.hreflangEn) : null;
+    return {
+      url: `${baseUrl}${p.url}`,
+      ...(toDate(p.lastmod) ? { lastModified: toDate(p.lastmod) } : {}),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+      ...(cluster ? { alternates: { languages: cluster } } : {})
+    };
+  });
+
+  return [...staticEntries, ...blogEntries, ...guideEntries, ...projectEntries, ...frEntries, ...esEntries];
 }

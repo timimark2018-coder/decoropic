@@ -89,21 +89,29 @@ export function ContentPage({ page, locale, eyebrow, heroImage, relatedGuides, r
               >
                 {page.group === "fr"
                   ? "Estimer mon budget (60 s) →"
-                  : locale === "zh"
-                    ? "60 秒估算项目预算 →"
-                    : "Get a 60-Second Estimate →"}
+                  : page.group === "es"
+                    ? "Estimar mi presupuesto (60 s) →"
+                    : locale === "zh"
+                      ? "60 秒估算项目预算 →"
+                      : "Get a 60-Second Estimate →"}
               </Link>
               <a
-                href="https://wa.me/8613392247649"
+                href={
+                  page.group === "es"
+                    ? "https://wa.me/8613392247649?text=Hola%20Decoropic%2C%20quisiera%20cotizar%20materiales%20de%20construcci%C3%B3n%20o%20mobiliario%20FF%26E%20desde%20Foshan%20para%20un%20proyecto%20en%20Latinoam%C3%A9rica."
+                    : "https://wa.me/8613392247649"
+                }
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center rounded-[4px] border border-brand-pine-dark/25 bg-white px-6 py-3 text-sm font-semibold text-brand-pine-dark transition-colors hover:border-brand-gold hover:text-brand-gold"
               >
                 {page.group === "fr"
                   ? "WhatsApp notre équipe"
-                  : locale === "zh"
-                    ? "WhatsApp 联系项目团队"
-                    : "WhatsApp Project Team"}
+                  : page.group === "es"
+                    ? "WhatsApp Equipo de Proyectos"
+                    : locale === "zh"
+                      ? "WhatsApp 联系项目团队"
+                      : "WhatsApp Project Team"}
               </a>
             </div>
           </Reveal>
@@ -125,7 +133,7 @@ export function ContentPage({ page, locale, eyebrow, heroImage, relatedGuides, r
       </section>
 
       {sections.map((section, index) => {
-        const isTakeaways = /^Key takeaways$/i.test(section.heading);
+        const isTakeaways = /^(Key takeaways|Puntos clave)$/i.test(section.heading);
         return (
         <section
           key={section.heading}

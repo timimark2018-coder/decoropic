@@ -148,6 +148,8 @@ export function SiteFooter({ locale }: SiteFooterProps) {
                     { href: "/markets/west-africa", en: "West Africa & Lagos", zh: "西非与拉各斯" },
                     { href: "/source-from-china/southeast-asia", en: "Southeast Asia Projects", zh: "东南亚项目采购" },
                     { href: "/markets/australia", en: "Australia Sourcing (ChAFTA)", zh: "澳大利亚采购 (ChAFTA)" },
+                    { href: "/markets/caribbean-latin-america", en: "Latin America & Caribbean", zh: "中南美与加勒比出口" },
+                    { href: "/es/latinoamerica", en: "Latinoamérica (Español)", zh: "拉美西语专页 (Español)" },
                     { href: "/source-from-china/hotel-ff-e", en: "Hotel FF&E", zh: "酒店FF&E" },
                     { href: "/source-from-china/tiles-sanitary", en: "Tiles & Sanitaryware", zh: "瓷砖·卫浴" },
                     { href: "/tools/hotel-ffe-budget-calculator", en: "Hotel FF&E Budget Calculator", zh: "酒店 FF&E 预算计算器" },

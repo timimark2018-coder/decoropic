@@ -131,6 +131,12 @@ export default function GlobalContainerCalculatorPage() {
             <Link href="/markets/southeast-asia" className="hover:text-brand-gold">
               Southeast Asia →
             </Link>
+            <Link href="/markets/caribbean-latin-america" className="hover:text-brand-gold">
+              Latin America &amp; Caribbean →
+            </Link>
+            <Link href="/es/latinoamerica" className="hover:text-brand-gold">
+              Latinoamérica (Español) →
+            </Link>
             <Link href="/tools/tema-duty-calculator" className="hover:text-brand-gold">
               Ghana Tema Duty Calculator →
             </Link>

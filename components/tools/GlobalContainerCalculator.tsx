@@ -97,12 +97,39 @@ const PORTS: PortProfile[] = [
     marketLink: "/markets/west-africa"
   },
   {
-    id: "caribbean",
-    region: "Caribbean & LatAm",
-    label: "Kingston / Manzanillo (Panama) / Cartagena",
-    transitDays: "25–35 days",
+    id: "latam-mexico-ca",
+    region: "Central America & Mexico",
+    label: "Manzanillo / Lázaro Cárdenas (Mexico) · Balboa (Panama) · Caldera (Costa Rica)",
+    transitDays: "18–32 days",
+    totalWeeks: "8–12 weeks",
+    complianceNote: "Lock 110–127V/60Hz Type A/B electrical specs; China–Costa Rica FTA Certificate of Origin available; verify Mexico NOM & Padrón de Importadores early.",
+    marketLink: "/markets/caribbean-latin-america"
+  },
+  {
+    id: "latam-andes-fta",
+    region: "South America (FTA Pacific)",
+    label: "Callao / Chancay (Peru) · San Antonio (Chile) · Guayaquil (Ecuador)",
+    transitDays: "24–38 days",
     totalWeeks: "9–13 weeks",
-    complianceNote: "Often transshipped via Panama — reinforced export crating, desiccants and corrosion-resistant coastal hardware.",
+    complianceNote: "China FTAs with Chile (0% Form F), Peru & Ecuador reduce customs duties on qualifying goods; confirm voltage (PE 220V/60Hz, CL 220V/50Hz SEC, EC 120V/60Hz).",
+    marketLink: "/markets/caribbean-latin-america"
+  },
+  {
+    id: "latam-caribbean",
+    region: "Colombia & Caribbean",
+    label: "Cartagena / Buenaventura (Colombia) · Kingston · Caucedo (DR) · Port of Spain",
+    transitDays: "25–42 days",
+    totalWeeks: "9–13 weeks",
+    complianceNote: "Often transshipped via Panama — reinforced export crating, moisture desiccants, 110V/60Hz specs, RETIE (Colombia) & marine-grade 316 coastal hardware.",
+    marketLink: "/markets/caribbean-latin-america"
+  },
+  {
+    id: "latam-brazil",
+    region: "South America (Atlantic)",
+    label: "Santos / Itajaí / Paranaguá (Brazil)",
+    transitDays: "32–42 days",
+    totalWeeks: "10–14 weeks",
+    complianceNote: "Confirm RADAR import license, exact NCM/HS tax simulation, INMETRO regulated lighting/electrical items and regional 127V vs 220V/60Hz specs before deposit.",
     marketLink: "/markets/caribbean-latin-america"
   }
 ];
