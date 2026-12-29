@@ -61,7 +61,7 @@ export function getAllGuideSlugs(): string[] {
  * 这里只认这一种,避免把正文里的粗体误当成问题。
  */
 export function getGuideFaq(content: string): Array<{ question: string; answer: string }> {
-  const section = content.match(/^##\s+FAQ\s*$([\s\S]*?)(?=^##\s|\Z)/m);
+  const section = content.match(/^##\s+(?:FAQ|Frequently Asked Questions)\s*$([\s\S]*?)(?=^##\s|(?![\s\S]))/im);
   if (!section) return [];
 
   const items: Array<{ question: string; answer: string }> = [];
