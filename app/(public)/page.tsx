@@ -8,8 +8,8 @@ export async function generateMetadata(): Promise<Metadata> {
 
   return buildMetadata({
     description: {
-      en: "One-stop sourcing of building materials, furniture and lighting from China for overseas projects — factory QC, consolidation and Ghana delivery support.",
-      zh: "为海外项目从中国一站式采购建材、家具与灯具：工厂验货、集中拼柜装柜,并提供加纳本地交付支持。"
+      en: "26 years of dual expertise in building materials and international trade. One-stop interior design, Foshan factory sourcing, QC, container consolidation and worldwide export for global villas, hotels & developments — with full turnkey delivery in Ghana.",
+      zh: "26 年建材行业与国际贸易双经验。面向全球别墅、酒店与商业项目提供中国佛山一站式室内设计、源头工厂采购、验货拼柜与全球出口，并在加纳提供全包交钥匙交付。"
     },
     path: "/",
     locale

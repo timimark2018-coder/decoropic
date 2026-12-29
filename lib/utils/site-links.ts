@@ -2,8 +2,8 @@ import type { Locale } from "@/content/types";
 import { siteConfig } from "@/lib/utils/constants";
 
 const defaultWhatsAppMessage: Record<Locale, string> = {
-  en: "Hello Decoropic, I would like to discuss an interior project in Ghana.",
-  zh: "你好 Decoropic，我想咨询一个加纳室内项目。"
+  en: "Hello Decoropic, I would like to discuss an international interior & building materials project.",
+  zh: "你好 Decoropic，我想咨询一个海外室内设计与建材采购项目。"
 };
 
 // 站内路径加语言前缀。语言现在由 URL 决定(/zh/...)，所以中文页的内链必须

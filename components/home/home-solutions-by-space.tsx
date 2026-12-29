@@ -1,43 +1,23 @@
+import Image from "next/image";
 import Link from "next/link";
 import { homeContent } from "@/content/home";
 import type { Locale } from "@/content/types";
 import { t } from "@/lib/i18n/content";
+import { localizePath } from "@/lib/utils/site-links";
 import { HandDrawnLine, Reveal } from "@/components/ui";
 import { ActionLink } from "@/components/shared/action-link";
-import {
-  Home as HomeIcon,
-  Building,
-  Building2,
-  Briefcase,
-  UtensilsCrossed,
-  Store,
-  type LucideIcon
-} from "lucide-react";
 
 type Props = {
   locale: Locale;
 };
 
-// Home Solutions by Space v6.0 — Editorial space-type tease
-// Design philosophy:
-//   - Home page is a curated tease — six space types shown at a glance,
-//     each with a one-line quote in the owner's voice, then a decisive
-//     CTA to the Solutions page where full playbooks live.
-//   - Distinct from Why Choose Us (parallel reasons) and Our Services
-//     (linear timeline): this is a 3x2 icon grid with visual density.
-//   - Gold line-drawn icons (lucide-react, stroke 1.4) give the page
-//     its first non-typographic visual moment.
-//   - Large Playfair title, italic gold subtitle, hand-drawn gold wave,
-//     corner accent — same Editorial vocabulary as Hero / Brand Positioning /
-//     Why Choose Us / Our Services.
-//   - Primary CTA "Explore Solutions" routes to /solutions for full depth.
-const iconMap: Record<string, LucideIcon> = {
-  Home: HomeIcon,
-  Building,
-  Building2,
-  Briefcase,
-  UtensilsCrossed,
-  Store
+const SPACE_IMAGES: Record<string, string> = {
+  Home: "/images/diy-sourcing/hero-villa-salon.jpg",
+  Building: "/images/solutions/entrance-hall.jpg",
+  Building2: "/projects/09-accra-24-key-hotel-ffe/guestroom-main.webp",
+  Briefcase: "/images/solutions/study.jpg",
+  UtensilsCrossed: "/projects/11-accra-hotel-lobby-restaurant/buffet-dining.webp",
+  Store: "/images/products/doors-windows.jpg"
 };
 
 export function HomeSolutionsBySpace({ locale }: Props) {
@@ -46,192 +26,151 @@ export function HomeSolutionsBySpace({ locale }: Props) {
   return (
     <section
       id="home-solutions-by-space"
-      className="relative bg-[#efe7d9] pt-24 pb-24 lg:pt-32 lg:pb-32 overflow-hidden"
+      className="relative bg-[#f7f3ec] pt-24 pb-24 lg:pt-32 lg:pb-32 overflow-hidden"
     >
-      {/* Corner gold accent */}
       <div
         aria-hidden
         className="pointer-events-none absolute right-6 top-8 h-16 w-16 border-t border-r border-brand-gold/50 sm:right-12 sm:top-12 lg:top-16"
       />
 
       <div className="container-wide">
-        {/* Eyebrow */}
-        <Reveal>
-          <div className="flex items-center gap-3 text-brand-gold">
-            <span className="h-[2px] w-16 bg-brand-gold" />
-            <span
-              className="text-brand-gold"
-              style={{
-                fontSize: "0.78rem",
-                fontWeight: 700,
-                letterSpacing: "0.28em",
-                textTransform: "uppercase"
-              }}
-            >
-              {t(solutionsBySpace.eyebrow, locale)}
-            </span>
+        <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div className="max-w-[780px]">
+            <Reveal>
+              <div className="flex items-center gap-3 text-brand-gold">
+                <span className="h-[2px] w-16 bg-brand-gold" />
+                <span
+                  className="text-brand-gold"
+                  style={{
+                    fontSize: "0.78rem",
+                    fontWeight: 700,
+                    letterSpacing: "0.28em",
+                    textTransform: "uppercase"
+                  }}
+                >
+                  {t(solutionsBySpace.eyebrow, locale)}
+                </span>
+              </div>
+            </Reveal>
+
+            <Reveal delay={140}>
+              <h2
+                className="mt-7 text-brand-pine-dark"
+                style={{
+                  fontFamily: "var(--serif)",
+                  fontSize: "clamp(2.1rem, 4.6vw, 3.85rem)",
+                  fontWeight: 800,
+                  lineHeight: 1.07,
+                  letterSpacing: "-0.025em"
+                }}
+              >
+                {t(solutionsBySpace.title, locale)}
+              </h2>
+            </Reveal>
+
+            <Reveal delay={240}>
+              <div className="mt-7 max-w-[200px]">
+                <HandDrawnLine variant="wave" height={20} color="var(--brand-gold)" strokeWidth={1.4} />
+              </div>
+            </Reveal>
+
+            <Reveal delay={320}>
+              <p
+                className="mt-6 text-brand-pine-dark/80"
+                style={{
+                  fontFamily: "var(--serif)",
+                  fontSize: "clamp(1.1rem, 1.7vw, 1.4rem)",
+                  fontStyle: "italic",
+                  lineHeight: 1.45
+                }}
+              >
+                {t(solutionsBySpace.subtitle, locale)}
+              </p>
+            </Reveal>
           </div>
-        </Reveal>
 
-        {/* Title */}
-        <Reveal delay={180}>
-          <h2
-            className="mt-8 text-brand-pine-dark max-w-[820px]"
-            style={{
-              fontFamily: "var(--serif)",
-              fontSize: "clamp(2.25rem, 5vw, 4.5rem)",
-              fontWeight: 800,
-              lineHeight: 1.05,
-              letterSpacing: "-0.03em"
-            }}
-          >
-            {t(solutionsBySpace.title, locale)}
-          </h2>
-        </Reveal>
+          <Reveal delay={360}>
+            <ActionLink href={solutionsBySpace.ctaHref} variant="primary" locale={locale}>
+              {t(solutionsBySpace.ctaLabel, locale)}
+            </ActionLink>
+          </Reveal>
+        </div>
 
-        {/* Hand-drawn gold wave line */}
-        <Reveal delay={440}>
-          <div className="mt-10 max-w-[220px]">
-            <HandDrawnLine
-              variant="wave"
-              height={24}
-              color="var(--brand-gold)"
-              strokeWidth={1.4}
-            />
-          </div>
-        </Reveal>
-
-        {/* H2 keyword line — "house & hotel decoration in Ghana" */}
-        <Reveal delay={600}>
-          <h2
-            className="mt-10 text-brand-pine-dark max-w-[860px]"
-            style={{
-              fontFamily: "var(--serif)",
-              fontSize: "clamp(1.25rem, 2vw, 1.75rem)",
-              fontWeight: 700,
-              lineHeight: 1.3,
-              letterSpacing: "-0.01em"
-            }}
-          >
-            {t(solutionsBySpace.subtitle, locale)}
-          </h2>
-        </Reveal>
-
-        {/* Subtitle detail — italic gold */}
-        <Reveal delay={750}>
-          <p
-            className="mt-4 text-brand-gold max-w-[780px]"
-            style={{
-              fontFamily: "var(--serif)",
-              fontSize: "clamp(1.0625rem, 1.6vw, 1.375rem)",
-              fontWeight: 400,
-              fontStyle: "italic",
-              lineHeight: 1.4,
-              letterSpacing: "-0.005em"
-            }}
-          >
-            {t(solutionsBySpace.subtitleDetail, locale)}
-          </p>
-        </Reveal>
-
-        {/* 3x2 space-type grid */}
-        <div className="mt-20 grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-3 lg:gap-12">
+        {/* 3x2 Unobstructed Architectural Space Cards (clean text below each photo) */}
+        <div className="mt-14 grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3">
           {solutionsBySpace.items.map((item, idx) => {
-            const Icon = iconMap[item.icon] ?? HomeIcon;
             const number = String(idx + 1).padStart(2, "0");
+            const imgSrc = SPACE_IMAGES[item.icon] ?? "/images/home/home-hero.jpg";
+            const href =
+              "href" in item && item.href
+                ? localizePath(item.href, locale)
+                : localizePath("/solutions", locale);
             return (
-              <Reveal key={item.title.en} delay={900 + idx * 120}>
-                <div className="flex flex-col items-start">
-                  {/* Icon */}
-                  <div className="text-brand-gold">
-                    <Icon size={48} strokeWidth={1.4} />
+              <Reveal key={item.title.en} delay={150 + idx * 75}>
+                <Link
+                  href={href}
+                  className="group flex h-full flex-col overflow-hidden rounded-xl border border-brand-pine-dark/10 bg-white shadow-sm transition-all hover:border-brand-gold/60 hover:shadow-md"
+                >
+                  <div className="relative aspect-[16/10] w-full overflow-hidden bg-brand-pine-dark/5">
+                    <Image
+                      src={imgSrc}
+                      alt={t(item.title, locale)}
+                      fill
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                      className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+                    />
                   </div>
-
-                  {/* Number */}
-                  <span
-                    className="mt-6 text-brand-gold"
-                    style={{
-                      fontFamily: "var(--serif)",
-                      fontSize: "1rem",
-                      fontWeight: 700,
-                      letterSpacing: "0.12em"
-                    }}
-                  >
-                    {number}
-                  </span>
-
-                  {/* Title */}
-                  <h3
-                    className="mt-3 text-brand-pine-dark"
-                    style={{
-                      fontFamily: "var(--serif)",
-                      fontSize: "clamp(1.25rem, 1.8vw, 1.625rem)",
-                      fontWeight: 700,
-                      lineHeight: 1.25,
-                      letterSpacing: "-0.015em"
-                    }}
-                  >
-                    {t(item.title, locale)}
-                  </h3>
-
-                  {/* Quote — italic pine-dark */}
-                  <p
-                    className="mt-4 text-brand-pine-dark/75"
-                    style={{
-                      fontFamily: "var(--serif)",
-                      fontSize: "1.0625rem",
-                      fontWeight: 400,
-                      fontStyle: "italic",
-                      lineHeight: 1.5,
-                      letterSpacing: "-0.005em"
-                    }}
-                  >
-                    {t(item.quote, locale)}
-                  </p>
-
-                  {/* Keyword CTA for villas / hotels */}
-                  {"href" in item && item.href && "ctaLabel" in item && item.ctaLabel && (
-                    <Link
-                      href={item.href as string}
-                      className="mt-4 text-brand-gold hover:text-brand-pine-dark transition-colors"
-                      style={{ fontSize: "0.78rem", fontWeight: 700, letterSpacing: "0.18em", textTransform: "uppercase" }}
+                  <div className="flex flex-1 flex-col p-6">
+                    <div className="mb-2.5 flex items-center gap-3">
+                      <span
+                        className="text-brand-gold"
+                        style={{
+                          fontFamily: "var(--serif)",
+                          fontSize: "0.95rem",
+                          fontWeight: 700,
+                          letterSpacing: "0.12em"
+                        }}
+                      >
+                        {number}
+                      </span>
+                      <span className="h-px flex-1 bg-brand-gold/30" />
+                    </div>
+                    <h3
+                      className="text-brand-pine-dark transition-colors group-hover:text-brand-gold"
+                      style={{
+                        fontFamily: "var(--serif)",
+                        fontSize: "1.35rem",
+                        fontWeight: 700,
+                        lineHeight: 1.25
+                      }}
                     >
-                      {t(item.ctaLabel as { en: string; zh: string }, locale)}
-                    </Link>
-                  )}
-                </div>
+                      {t(item.title, locale)}
+                    </h3>
+                    <p
+                      className="mt-2 text-brand-pine-dark/70 italic"
+                      style={{ fontFamily: "var(--serif)", fontSize: "0.98rem", lineHeight: 1.5 }}
+                    >
+                      {t(item.quote, locale)}
+                    </p>
+                    {"ctaLabel" in item && item.ctaLabel && (
+                      <span
+                        className="mt-auto pt-4 inline-block text-brand-gold transition-colors group-hover:text-brand-pine-dark"
+                        style={{
+                          fontSize: "0.72rem",
+                          fontWeight: 700,
+                          letterSpacing: "0.18em",
+                          textTransform: "uppercase"
+                        }}
+                      >
+                        {t(item.ctaLabel, locale)}
+                      </span>
+                    )}
+                  </div>
+                </Link>
               </Reveal>
             );
           })}
         </div>
-
-        {/* Primary CTA + tagline */}
-        <Reveal delay={900 + 6 * 120 + 200}>
-          <div className="mt-20 flex flex-col items-center gap-6 lg:mt-28">
-            <ActionLink
-              href={solutionsBySpace.ctaHref}
-              variant="primary"
-              locale={locale}
-            >
-              {t(solutionsBySpace.ctaLabel, locale)}
-            </ActionLink>
-
-            {/* Tagline under CTA */}
-            <p
-              className="text-center text-brand-pine-dark/75 max-w-[540px]"
-              style={{
-                fontFamily: "var(--serif)",
-                fontSize: "1rem",
-                fontWeight: 400,
-                fontStyle: "italic",
-                lineHeight: 1.6,
-                letterSpacing: "-0.005em"
-              }}
-            >
-              {t(solutionsBySpace.tagline, locale)}
-            </p>
-          </div>
-        </Reveal>
       </div>
     </section>
   );

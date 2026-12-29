@@ -19,8 +19,8 @@ export const siteNavContent = {
   } satisfies CtaLink,
   footer: {
     tagline: {
-      en: "One-stop interior solutions for project clients in Ghana.",
-      zh: "面向加纳项目客户的一站式室内装饰解决方案。"
+      en: "26 years in building materials & international trade — one-stop interior solutions for global projects.",
+      zh: "26 年建材行业与国际贸易双经验 —— 面向全球项目的一站式室内装饰与建材供应解决方案。"
     },
     quickLinksTitle: {
       en: "Quick Links",

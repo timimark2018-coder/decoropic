@@ -1,5 +1,6 @@
 export { HomeHero } from "./home-hero";
 export { HomeBrandPositioning } from "./home-brand-positioning";
+export { HomeFeaturedProjects } from "./home-featured-projects";
 export { HomeWhyChooseUs } from "./home-why-choose-us";
 export { HomeOurServices } from "./home-our-services";
 export { HomeEstimatorSection } from "./home-estimator-section";

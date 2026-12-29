@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { homeContent } from "@/content/home";
 import type { Locale } from "@/content/types";
 import { t } from "@/lib/i18n/content";
@@ -7,47 +8,43 @@ type Props = {
   locale: Locale;
 };
 
-// Home Brand Positioning v3.0 — Editorial Breakout
-// Design philosophy:
-//   - Two-column asymmetric grid (2fr narrative : 1fr data pillars).
-//   - Left: eyebrow + oversized Playfair title with gold italic "to"
-//     connector (echoes Hero v2.5's gold italic "interior solutions").
-//   - Gold hand-drawn wave line (continues Hero vocabulary).
-//   - Pull quote in Playfair italic gold — the counter-punch against
-//     "just a supplier" market perception.
-//   - Body rhythm: short punchy opening, medium mid-weight coordination
-//     sentences, then three short time-asset statements to close.
-//   - Right: three oversized Playfair numerals (6 / 4 / 20) — evidence
-//     of depth, breadth, and longevity.
-//   - Corner gold accent (top-right, mirrors Hero) binds the two sections
-//     into one Editorial system.
+const BRAND_METRICS = [
+  {
+    value: "26",
+    label: { en: "Years · Building Materials & Global Trade", zh: "年建材行业与国际贸易双经验" }
+  },
+  {
+    value: "1,000+",
+    label: { en: "Vetted Foshan & Guangdong Factories", zh: "家佛山及广东严选合作工厂" }
+  },
+  {
+    value: "30+",
+    label: { en: "Countries & Markets Shipped", zh: "个全球出口与服务市场" }
+  },
+  {
+    value: "200+",
+    label: { en: "Projects Delivered Worldwide", zh: "全球交付住宅与酒店项目" }
+  }
+] as const;
+
 export function HomeBrandPositioning({ locale }: Props) {
   const { brandPositioning } = homeContent;
-
-  const brandEyebrow =
-    locale === "zh" ? "品牌立场" : "Brand positioning";
-
-  // Split the English title on " to " for gold italic mid-word treatment.
-  // Chinese uses a parallel split on "，到" to achieve similar visual beat.
+  const brandEyebrow = locale === "zh" ? "品牌立场 · 26 年双经验底蕴" : "Brand Positioning · 26 Years Dual Expertise";
   const titleText = t(brandPositioning.title, locale);
   const titleParts =
-    locale === "zh"
-      ? splitTitleChinese(titleText)
-      : splitTitleEnglish(titleText);
+    locale === "zh" ? splitTitleChinese(titleText) : splitTitleEnglish(titleText);
 
   return (
     <section
       id="home-brand-positioning"
       className="relative bg-[#f7f3ec] pt-24 pb-24 lg:pt-32 lg:pb-32 overflow-hidden"
     >
-      {/* Corner gold accent — mirrors Hero v2.5 */}
       <div
         aria-hidden
         className="pointer-events-none absolute right-6 top-8 h-16 w-16 border-t border-r border-brand-gold/50 sm:right-12 sm:top-12 lg:top-16"
       />
 
       <div className="container-wide">
-        {/* Eyebrow */}
         <Reveal>
           <div className="flex items-center gap-3 text-brand-gold">
             <span className="h-[2px] w-16 bg-brand-gold" />
@@ -65,137 +62,146 @@ export function HomeBrandPositioning({ locale }: Props) {
           </div>
         </Reveal>
 
-        {/* Main grid — 2fr narrative : 1fr data pillars */}
-        <div className="mt-12 grid grid-cols-1 gap-12 lg:grid-cols-[2fr_1fr] lg:gap-20">
-          {/* Left column — narrative */}
-          <div className="max-w-[720px]">
-            {/* Title with gold italic connector */}
+        {/* Asymmetric editorial narrative + 2-photo Foshan-to-World visual diptych */}
+        <div className="mt-12 grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-14">
+          {/* Left narrative (6 cols) */}
+          <div className="lg:col-span-6">
             <Reveal delay={120}>
               <h2
                 className="text-brand-pine-dark"
                 style={{
                   fontFamily: "var(--serif)",
-                  fontSize: "clamp(2.25rem, 5.5vw, 4.5rem)",
+                  fontSize: "clamp(2.1rem, 4.4vw, 3.65rem)",
                   fontWeight: 800,
-                  lineHeight: 1.05,
-                  letterSpacing: "-0.03em"
+                  lineHeight: 1.07,
+                  letterSpacing: "-0.025em"
                 }}
               >
                 {titleParts.before}
-                <span
-                  className="text-brand-gold"
-                  style={{ fontWeight: 400, fontStyle: "italic" }}
-                >
+                <span className="text-brand-gold" style={{ fontWeight: 400, fontStyle: "italic" }}>
                   {titleParts.connector}
                 </span>
                 {titleParts.after}
               </h2>
             </Reveal>
 
-            {/* Hand-drawn gold wave line */}
-            <Reveal delay={280}>
-              <div className="mt-10 max-w-[240px]">
-                <HandDrawnLine
-                  variant="wave"
-                  height={24}
-                  color="var(--brand-gold)"
-                  strokeWidth={1.4}
-                />
+            <Reveal delay={240}>
+              <div className="mt-8 max-w-[220px]">
+                <HandDrawnLine variant="wave" height={22} color="var(--brand-gold)" strokeWidth={1.4} />
               </div>
             </Reveal>
 
-            {/* Pull quote — Playfair italic gold */}
-            <Reveal delay={440}>
+            <Reveal delay={340}>
               <blockquote
-                className="mt-10 text-brand-gold"
+                className="mt-8 text-brand-gold"
                 style={{
                   fontFamily: "var(--serif)",
-                  fontSize: "clamp(1.5rem, 2.8vw, 2.25rem)",
+                  fontSize: "clamp(1.35rem, 2.2vw, 1.9rem)",
                   fontWeight: 400,
                   fontStyle: "italic",
-                  lineHeight: 1.3,
-                  letterSpacing: "-0.015em"
+                  lineHeight: 1.35
                 }}
               >
-                <span
-                  aria-hidden
-                  className="text-brand-gold/50 mr-1"
-                  style={{ fontStyle: "normal" }}
-                >
-                  “
-                </span>
-                {t(brandPositioning.pullQuote, locale)}
-                <span
-                  aria-hidden
-                  className="text-brand-gold/50 ml-1"
-                  style={{ fontStyle: "normal" }}
-                >
-                  ”
-                </span>
+                “{t(brandPositioning.pullQuote, locale)}”
               </blockquote>
             </Reveal>
 
-            {/* Divider */}
-            <Reveal delay={600}>
-              <div className="mt-10 h-px w-20 bg-brand-pine-dark/20" />
-            </Reveal>
-
-            {/* Body */}
-            <Reveal delay={740}>
-              <p className="mt-8 text-base leading-[1.8] text-brand-pine-dark/85 sm:text-lg sm:leading-[1.85]">
+            <Reveal delay={440}>
+              <p className="mt-6 text-base leading-[1.8] text-brand-pine-dark/80 sm:text-[1.03rem]">
                 {t(brandPositioning.body, locale)}
               </p>
             </Reveal>
           </div>
 
-          {/* Right column — 3 data pillars */}
-          <div className="flex flex-col gap-10 lg:pt-4">
-            {brandPositioning.stats.map((stat, idx) => (
-              <Reveal key={stat.value + stat.label.en} delay={360 + idx * 180}>
-                <div className="flex flex-col">
+          {/* Right visual diptych (6 cols): Foshan Source + Delivered Overseas Luxury */}
+          <div className="lg:col-span-6">
+            <div className="grid grid-cols-1 gap-5 sm:grid-cols-12">
+              <Reveal delay={220} className="sm:col-span-7">
+                <figure>
+                  <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-brand-gold/30 shadow-[0_18px_45px_rgba(17,40,36,0.12)]">
+                    <Image
+                      src="/images/diy-sourcing/foshan-material-salon.jpg"
+                      alt={
+                        locale === "zh"
+                          ? "Decoropic 佛山总部主材对标室：石材、胡桃木作、黄铜五金与深化图纸"
+                          : "Decoropic Foshan material salon aligning stone, walnut millwork, brass hardware and CAD drawings"
+                      }
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 32vw"
+                      className="object-cover"
+                    />
+                  </div>
+                  <figcaption className="mt-2.5 text-xs font-semibold uppercase tracking-[0.16em] text-brand-gold">
+                    {locale === "zh" ? "01 · 佛山源头总部主材选样室" : "01 · Foshan Sourcing Hub"}
+                  </figcaption>
+                </figure>
+              </Reveal>
+
+              <Reveal delay={360} className="sm:col-span-5 sm:mt-10">
+                <figure>
+                  <div className="relative aspect-[4/5] w-full overflow-hidden rounded-xl border border-brand-gold/30 shadow-[0_18px_45px_rgba(17,40,36,0.12)]">
+                    <Image
+                      src="/images/diy-sourcing/hero-villa-salon.jpg"
+                      alt={
+                        locale === "zh"
+                          ? "采用佛山一站式整案材料交付的海外现代别墅客厅实景"
+                          : "Completed overseas luxury villa interior delivered with coordinated Foshan architectural finishes"
+                      }
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 24vw"
+                      className="object-cover"
+                    />
+                  </div>
+                  <figcaption className="mt-2.5 text-xs font-semibold uppercase tracking-[0.16em] text-brand-gold">
+                    {locale === "zh" ? "02 · 全球海外实景交付" : "02 · Global Site Delivery"}
+                  </figcaption>
+                </figure>
+              </Reveal>
+            </div>
+          </div>
+        </div>
+
+        {/* Bottom Horizontal 4-Metric Monumental Bar */}
+        <div className="mt-16 grid grid-cols-2 gap-8 border-t border-brand-gold/30 pt-12 lg:mt-20 lg:grid-cols-4 lg:gap-10">
+          {BRAND_METRICS.map((stat, idx) => (
+            <Reveal key={stat.value + stat.label.en} delay={240 + idx * 100}>
+              <div className="flex flex-col">
+                <span
+                  className="text-brand-pine-dark leading-none"
+                  style={{
+                    fontFamily: "var(--serif)",
+                    fontSize: "clamp(2.75rem, 5vw, 4.5rem)",
+                    fontWeight: 800,
+                    letterSpacing: "-0.04em"
+                  }}
+                >
+                  {stat.value}
+                </span>
+                <div className="mt-3 flex items-center gap-2.5">
+                  <span className="h-px w-7 bg-brand-gold shrink-0" />
                   <span
-                    className="text-brand-pine-dark leading-none"
+                    className="text-brand-pine-dark/75"
                     style={{
-                      fontFamily: "var(--serif)",
-                      fontSize: "clamp(4.5rem, 9vw, 8rem)",
-                      fontWeight: 800,
-                      letterSpacing: "-0.04em"
+                      fontSize: "0.7rem",
+                      fontWeight: 700,
+                      letterSpacing: "0.2em",
+                      textTransform: "uppercase",
+                      lineHeight: 1.45
                     }}
                   >
-                    {stat.value}
+                    {locale === "zh" ? stat.label.zh : stat.label.en}
                   </span>
-                  <div className="mt-3 flex items-center gap-3">
-                    <span className="h-px w-10 bg-brand-gold" />
-                    <span
-                      className="text-brand-pine-dark/75"
-                      style={{
-                        fontSize: "0.7rem",
-                        fontWeight: 700,
-                        letterSpacing: "0.26em",
-                        textTransform: "uppercase"
-                      }}
-                    >
-                      {t(stat.label, locale)}
-                    </span>
-                  </div>
                 </div>
-              </Reveal>
-            ))}
-          </div>
+              </div>
+            </Reveal>
+          ))}
         </div>
       </div>
     </section>
   );
 }
 
-// Helpers — split the title so we can render "to" (or Chinese "，到") in gold italic.
-// If the expected split marker is not found, we render the whole title as a
-// single dark block (degrade gracefully rather than error).
-function splitTitleEnglish(text: string): {
-  before: string;
-  connector: string;
-  after: string;
-} {
+function splitTitleEnglish(text: string): { before: string; connector: string; after: string } {
   const marker = " to ";
   const idx = text.indexOf(marker);
   if (idx === -1) return { before: text, connector: "", after: "" };
@@ -206,11 +212,7 @@ function splitTitleEnglish(text: string): {
   };
 }
 
-function splitTitleChinese(text: string): {
-  before: string;
-  connector: string;
-  after: string;
-} {
+function splitTitleChinese(text: string): { before: string; connector: string; after: string } {
   const marker = "，到";
   const idx = text.indexOf(marker);
   if (idx === -1) return { before: text, connector: "", after: "" };

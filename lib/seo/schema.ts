@@ -56,8 +56,8 @@ export function organizationSchema(locale: Locale = "en") {
   const baseUrl = siteConfig.siteUrl;
   const description =
     locale === "zh"
-      ? "Decoropic（佛山豪斯特进出口有限公司）依托佛山及广东 1,000+ 合作工厂，为全球酒店、别墅与公寓项目提供远程设计选品、佛山验货拼柜与全球出口，并在加纳提供含现场测量与施工安装的全包交钥匙交付。"
-      : "Decoropic (Foshan Home Style Import & Export Co., Ltd.) is a Foshan-based building materials and hotel FF&E project sourcing partner serving overseas hotels, villas and apartments worldwide. We manage remote design/BOQ specification, procurement across 1,000+ Guangdong factories, pre-shipment warehouse QC, multi-category 20GP/40HQ consolidation and export paperwork globally, with full turnkey on-site installation available exclusively in Ghana.";
+      ? "Decoropic（佛山豪斯特进出口有限公司）深耕建材行业与国际贸易双领域 26 年，依托佛山及广东 1,000+ 合作工厂，为全球 30+ 国家与市场的酒店、别墅与公寓项目提供远程设计选品、佛山验货拼柜与全球出口，并在加纳提供含现场测量与施工安装的全包交钥匙交付。"
+      : "Decoropic (Foshan Home Style Import & Export Co., Ltd.) brings 26 years of dual expertise in China's building-materials industry and international trade, serving overseas hotels, villas and developments across 30+ markets worldwide. We manage remote design/BOQ specification, procurement across 1,000+ Guangdong factories, pre-shipment warehouse QC, multi-category 20GP/40HQ consolidation and export paperwork globally, with full turnkey on-site installation available exclusively in Ghana.";
 
   return {
     "@context": "https://schema.org",

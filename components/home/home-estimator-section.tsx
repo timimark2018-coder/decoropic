@@ -28,7 +28,7 @@ export function HomeEstimatorSection({ locale }: HomeEstimatorSectionProps) {
   return (
     <section
       id="estimator"
-      className="relative bg-[#f7f3ec] pt-24 pb-24 lg:pt-32 lg:pb-32 overflow-hidden scroll-mt-32"
+      className="relative bg-[#efe7d9] pt-24 pb-24 lg:pt-32 lg:pb-32 overflow-hidden scroll-mt-32"
     >
       {/* Corner gold accent — mirrors Hero / Brand Positioning /
           Why Choose Us / Our Services / Solutions by Space */}

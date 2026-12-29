@@ -2,10 +2,11 @@ import type { Locale } from "@/content/types";
 import {
   HomeHero,
   HomeBrandPositioning,
-  HomeWhyChooseUs,
-  HomeOurServices,
-  HomeEstimatorSection,
+  HomeFeaturedProjects,
   HomeSolutionsBySpace,
+  HomeOurServices,
+  HomeWhyChooseUs,
+  HomeEstimatorSection,
   HomeProductBridge,
   HomeGlobalSourcing,
   HomeFinalCta
@@ -20,10 +21,11 @@ export async function HomePage({ locale }: HomePageProps) {
     <>
       <HomeHero locale={locale} />
       <HomeBrandPositioning locale={locale} />
-      <HomeWhyChooseUs locale={locale} />
-      <HomeOurServices locale={locale} />
-      <HomeEstimatorSection locale={locale} />
+      <HomeFeaturedProjects locale={locale} />
       <HomeSolutionsBySpace locale={locale} />
+      <HomeOurServices locale={locale} />
+      <HomeWhyChooseUs locale={locale} />
+      <HomeEstimatorSection locale={locale} />
       <HomeProductBridge locale={locale} />
       <HomeGlobalSourcing locale={locale} />
       <HomeFinalCta locale={locale} />

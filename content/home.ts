@@ -3,59 +3,69 @@ import type { CtaLink, LocalizedText } from "@/content/types";
 export const homeContent = {
   hero: {
     eyebrow: {
-      en: "One-Stop Interior Solutions",
-      zh: "一站式室内装饰解决方案"
+      en: "26 Years · Building Materials & International Trade",
+      zh: "26 年建材行业与国际贸易双经验"
     },
     title: {
-      en: "One-Stop Interior Solutions for Projects in Ghana",
-      zh: "加纳项目的一站式室内装饰解决方案"
+      en: "One-Stop Interior Solutions & China Sourcing for Global Projects",
+      zh: "面向全球项目的一站式室内设计与中国建材供应"
     },
     subtitle: {
-      en: "From local site measurement and budget-led premium design to coordinated multi-category sourcing, shipment planning and on-site installation guidance in Ghana, we help developers, designers, wholesalers and commercial buyers move projects forward more efficiently.",
-      zh: "从当地现场测量、按目标预算进行高端方案设计，到多品类产品整合、出货组织及加纳现场指导安装，我们帮助地产商、设计师、批发商及商业项目客户更高效地推进项目落地。"
+      en: "Backed by 26 years of dual expertise in China's building-materials industry and international trade, we unite budget-led design, Foshan factory sourcing, pre-shipment QC and container consolidation for villas, hotels and developments worldwide — with full turnkey installation in Ghana.",
+      zh: "深耕建材行业与国际贸易双领域 26 年，我们面向全球别墅、酒店与商业项目提供预算导向设计、佛山源头多品类采购、驻厂验货与集货拼柜全球出口，并在加纳提供含现场施工安装的全包落地服务。"
     },
     tags: [
-      { en: "Local Site Measurement", zh: "当地现场测量" },
+      { en: "26 Years Dual Expertise", zh: "26 年建材与国贸双经验" },
       { en: "Budget-Led Premium Design", zh: "预算导向高端设计" },
-      { en: "Multi-Category Sourcing", zh: "多品类整合供应" },
-      { en: "Ghana On-Site Guidance", zh: "加纳现场指导安装" }
+      { en: "1,000+ Vetted Factories", zh: "1,000+ 严选源头工厂" },
+      { en: "Worldwide Export & Ghana Turnkey", zh: "全球出口 · 加纳全包交付" }
     ] satisfies LocalizedText[],
     ctas: [
       { label: { en: "Start Your Project", zh: "开始您的项目" }, href: "/contact" },
-      { label: { en: "Browse Products", zh: "浏览产品" }, href: "/products" },
-      { label: { en: "Estimate Budget", zh: "预算测算" }, href: "/estimator" }
+      { label: { en: "Estimate Budget", zh: "60 秒预算测算" }, href: "/estimator" },
+      { label: { en: "China Sourcing", zh: "来华采购协助" }, href: "/source-from-china/diy-sourcing-assistance" },
+      { label: { en: "Browse Products", zh: "浏览产品" }, href: "/products" }
     ] satisfies CtaLink[],
     stats: [
-      { value: "6", label: { en: "Core service stages", zh: "核心服务阶段" } },
-      { value: "Multi", label: { en: "Category coordination", zh: "多品类整合" } },
-      { value: "Ghana", label: { en: "Local execution support", zh: "本地执行支持" } }
+      { value: "26", label: { en: "Years in materials & trade", zh: "年建材与国际贸易双经验" } },
+      { value: "30+", label: { en: "Countries & markets served", zh: "个出口服务国家与市场" } },
+      { value: "200+", label: { en: "Projects delivered worldwide", zh: "全球交付住宅与工程项目" } }
     ]
   },
   brandPositioning: {
     title: {
-      en: "From Early Planning to On-Site Delivery",
-      zh: "从前期测量与设计，到产品落地与现场支持"
+      en: "From Foshan Factory Floor to Global Project Delivery",
+      zh: "从佛山制造源头，到全球项目落地"
     },
     pullQuote: {
-      en: "The project doesn't end when the container lands.",
-      zh: "项目不在集装箱靠岸的那一刻结束。"
+      en: "The project doesn't end when the container sails.",
+      zh: "项目交付，远不止于集装箱装船离港。"
     },
     body: {
-      en: "For most, \"supply\" ends at the dock. For us, it's where the real work begins. We measure before we source. We coordinate across furniture, lighting, stone, doors, bathroom and finishes so one project speaks in one voice. We plan shipments around your build calendar, not around our warehouse. And on installation day in Accra, someone from Decoropic is there — not to sell, but to make sure what was drawn is what actually stands. Twenty-six years of international trade. Twenty years on the ground in Ghana. One team across both.",
-      zh: "对大多数人来说，\"供货\"止于港口。对我们来说，这里才是项目真正开始的地方。我们先测量，再订货；把家具、灯饰、石材、门类、卫浴和饰面协调成一个项目、一个声音；按你的工程节奏安排出货，不是按我们仓库的节奏；到加纳现场安装那天，Decoropic 的人在场——不是为了卖东西，是为了确认图纸上的东西真的站住了。二十六年国际贸易。二十年加纳深耕。一支团队贯穿前后。"
+      en: "Most suppliers know either materials or export logistics — rarely both. For 26 years, Decoropic has built deep dual expertise across China's building-materials industry and cross-border international trade. From our Foshan sourcing headquarters, we coordinate technical design, 1,000+ vetted factories, pre-shipment quality control and multi-category container consolidation for villas, boutique hotels and developments across Africa, Australia, the Middle East, Southeast Asia, the Caribbean and beyond — supported worldwide with room-coded English CAD installation drawings and remote engineering guidance, and backed by 20 years of hands-on turnkey delivery in Ghana.",
+      zh: "大多数供应商只懂单品类材料，或只懂外贸物流——很少能将两者真正打通。26 年来，Decoropic 深耕建材制造行业与国际贸易双领域，以佛山总部为枢纽，为非洲、澳大利亚、中东、东南亚、加勒比及欧美等全球别墅、精品酒店与商业项目统筹深化设计、1,000+ 严选源头工厂、驻厂质检与多品类集货拼柜；面向全球交付按房号编码的英文 CAD 安装图纸与远程工程指导，并依托加纳 20 年实战团队提供本地全包落地标杆。"
     },
     stats: [
       {
-        value: "6",
-        label: { en: "Core service stages", zh: "核心服务环节" }
+        value: "26",
+        label: {
+          en: "Years · Building Materials & Global Trade",
+          zh: "年建材行业与国际贸易双经验"
+        }
       },
       {
-        value: "3",
-        label: { en: "Business pillars", zh: "业务板块" }
+        value: "30+",
+        label: {
+          en: "Countries & Markets Shipped",
+          zh: "个全球出口与服务市场"
+        }
       },
       {
-        value: "20",
-        label: { en: "Years in Ghana", zh: "加纳深耕年数" }
+        value: "200+",
+        label: {
+          en: "Projects Delivered Worldwide",
+          zh: "全球交付别墅与酒店项目"
+        }
       }
     ]
   },
@@ -65,42 +75,42 @@ export const homeContent = {
       zh: "为什么选择 Decoropic"
     },
     title: {
-      en: "Six reasons clients trust us with their projects.",
-      zh: "客户把项目交给我们，有六个理由。"
+      en: "Six reasons global clients trust us with their projects.",
+      zh: "全球客户把项目交给我们，有六个核心理由。"
     },
     subtitle: {
-      en: "We don't sell products to Ghana. We deliver projects in Ghana.",
-      zh: "我们不是把产品卖到加纳——我们在加纳交付项目。"
+      en: "We don't just export loose products. We engineer complete cross-border project delivery.",
+      zh: "我们不只是出口零散单品——我们交付经得起跨国落地考验的完整项目。"
     },
     items: [
       {
         title: {
-          en: "We don't quote furniture. We quote projects.",
-          zh: "我们不是报家具——我们报的是整个项目。"
+          en: "26 years of dual expertise in building materials and international trade.",
+          zh: "26 年建材行业与国际贸易双经验沉淀。"
         },
         body: {
-          en: "Furniture, lighting, stone, doors, bathroom, finishes — not a line-item sheet, but one project speaking in one voice.",
-          zh: "家具、灯饰、石材、门类、卫浴、饰面——不是一份单品清单，是一个项目的完整声音。"
+          en: "We understand porcelain calibres, thermal-break aluminium profiles and moisture-resistant joinery just as deeply as Incoterms, export compliance, container weight-volume planning and destination standards — turning factory capability into reliable overseas delivery.",
+          zh: "我们既精通瓷砖色号、系统门窗壁厚与防潮定制木作工艺，又深谙国际贸易条款、出口合规单证、精细配柜装柜与各国水电标准——把中国源头制造实力稳妥转化为全球项目交付。"
         }
       },
       {
         title: {
-          en: "We start with your drawing. Not our catalog.",
-          zh: "我们从你的图纸开始——不是从我们的目录。"
+          en: "We don't quote loose SKUs. We coordinate whole projects.",
+          zh: "我们不只报单品——我们统筹整个项目。"
         },
         body: {
-          en: "Drawings, budget, style, timeline — we understand the structure of your project first, then talk about products.",
-          zh: "图纸、预算、风格、交期——先懂你的项目结构，再谈产品选型。仓库有什么不是起点。"
+          en: "Tiles, stone, cabinetry, doors, windows, sanitaryware, lighting and furniture — not a dozen disconnected invoices, but one unified specification speaking in one architectural voice.",
+          zh: "瓷砖、石材、定制柜、门窗、卫浴、灯饰与家具——不是十几张互不衔接的零散发票，而是风格、尺寸与交期高度统一的一整套方案。"
         }
       },
       {
         title: {
-          en: "What reads on paper may not stand in Accra.",
-          zh: "图纸上合理的尺寸，未必能在阿克拉落地。"
+          en: "We start with your drawings and local standards. Not a generic catalog.",
+          zh: "我们从您的图纸与目的国标准出发，而非照搬通用目录。"
         },
         body: {
-          en: "The gaps between drawings and Ghana site conditions are where projects pay their hidden costs. We resolve them before orders ship.",
-          zh: "图纸尺寸和加纳现场条件之间的误差，藏着项目最常见的隐性代价。我们在订货之前把它先解决。"
+          en: "Architectural layouts, destination voltage (110V/220V, 50/60Hz), plumbing rough-ins, climate demands and build schedule — we align technical details before production begins so costly site surprises never ship.",
+          zh: "建筑平面、目的国电压频率（110V/220V）、给排水节点、气候耐候性及工期节奏——我们在排产前完成全维度技术校核，从源头避免海外工地返工。"
         }
       },
       {
@@ -109,28 +119,28 @@ export const homeContent = {
           zh: "预算不是天花板，是起跑线。"
         },
         body: {
-          en: "We treat budget as the decision about where to invest fully and where to restrain — not as a constraint on ambition.",
-          zh: "我们把预算当作\"哪里要顶级、哪里要克制\"的决策起点——不是限制创意的天花板。"
+          en: "We treat budget as the clear engineering decision about where to invest in signature finishes and where to stay disciplined — backed by multi-tier factory benchmarking.",
+          zh: "我们把预算当作“哪里投入视觉核心、哪里保持理性克制”的科学决策起点，依托多档位源头工厂对标让每一分预算花在刀刃上。"
         }
       },
       {
         title: {
-          en: "On installation day, someone from us is standing there.",
-          zh: "到安装那一天，我们的人站在现场。"
+          en: "Pre-shipment QC and room-coded packing before a single crate sails.",
+          zh: "每一箱货离港前，皆经驻厂验货与按房号英文编码。"
         },
         body: {
-          en: "On Ghana installation day, a Decoropic person is on site — not to sell, but to make sure what was drawn actually stands.",
-          zh: "到加纳安装那一天，Decoropic 的人在场——不为销售，为确认图纸上的东西真的站住了。"
+          en: "Every batch is inspected in Foshan against sealed master samples, consolidated into full-cube containers with fumigated crating, and delivered worldwide with English CAD shop drawings and live remote video guidance — plus on-site turnkey teams in Ghana.",
+          zh: "大货完工后逐厂对照签字封样实拍验货，统一入佛山总仓熏蒸加固配柜；面向全球配套按房号英文贴标、CAD 安装图及远程视频指导，加纳项目更享本地驻场团队全程施工落地。"
         }
       },
       {
         title: {
-          en: "One team across five voices of the project.",
-          zh: "一支团队，贯穿项目的五种声音。"
+          en: "One accountable partner across five voices of the project.",
+          zh: "一支团队，贯穿跨国项目的五方协同。"
         },
         body: {
-          en: "Owner, designer, contractor, buyer, supplier — we reduce communication drift across all five so the project speaks in one voice.",
-          zh: "业主、设计师、施工方、采购方、供应方——我们让这五方之间的沟通偏差降到最低，让项目只说一个声音。"
+          en: "Owner, architect, contractor, buyer and factories — our bilingual Foshan and international desks keep all five aligned from first drawing to final handover.",
+          zh: "业主、建筑设计师、施工方、采购方与源头工厂——我们的双语团队让五方信息同频共振，大幅降低跨国跨时区沟通偏差。"
         }
       }
     ]
@@ -141,92 +151,92 @@ export const homeContent = {
       zh: "我们的服务"
     },
     title: {
-      en: "From measurement to installation.",
-      zh: "从测量到安装。"
+      en: "From technical briefing to global handover.",
+      zh: "从图纸深化，到全球交付落地。"
     },
     subtitle: {
-      en: "Six stages. One team. One project.",
-      zh: "六个阶段，一支团队，一个项目。"
+      en: "Six stages. One team. Worldwide execution.",
+      zh: "六个阶段，一支团队，覆盖全球项目。"
     },
     endNote: {
-      en: "Every project moves through every stage — no skipping, no handoffs to anyone outside the team.",
-      zh: "每个项目都会完整走过六个阶段——不跳步，不转包给团队以外的任何人。"
+      en: "Every project moves through a structured, transparent chain — whether you source remotely, fly to Foshan with our buying team, or engage our Ghana turnkey team.",
+      zh: "无论您选择远程托付选样、亲赴佛山由我们陪同采购，或在加纳委托全包落地，每个项目都遵循严谨透明的六步交付链路。"
     },
     items: [
       {
         title: {
-          en: "On-site measurement",
-          zh: "先测量，再报价。"
+          en: "Technical briefing & site dimensions",
+          zh: "图纸复核与尺寸定标"
         },
         body: {
-          en: "Every project starts with real numbers. Our Accra team visits the site, measures each room, checks ceiling heights, wet areas, power points and door swings, and photographs existing conditions. For overseas projects outside Ghana we work from your architect's drawings and a short video walk-through, then confirm critical dimensions with you before anything is ordered. Accurate measurement is what keeps tile cuts, cabinet runs and window frames right the first time, and it is the reason our installations rarely need a second shipment.",
-          zh: "在订一件产品之前，先在阿克拉现场完成测量与尺寸核对。图纸会骗人，现场不会。"
+          en: "Every project starts with verified numbers. For global projects we review your architectural drawings, room schedules, voltage/plumbing standards and video walk-throughs before a single deposit is placed. In Ghana, our local Accra team also conducts full on-site measurement. Accurate dimensions keep tile cuts, cabinetry runs and window openings right the first time.",
+          zh: "在下单前锁定真实尺寸与技术标准。针对全球海外项目，我们逐房审核您的建筑图纸、门窗表、水电电压标准与现场视频；在加纳，阿克拉本地团队可直接上门完成毫米级现场复尺，确保瓷砖、定制柜与门窗一次严丝合缝。"
         }
       },
       {
         title: {
-          en: "Budget-led design",
-          zh: "用你的预算塑造设计。"
+          en: "Budget-led design & specification",
+          zh: "预算导向深化设计与选型"
         },
         body: {
-          en: "Tell us the budget before the mood board. We design to a number, not away from it: a material schedule, a quantity take-off and a landed-cost estimate for every space, with two or three price tiers so you can trade finishes against spend. Renders and 2D layouts come from our Foshan design desk, drawn to the dimensions taken on site. You see the cost of each choice as you make it, which keeps the project out of the usual overrun cycle.",
-          zh: "我们把你的预算、空间功能和风格方向，转化为既有品质感、又能真正落地的设计建议。"
+          en: "Tell us the target budget before the mood board. Our Foshan design desk turns your brief into 2D layouts, 3D renders, a unified material schedule and tiered factory-level pricing so you see the cost impact of every finish choice upfront and keep the project smoothly on budget.",
+          zh: "先定预算框架，再落视觉方案。佛山设计团队将您的空间功能与风格方向转化为平面布置、3D 效果图、统一主材表及多档位工厂级预算方案，让每一项选材的成本清晰可控。"
         }
       },
       {
         title: {
-          en: "Multi-category sourcing",
-          zh: "一个项目范围，覆盖多品类。"
+          en: "Multi-category Foshan factory sourcing",
+          zh: "佛山源头多品类整合采购"
         },
         body: {
-          en: "One purchase order, every category. We source tiles, sanitaryware, kitchens, doors, windows, lighting, furniture and hardware directly from Foshan and the Guangdong manufacturing belt, one of the world's largest clusters for ceramics and furniture. Twenty-six years of factory relationships mean verified suppliers, negotiated prices and consistent quality across the whole package, rather than a dozen separate vendors with a dozen different lead times.",
-          zh: "家具、灯饰、石材、门类、卫浴、饰面——围绕住宅、酒店、办公、商业项目统筹采购，一个范围，而不是六张发票。"
+          en: "One coordinated scope across every category. Drawing on 26 years in building materials and international trade, we source tiles, stone, sanitaryware, kitchens, wardrobes, doors, windows, lighting and furniture directly from 1,000+ vetted factories across Foshan, Lecong and Zhongshan — either remotely with couriered sample boxes or in person via our guided 5-day Foshan buying trips.",
+          zh: "依托 26 年建材行业与国际贸易双经验，我们从佛山、乐从与中山 1,000+ 严选合作源头工厂为您统筹采购瓷砖岩板、卫浴厨柜、系统门窗、照明灯具及全屋/酒店家具——既支持样板盒直寄远程定货，也支持 5 天佛山专车陪同实地选厂。"
         }
       },
       {
         title: {
-          en: "Quality control and consolidation",
-          zh: "图纸上成立，现场也成立的规格。"
+          en: "Factory QC & Foshan hub consolidation",
+          zh: "驻厂质检与佛山总仓集货"
         },
         body: {
-          en: "Every item is inspected before it is packed. Our QC team checks tile calibre and shade, furniture joints and finishes, glass thickness and hardware function against the approved samples, and photographs each batch. Goods from all suppliers are consolidated at our Foshan warehouse, packed for sea freight and loaded into one or more containers with a full packing list and photo record, so what arrives matches what was ordered.",
-          zh: "尺寸、材质、颜色、表面处理、适配性——在出货之前就在图纸、供应商和阿克拉现场条件之间对齐。"
+          en: "Every item is inspected before balance release. Our Foshan QC specialists verify tile calibre and shade, cabinetry joinery, aluminium thickness, glass and hardware against your sealed master samples with full photo and video reports. Cargo from all factories is then consolidated at our Foshan warehouse and loaded into full-cube 20GP/40HQ containers or LCL crates.",
+          zh: "尾款放行前逐批驻厂核验：佛山质检团队对照双方签字封样，实拍检验瓷砖色号平整度、木作收口、铝材玻璃及五金细节；所有合作厂家货物统一归集至佛山总仓，精细核算体积重量并采用熏蒸木箱加固满载装柜。"
         }
       },
       {
         title: {
-          en: "Shipment and clearance",
-          zh: "按你的工程节奏安排出货。"
+          en: "International freight & export compliance",
+          zh: "国际海运与合规出口单证"
         },
         body: {
-          en: "We book the vessel, prepare the commercial invoice, packing list and certificate of origin, and track the container from Shenzhen or Guangzhou to the port of discharge. For Ghana, our Tema clearing partners handle duties and release; for other markets we work with your nominated forwarder or recommend one. You receive a sailing schedule up front and status updates at each milestone until the container is at your site.",
-          zh: "多供应商、多品类的集运组织，围绕你工地准备好的时间——不是围绕我们仓库的时间。"
+          en: "Backed by 26 years of cross-border trade compliance, we coordinate sea or air freight from Shenzhen, Guangzhou or Nansha to ports across Africa, Australia, the Middle East, Southeast Asia, Europe and the Americas — preparing complete commercial invoices, packing lists, Bills of Lading and preferential Certificates of Origin (such as ChAFTA and ACFTA Form E). In Ghana, our local partners also handle Tema port clearance.",
+          zh: "凭借 26 年国际贸易实操底蕴，我们统筹深圳/广州/南沙港至非洲、澳洲、中东、东南亚、欧美及加勒比各港的海空运订舱，办妥全套合规商业发票、箱单、提单及优惠原产地证（如中澳 ChAFTA、东盟 Form E 等）；加纳项目更可一站衔接特马港清关放行。"
         }
       },
       {
         title: {
-          en: "Installation support",
-          zh: "我们站在现场，直到它真的站住。"
+          en: "Global installation support & Ghana turnkey",
+          zh: "全球安装技术指引与加纳交钥匙交付"
         },
         body: {
-          en: "Shipping the goods is half the job. In Ghana our site supervisors set out tiling, oversee kitchen and wardrobe fitting, and commission doors, windows and lighting with your contractor. For overseas projects we supply installation drawings, video guides and a WhatsApp line to the factory technicians, so your local team installs Chinese-made materials correctly. The result is a finished space that looks like the render you approved.",
-          zh: "加纳现场执行支持：安装指导、沟通协调、问题跟进——从第一个集装箱到最后一个细节。"
+          en: "Delivery doesn't stop at the port. Every international shipment is packed with room-by-room English crate labels, clear CAD installation shop drawings and direct remote WhatsApp video support from our technical team for your local contractors. In Ghana, our dedicated Accra installation team provides full on-site turnkey execution.",
+          zh: "服务不止于货抵目的港。所有全球出口订单均配备按房间编号的英文装箱标签、清晰英文 CAD 安装节点图及佛山技术团队实时视频远程指导，助力海外当地施工队顺畅落地；在加纳则由我们深耕 20 年的本地团队提供完整驻场安装交付。"
         }
       }
     ]
   },
   estimator: {
     title: {
-      en: "Get your renovation budget in 60 seconds.",
-      zh: "60 秒得到你的装修预算。"
+      en: "Get your project budget in 60 seconds.",
+      zh: "60 秒测算您的项目预算与柜数。"
     },
     subtitle: {
       en: "",
       zh: ""
     },
     note: {
-      en: "This is a preliminary estimate only. Final scope and quotation will depend on site measurement, design requirements, material standards and project details.",
-      zh: "这只是初步预估。最终方案及报价需根据现场测量、设计范围、材料标准和项目要求进一步确认。"
+      en: "Preliminary FOB Foshan goods & container estimate for global residential and hospitality projects. Final quotation depends on drawings, material standards and destination logistics.",
+      zh: "适用于全球住宅与酒店项目的佛山 FOB 货值及柜数初步测算。最终正式报价将依据深化图纸、选材档次及目的港物流方案进一步核定。"
     },
     hookIntro: {
       en: "In one minute, see what your project could cost.",
@@ -280,12 +290,12 @@ export const homeContent = {
       zh: "六种空间，六套打法。"
     },
     subtitle: {
-      en: "House & hotel decoration in Ghana — China-sourced materials, local project delivery.",
-      zh: "加纳别墅与酒店装修 — 中国直供材料，本地项目交付。"
+      en: "Villas, hotels & commercial interiors worldwide — China-sourced precision, project-level delivery.",
+      zh: "面向全球别墅、酒店与商业空间 — 中国佛山源头直供，全案项目级交付。"
     },
     subtitleDetail: {
-      en: "From private villas to hospitality — every space carries its own priorities, risks, and delivery calculus.",
-      zh: "从私人别墅到酒店餐饮——每一种空间都有自己的优先级、风险和交付逻辑。"
+      en: "From private residences to multi-key hospitality — every space carries its own priorities, standards and delivery calculus.",
+      zh: "从私人别墅到精品酒店餐饮——每一种空间都有专属的品质优先级、规范标准与交付逻辑。"
     },
     tagline: {
       en: "Every space has its own playbook. See how we shape the delivery for yours.",
@@ -293,7 +303,7 @@ export const homeContent = {
     },
     ctaLabel: {
       en: "Explore Solutions",
-      zh: "查看解决方案"
+      zh: "查看全部空间方案"
     },
     ctaHref: "/solutions",
     items: [
@@ -302,85 +312,93 @@ export const homeContent = {
         title: { en: "Private Villas", zh: "私人别墅" },
         quote: { en: "Your home, as drawn.", zh: "住进设计图里的房子。" },
         href: "/solutions/villas",
-        ctaLabel: { en: "House decoration in Ghana →", zh: "加纳别墅装修 →" }
+        ctaLabel: { en: "Villa interior solutions →", zh: "别墅整案解决方案 →" }
       },
       {
         icon: "Building",
         title: { en: "High-End Apartments", zh: "高端公寓" },
-        quote: { en: "Every unit carries the same finishes.", zh: "每一户都讲同一个故事。" }
+        quote: { en: "Every unit carries the same finishes.", zh: "每一户都讲同一个故事。" },
+        href: "/solutions/apartments",
+        ctaLabel: { en: "Apartment fit-out packages →", zh: "公寓批量配套方案 →" }
       },
       {
         icon: "Building2",
         title: { en: "Hotels & Hospitality", zh: "酒店与度假村" },
         quote: { en: "Every room tells one story.", zh: "每一间房说同一个故事。" },
         href: "/solutions/hotels",
-        ctaLabel: { en: "Hotel decoration in Ghana →", zh: "加纳酒店装修 →" }
+        ctaLabel: { en: "Hotel FF&E solutions →", zh: "酒店 FF&E 解决方案 →" }
       },
       {
         icon: "Briefcase",
         title: { en: "Corporate Offices", zh: "企业办公" },
-        quote: { en: "A workplace that says what you say.", zh: "办公空间替你说话。" }
+        quote: { en: "A workplace that says what you say.", zh: "办公空间替你说话。" },
+        href: "/solutions/offices",
+        ctaLabel: { en: "Office fit-out solutions →", zh: "办公空间方案 →" }
       },
       {
         icon: "UtensilsCrossed",
         title: { en: "Restaurants & F&B", zh: "餐饮空间" },
-        quote: { en: "Design that holds until the last table.", zh: "从第一桌到最后一桌。" }
+        quote: { en: "Design that holds until the last table.", zh: "从第一桌到最后一桌。" },
+        href: "/solutions/restaurants",
+        ctaLabel: { en: "Restaurant fit-out solutions →", zh: "餐饮空间方案 →" }
       },
       {
         icon: "Store",
         title: { en: "Showrooms & Retail", zh: "展厅与零售" },
-        quote: { en: "Where the brand doesn't get lost in shipping.", zh: "品牌不会在运输中丢失。" }
+        quote: { en: "Where the brand doesn't get lost in shipping.", zh: "品牌不会在运输中丢失。" },
+        href: "/solutions/retail",
+        ctaLabel: { en: "Retail & showroom solutions →", zh: "展厅与零售方案 →" }
       }
     ]
   },
   productCenterBridge: {
     title: {
-      en: "Explore More Product Categories and Options",
-      zh: "浏览更多产品类别与选择"
+      en: "Explore Full-Project Material Categories from Foshan",
+      zh: "探索佛山源头全品类工程与家装主材"
     },
     body: {
-      en: "To explore specific categories, styles, and a broader product range, continue to our product center and browse by category, space, or project type.",
-      zh: "如希望进一步查看具体品类、款式与更多产品选择，可进入我们的产品中心，按类别、空间或项目类型继续浏览。"
+      en: "From structural tiles and architectural windows to hospitality FF&E and certified lighting, explore core categories curated across 26 years of direct manufacturing partnerships.",
+      zh: "从大规格瓷砖岩板、系统门窗到酒店固装家具与合规灯饰照明，按品类或空间浏览我们沉淀 26 年严选的佛山源头产品体系。"
     },
     categories: [
       {
         slug: "tiles-flooring",
-        title: { en: "Tiles and flooring", zh: "" },
+        title: { en: "Tiles and flooring", zh: "瓷砖、岩板与地板" },
         body: {
-          en: "Porcelain, ceramic, marble-effect and outdoor tiles from Foshan, one of the world's largest tile-producing clusters, in 600x600 to 1200x2400 formats, plus SPC, laminate and engineered wood flooring. We supply full project quantities with matched shades and 5-8% cutting allowance, and can mix grades to suit front-of-house and back-of-house areas. Samples ship by courier within a week.",
-          zh: ""
+          en: "Porcelain, ceramic, marble-effect and outdoor tiles from Foshan, one of the world's largest tile-producing clusters, in 600x600 to 1200x2400 formats, plus SPC, laminate and engineered wood flooring. We supply full project quantities with matched shades and 5–8% cutting allowance, and ship physical samples worldwide within a week.",
+          zh: "源自世界陶瓷之都佛山的全规格瓷砖与岩板（600×600 至 1200×2400mm）、防滑户外砖，以及 SPC、强化与实木复合地板。同批次严格控色差并预留 5–8% 合理损耗，支持一周内国际快递实体小样。"
         }
       },
       {
         slug: "furniture",
-        title: { en: "Furniture", zh: "" },
+        title: { en: "Furniture", zh: "全屋与酒店工程家具" },
         body: {
-          en: "Loose and fixed furniture for villas, apartments, hotels and offices: sofas, beds, dining sets, wardrobes, reception desks, hotel case goods and restaurant seating. We work from your drawings or our standard ranges, in solid wood, veneer, metal or upholstered finishes, and build to hotel FF&E specifications when required. Everything is inspected and photographed before container loading.",
-          zh: ""
+          en: "Loose and fixed furniture for villas, apartments, hotels and offices: sofas, beds, dining sets, wardrobes, reception desks, hotel case goods and restaurant seating. Built from your CAD drawings or curated collections to hospitality FF&E standards, inspected and photographed before loading.",
+          zh: "涵盖别墅、公寓、酒店与办公空间的固装与活动家具：沙发、软包床、餐桌椅、定制衣柜、大堂接待台及餐饮卡座。支持按图深化定制与酒店商用 FF&E 标准，装柜前逐件实拍质检。"
         }
       },
       {
         slug: "bathroom-kitchen",
-        title: { en: "Bathroom and kitchen", zh: "" },
+        title: { en: "Bathroom and kitchen", zh: "卫浴洁具与整体厨房" },
         body: {
-          en: "Complete sanitaryware sets, shower enclosures, vanities, taps and accessories, together with modular kitchens in lacquer, melamine or stainless steel, with quartz or sintered-stone worktops. We match sizes to your measured rooms, supply installation drawings, and can include appliances and water heaters so the whole wet-area package arrives in one shipment.",
-          zh: ""
+          en: "Complete sanitaryware sets, shower enclosures, vanities, PVD brassware and accessories, together with custom modular kitchens in lacquer, veneer or stainless steel paired with quartz or sintered-stone worktops — sized to your drawings and consolidated in one shipment.",
+          zh: "成套智能/无边马桶、淋浴房、浴室柜、PVD 龙头五金，以及烤漆、实木皮或不锈钢整体定制橱柜配石英石/岩板台面——按项目尺寸精准深化，配套安装图纸一柜发运。"
         }
       },
       {
         slug: "lights-lighting",
-        title: { en: "Lighting", zh: "" },
+        title: { en: "Lighting", zh: "建筑与装饰照明" },
         body: {
-          en: "Decorative and architectural lighting: chandeliers, pendants, wall lights, LED downlights, track systems, outdoor and landscape fittings. We check voltage, driver compatibility and IP ratings for your market, supply lighting layouts for each room, and provide bulk pricing for hotel and commercial projects where hundreds of identical fittings are needed.",
-          zh: ""
+          en: "Decorative and architectural lighting from Zhongshan and Guangdong: chandeliers, pendants, wall lights, anti-glare LED downlights, magnetic tracks and outdoor landscape fixtures — matched to destination voltage (110V/220V, 50/60Hz), driver specs and IP ratings.",
+          zh: "涵盖艺术吊灯、磁吸轨道、防眩射灯、壁灯及户外亮化灯具。下单前逐项核对目的国电压频率（110V/220V）、驱动电源认证与防水等级，满足别墅全宅与酒店工程批量交付。"
         }
       },
       {
         slug: "doors-windows",
-        title: { en: "Doors and windows", zh: "" },
+        title: { en: "Doors and windows", zh: "系统门窗与室内木门" },
         body: {
-          en: "Aluminium and uPVC windows, sliding and folding door systems, interior wooden doors, security doors and fire-rated doors, made to the openings measured on site. Glass options include tempered, laminated and Low-E double glazing for hot climates. Each unit is labelled by room, packed in crates and shipped with hardware and installation guides.",
-          zh: ""
+          en: "Thermal-break aluminium and uPVC windows, panoramic sliding and folding doors, solid-wood/WPC interior doors, pivot entrance doors and fire-rated hotel doors — glazed with tempered, laminated or Low-E double glazing for coastal and tropical climates.",
+          zh: "断桥隔热铝合金与系统门窗、极简全景推拉门、入户装甲枢轴门、实木/防水木塑室内门及酒店防火门；支持防台风夹胶玻璃与隔热 Low-E 中空玻璃，按房号木箱打包出运。"
         }
       }
     ],
@@ -391,16 +409,17 @@ export const homeContent = {
   },
   finalCta: {
     title: {
-      en: "Twenty years in Ghana. Hundreds of homes shaped. Yours next?",
-      zh: "二十年深耕加纳。数百个家蜕变。下一个，是不是你？"
+      en: "26 years in building materials & global trade. 200+ projects delivered. Yours next?",
+      zh: "26 年建材行业与国际贸易双经验。200+ 全球项目交付。下一个，是不是您？"
     },
     body: {
-      en: "Two paths. The 11-step estimator gives you an early sense in one minute — no typing required. Or talk to our team directly. We reply personally within 24 hours.",
-      zh: "两种方式。11 步预算测算器一分钟获得初步预估——无需打字。或直接联系我们的团队。我们 24 小时内亲自回复。"
+      en: "Start with our 60-second global budget & container estimator, plan a guided Foshan buying trip with our local team, or send your floor plans directly. We reply personally within 24 hours.",
+      zh: "通过 60 秒全球预算与柜数测算器快速摸底，预约佛山本地采购伙伴陪同看厂，或直接发来平面图——我们的专业团队将在 24 小时内亲自回复。"
     },
     ctas: [
-      { label: { en: "Open the 11-step estimator", zh: "打开 11 步测算器" }, href: "/estimator" },
-      { label: { en: "Talk to our team", zh: "联系我们" }, href: "/contact" }
+      { label: { en: "Open the 60-Second Estimator", zh: "打开 60 秒预算测算器" }, href: "/estimator" },
+      { label: { en: "Talk to Our Team", zh: "联系项目团队" }, href: "/contact" },
+      { label: { en: "China Sourcing & Buying Agent", zh: "了解来华采购代理服务" }, href: "/source-from-china/diy-sourcing-assistance" }
     ] satisfies CtaLink[]
   }
 };

@@ -179,8 +179,8 @@ export function SiteFooter({ locale }: SiteFooterProps) {
               style={{ fontFamily: "var(--serif)", fontSize: "1.0625rem", lineHeight: 1.5, fontStyle: "italic" }}
             >
               {locale === "zh"
-                ? "二十年深耕加纳。一个国家。数百个家。"
-                : "Two decades. One country. Hundreds of homes shaped."}
+                ? "26 年建材与国际贸易双经验。服务 30+ 国家与市场。200+ 全球项目交付。"
+                : "26 years in building materials & global trade. 30+ markets served. 200+ projects delivered."}
             </p>
           </div>
 

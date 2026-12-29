@@ -31,12 +31,12 @@ export async function generateMetadata(): Promise<Metadata> {
 
   return buildMetadata({
     title: {
-      en: "Decoropic | Building Materials Sourcing from China",
-      zh: "Decoropic | 中国建材家居一站式采购与出口"
+      en: "Decoropic | Global Interior Solutions & China Building Materials Sourcing",
+      zh: "Decoropic | 26 年建材与国际贸易双经验 · 中国整案室内与建材全球供应"
     },
     description: {
-      en: "Source building materials, furniture and interior packages from China for overseas projects. Factory-direct supply, QC, consolidation and Ghana delivery.",
-      zh: "为海外项目从中国采购建材、家具与室内整体配套：工厂直供、验货、拼柜装柜，并提供加纳本地交付。"
+      en: "26 years in building materials and international trade. One-stop China sourcing, interior design, factory QC, container consolidation and worldwide export for villas, hotels and developments.",
+      zh: "26 年建材行业与国际贸易双经验。面向全球海外项目提供中国建材、家具与整案室内配套：源头直采、驻厂验货、集货拼柜全球出口，并在加纳提供全包交付。"
     },
     titleTemplate: "%s | Decoropic",
     locale

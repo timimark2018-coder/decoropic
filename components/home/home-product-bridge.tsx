@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { homeContent } from "@/content/home";
 import type { Locale } from "@/content/types";
@@ -10,151 +11,181 @@ type HomeProductBridgeProps = {
   locale: Locale;
 };
 
-// Home Product Bridge — Editorial light-weight transition (Battle 2f)
-// Design philosophy:
-//   - A QUIET transition section: "if you're still exploring, the
-//     product center is here." Intentionally under-designed vs
-//     the surrounding Editorial peaks — this section must not
-//     compete with Hero, Brand Positioning, or the Final CTA.
-//   - Matches the Editorial system (eyebrow + Playfair + wave +
-//     corner accent + ivory bg) but with smaller title scale and
-//     plain body copy (no italic gold subtitle).
-//   - Reveal cascade kept short (4 steps) — quick read, no drama.
+const CATEGORY_PHOTOS: Record<string, { src: string; spanClass: string }> = {
+  "tiles-flooring": { src: "/images/home/featured-grand-residence.jpg", spanClass: "lg:col-span-6" },
+  furniture: { src: "/images/products/furniture.jpg", spanClass: "lg:col-span-6" },
+  "bathroom-kitchen": { src: "/images/products/bathroom-kitchen.jpg", spanClass: "lg:col-span-4" },
+  "lights-lighting": { src: "/images/products/lighting.jpg", spanClass: "lg:col-span-4" },
+  "doors-windows": { src: "/images/products/doors-windows.jpg", spanClass: "lg:col-span-4" }
+};
+
 export function HomeProductBridge({ locale }: HomeProductBridgeProps) {
   const productCenterEyebrow =
-    locale === "zh" ? "产品中心" : "Product center";
+    locale === "zh" ? "五大核心产品体系 · 佛山源头直供" : "Curated Categories · Direct from Foshan";
 
   return (
     <section
       id="home-product-bridge"
-      className="relative bg-[#efe7d9] pt-20 pb-20 lg:pt-28 lg:pb-28 overflow-hidden"
+      className="relative bg-[#f7f3ec] pt-24 pb-24 lg:pt-32 lg:pb-32 overflow-hidden"
     >
-      {/* Corner gold accent — system consistency */}
       <div
         aria-hidden
         className="pointer-events-none absolute right-6 top-8 h-16 w-16 border-t border-r border-brand-gold/50 sm:right-12 sm:top-12 lg:top-16"
       />
 
       <div className="container-wide">
-        {/* Eyebrow */}
-        <Reveal>
-          <div className="flex items-center gap-3 text-brand-gold">
-            <span className="h-[2px] w-16 bg-brand-gold" />
-            <span
-              className="text-brand-gold"
-              style={{
-                fontSize: "0.78rem",
-                fontWeight: 700,
-                letterSpacing: "0.28em",
-                textTransform: "uppercase"
-              }}
-            >
-              {productCenterEyebrow}
-            </span>
-          </div>
-        </Reveal>
-
-        {/* Title — deliberately smaller than peak sections */}
-        <Reveal delay={160}>
-          <h2
-            className="mt-8 text-brand-pine-dark max-w-[760px]"
-            style={{
-              fontFamily: "var(--serif)",
-              fontSize: "clamp(1.75rem, 3.5vw, 3rem)",
-              fontWeight: 700,
-              lineHeight: 1.15,
-              letterSpacing: "-0.025em"
-            }}
-          >
-            {t(homeContent.productCenterBridge.title, locale)}
-          </h2>
-        </Reveal>
-
-        {/* Hand-drawn gold wave line (short) */}
-        <Reveal delay={320}>
-          <div className="mt-8 max-w-[180px]">
-            <HandDrawnLine
-              variant="wave"
-              height={20}
-              color="var(--brand-gold)"
-              strokeWidth={1.4}
-            />
-          </div>
-        </Reveal>
-
-        {/* Body — plain prose, no italic gold */}
-        <Reveal delay={500}>
-          <p className="mt-8 max-w-[720px] text-base leading-[1.8] text-brand-pine-dark/75 sm:text-lg sm:leading-[1.85]">
-            {t(homeContent.productCenterBridge.body, locale)}
-          </p>
-        </Reveal>
-
-        {/* 五大品类 — 每块 80–120 词正文。
-            此前首页只有一句"去产品中心看看"，品类词在首页没有任何可索引的正文。 */}
-        <Reveal delay={620}>
-          <div className="mt-14 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
-            {homeContent.productCenterBridge.categories.map((category) => (
-              <div key={category.slug}>
-                <h3
-                  className="text-brand-pine-dark"
+        <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div className="max-w-[760px]">
+            <Reveal>
+              <div className="flex items-center gap-3 text-brand-gold">
+                <span className="h-[2px] w-16 bg-brand-gold" />
+                <span
+                  className="text-brand-gold"
                   style={{
-                    fontFamily: "var(--serif)",
-                    fontSize: "1.25rem",
+                    fontSize: "0.78rem",
                     fontWeight: 700,
-                    lineHeight: 1.25,
-                    letterSpacing: "-0.015em"
+                    letterSpacing: "0.28em",
+                    textTransform: "uppercase"
                   }}
                 >
-                  <Link
-                    href={localizePath(`/products/${category.slug}`, locale)}
-                    className="transition-colors hover:text-brand-gold"
-                  >
-                    {t(category.title, locale)}
-                  </Link>
-                </h3>
-                <p className="mt-4 text-sm leading-[1.8] text-brand-pine-dark/75">
-                  {t(category.body, locale)}
-                </p>
+                  {productCenterEyebrow}
+                </span>
               </div>
-            ))}
-          </div>
-        </Reveal>
+            </Reveal>
 
-        {/* 加纳两个价格/装修词的入口(GSC 排名 10–11 位) */}
-        <Reveal delay={700}>
-          <p className="mt-12 text-sm leading-[1.8] text-brand-pine-dark/75">
-            {locale === "zh" ? "加纳项目参考:" : "Building in Ghana? See "}
+            <Reveal delay={140}>
+              <h2
+                className="mt-7 text-brand-pine-dark"
+                style={{
+                  fontFamily: "var(--serif)",
+                  fontSize: "clamp(2rem, 4.2vw, 3.4rem)",
+                  fontWeight: 800,
+                  lineHeight: 1.1,
+                  letterSpacing: "-0.025em"
+                }}
+              >
+                {t(homeContent.productCenterBridge.title, locale)}
+              </h2>
+            </Reveal>
+
+            <Reveal delay={240}>
+              <div className="mt-7 max-w-[190px]">
+                <HandDrawnLine variant="wave" height={20} color="var(--brand-gold)" strokeWidth={1.4} />
+              </div>
+            </Reveal>
+
+            <Reveal delay={320}>
+              <p className="mt-6 text-base leading-[1.75] text-brand-pine-dark/75 sm:text-lg">
+                {t(homeContent.productCenterBridge.body, locale)}
+              </p>
+            </Reveal>
+          </div>
+
+          <Reveal delay={360}>
+            <div className="flex flex-wrap gap-3">
+              {homeContent.productCenterBridge.ctas.map((cta, index) => (
+                <ActionLink
+                  key={cta.label.en}
+                  href={cta.href}
+                  variant={index === 0 ? "primary" : "secondary"}
+                  locale={locale}
+                >
+                  {t(cta.label, locale)}
+                </ActionLink>
+              ))}
+            </div>
+          </Reveal>
+        </div>
+
+        {/* 2+3 Architectural Bento Visual Product Gallery */}
+        <div className="mt-14 grid grid-cols-1 gap-6 lg:grid-cols-12 lg:gap-7">
+          {homeContent.productCenterBridge.categories.map((category, idx) => {
+            const media = CATEGORY_PHOTOS[category.slug] ?? {
+              src: "/images/products/tiles.jpg",
+              spanClass: "lg:col-span-4"
+            };
+            const isHeroRow = idx < 2;
+            return (
+              <Reveal key={category.slug} delay={160 + idx * 80} className={media.spanClass}>
+                <Link
+                  href={localizePath(`/products/${category.slug}`, locale)}
+                  className="group flex h-full flex-col overflow-hidden rounded-xl border border-brand-pine-dark/10 bg-white shadow-sm transition-all hover:border-brand-gold/60 hover:shadow-md"
+                >
+                  <div
+                    className={`relative w-full overflow-hidden bg-brand-pine-dark/10 ${
+                      isHeroRow ? "aspect-[16/9]" : "aspect-[16/10]"
+                    }`}
+                  >
+                    <Image
+                      src={media.src}
+                      alt={t(category.title, locale)}
+                      fill
+                      sizes={
+                        isHeroRow
+                          ? "(max-width: 1024px) 100vw, 48vw"
+                          : "(max-width: 1024px) 100vw, 32vw"
+                      }
+                      className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.05]"
+                    />
+                  </div>
+                  <div className="flex flex-1 flex-col p-6">
+                    <div className="flex items-center justify-between gap-3">
+                      <h3
+                        className="text-brand-pine-dark transition-colors group-hover:text-brand-gold"
+                        style={{
+                          fontFamily: "var(--serif)",
+                          fontSize: isHeroRow ? "1.4rem" : "1.25rem",
+                          fontWeight: 700,
+                          lineHeight: 1.25
+                        }}
+                      >
+                        {t(category.title, locale)}
+                      </h3>
+                      <span className="text-brand-gold transition-transform group-hover:translate-x-1">→</span>
+                    </div>
+                    <p className="mt-3 text-sm leading-[1.7] text-brand-pine-dark/75">
+                      {t(category.body, locale)}
+                    </p>
+                  </div>
+                </Link>
+              </Reveal>
+            );
+          })}
+        </div>
+
+        {/* Regional quick tools */}
+        <Reveal delay={500}>
+          <p className="mt-10 text-sm leading-[1.8] text-brand-pine-dark/70">
+            {locale === "zh" ? "区域项目实用参考：" : "Planning a regional shipment? Explore our "}
+            <Link
+              href={localizePath("/tools/container-calculator", locale)}
+              className="text-brand-pine underline decoration-brand-gold/60 underline-offset-2 hover:text-brand-gold"
+            >
+              {locale === "zh" ? "全球装柜与海运计算器" : "global container & port calculator"}
+            </Link>
+            {locale === "zh" ? "、" : ", "}
+            <Link
+              href={localizePath("/markets/australia", locale)}
+              className="text-brand-pine underline decoration-brand-gold/60 underline-offset-2 hover:text-brand-gold"
+            >
+              {locale === "zh" ? "澳大利亚中澳自贸零关税专区" : "Australia ChAFTA sourcing hub"}
+            </Link>
+            {locale === "zh" ? "，以及加纳项目 " : ", or our Ghana guides on "}
             <Link
               href={localizePath("/products/doors-windows", locale)}
               className="text-brand-pine underline decoration-brand-gold/60 underline-offset-2 hover:text-brand-gold"
             >
-              {locale === "zh" ? "加纳铝合金窗价格" : "aluminium window prices in Ghana"}
+              {locale === "zh" ? "铝合金门窗参考" : "aluminium window pricing"}
             </Link>
-            {locale === "zh" ? "、" : " and our guide to "}
+            {locale === "zh" ? " 与 " : " and "}
             <Link
               href={localizePath("/guides/sanitaryware-bathroom-import-ghana", locale)}
               className="text-brand-pine underline decoration-brand-gold/60 underline-offset-2 hover:text-brand-gold"
             >
-              {locale === "zh" ? "加纳卫生间装修" : "bathroom renovation in Ghana"}
+              {locale === "zh" ? "卫浴装修指南" : "bathroom fit-outs"}
             </Link>
             {locale === "zh" ? "。" : "."}
           </p>
-        </Reveal>
-
-        {/* CTAs */}
-        <Reveal delay={800}>
-          <div className="mt-14 flex flex-wrap gap-3">
-            {homeContent.productCenterBridge.ctas.map((cta, index) => (
-              <ActionLink
-                key={cta.label.en}
-                href={cta.href}
-                variant={index === 0 ? "primary" : "secondary"}
-                locale={locale}
-              >
-                {t(cta.label, locale)}
-              </ActionLink>
-            ))}
-          </div>
         </Reveal>
       </div>
     </section>

@@ -17,7 +17,13 @@ const nextConfig = {
     ];
   },
   images: {
+    // Local macOS exFAT dev creates `._*` AppleDouble sidecars inside
+    // `.next/dev/cache/images/<hash>/`, which breaks Next.js image-cache reads
+    // on refresh. Serve static public images directly in dev; keep full
+    // AVIF/WebP edge optimization enabled in production builds.
+    unoptimized: process.env.NODE_ENV === "development",
     formats: ["image/avif", "image/webp"],
+    qualities: [75, 80, 85, 90],
     minimumCacheTTL: 86400,
     remotePatterns: [
       {

@@ -3,7 +3,8 @@ const rawEnvPhoneDisplay = process.env.NEXT_PUBLIC_CONTACT_PHONE_DISPLAY;
 
 export const siteConfig = {
   name: "Decoropic",
-  description: "One-stop interior solutions for projects in Ghana.",
+  description:
+    "26 years in building materials and international trade — one-stop interior design, Foshan factory sourcing, QC and worldwide export for global projects.",
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://www.decoropic.com",
   productCenterUrl: process.env.NEXT_PUBLIC_PRODUCT_CENTER_URL || "https://www.decolovely.com",
   whatsappNumber:
