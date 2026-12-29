@@ -34,13 +34,13 @@
 | https://www.decoropic.com/guides/apartment-developer-finishing-packages-ghana | Finishing Materials for Apartment Developers in Ghana | finishing materials for apartment developers Ghana | 2026-12-28 |
 | https://www.decoropic.com/guides/china-to-tema-shipping-cost | China to Tema Container Cost: What You Pay For | China to Tema container cost | 2026-12-28 |
 | https://www.decoropic.com/guides/container-consolidation-house-finishing-ghana | Shipping Container for House Materials to Ghana: 40HQ | shipping container house materials Ghana | 2026-12-28 |
-| https://www.decoropic.com/guides/cost-to-finish-4-bedroom-villa-accra | Cost to Finish a 4 Bedroom House in Ghana: Budget Guide | cost to finish a 4 bedroom house in Ghana | 2026-12-28 |
+| https://www.decoropic.com/guides/cost-to-finish-4-bedroom-villa-accra | Cost to Finish a 4-Bedroom House in Ghana (2026: $25k–$126k) | cost to finish a 4 bedroom house in Ghana | 2026-12-29 |
 | https://www.decoropic.com/guides/developer-show-house-finishing-ghana | Show House Finishing in Ghana: Selling Off-Plan | show house finishing Ghana developers | 2026-12-28 |
 | https://www.decoropic.com/guides/diaspora-building-in-ghana-pay-by-milestones | Building a House in Ghana from Abroad: Pay by Milestones | building a house in Ghana from abroad | 2026-12-28 |
 | https://www.decoropic.com/guides/fitted-wardrobes-ghana-custom-import | Fitted Wardrobes Ghana (2026 Guide): Moisture-Proof Boards & Import | fitted wardrobes Ghana | 2026-12-28 |
 | https://www.decoropic.com/guides/ghana-electrical-standards-lighting-import | Lighting Import Ghana: 230V, Type G and GSA Conformity | lighting import Ghana standards | 2026-12-28 |
 | https://www.decoropic.com/guides/ghana-house-finishing-timeline | How Long to Finish a House in Ghana: Stage Timeline | how long to finish a house in Ghana | 2026-12-28 |
-| https://www.decoropic.com/guides/hotel-ffe-checklist | Hotel FF&E Checklist & Spec Tracker (2026–2027): Room-by-Room BOQ | list of FF&E items for hotels | 2026-12-28 |
+| https://www.decoropic.com/guides/hotel-ffe-checklist | Hotel FF&E Checklist 2026: Room-by-Room List + Free BOQ CSV | list of FF&E items for hotels | 2026-12-29 |
 | https://www.decoropic.com/guides/hotel-ffe-procurement-ghana | Hotel FF&E Procurement in Ghana: A 20 to 100 Room Guide | hotel FF&E procurement Ghana | 2026-12-28 |
 | https://www.decoropic.com/guides/import-kitchen-cabinets-china-to-ghana | Import Kitchen Cabinets from China to Ghana: Full Process | import kitchen cabinets from China to Ghana | 2026-12-28 |
 | https://www.decoropic.com/guides/interior-doors-ghana-wood-vs-wpc | Interior Doors in Ghana: Wood, WPC or Steel? | interior doors Ghana | 2026-12-28 |

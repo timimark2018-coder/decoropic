@@ -55,18 +55,30 @@ export async function PostBody({ content, frontmatter }: PostBodyProps) {
           <p className="text-xs font-bold uppercase tracking-[0.2em] text-brand-gold">Quick project tools</p>
           <p className="mt-2 text-lg font-bold text-brand-pine-dark">{heading}</p>
           <p className="mt-2 text-sm leading-[1.7] text-brand-pine-dark/75">{body}</p>
-          <div className="mt-5 flex flex-wrap gap-3">
+          <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <Link
+              href="/estimator"
+              className="inline-flex w-full items-center justify-center rounded-[4px] bg-brand-pine-dark px-5 py-3 text-sm font-semibold text-[#f7f3ec] transition-colors hover:bg-brand-gold hover:text-brand-pine-dark sm:w-auto sm:py-2.5"
+            >
+              60-Second Budget Estimator →
+            </Link>
+            <Link
+              href="/source-from-china/diy-sourcing-assistance"
+              className="inline-flex w-full items-center justify-center rounded-[4px] border border-brand-gold/60 bg-white px-5 py-3 text-sm font-semibold text-brand-pine-dark transition-colors hover:border-brand-gold hover:bg-brand-gold/10 sm:w-auto sm:py-2.5"
+            >
+              Free Foshan Sourcing Consultation
+            </Link>
             <Link
               href="/tools/tema-duty-calculator"
-              className="inline-flex items-center justify-center rounded-[4px] bg-brand-pine-dark px-5 py-2.5 text-sm font-semibold text-[#f7f3ec] transition-colors hover:bg-brand-gold hover:text-brand-pine-dark"
+              className="inline-flex w-full items-center justify-center rounded-[4px] border border-brand-pine-dark/25 bg-white px-5 py-3 text-sm font-semibold text-brand-pine-dark transition-colors hover:border-brand-gold hover:text-brand-gold sm:w-auto sm:py-2.5"
             >
-              Tema Duty &amp; Container Calculator →
+              Tema Duty Calculator
             </Link>
             <a
               href="https://wa.me/8613392247649"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center rounded-[4px] border border-brand-pine-dark/25 bg-white px-5 py-2.5 text-sm font-semibold text-brand-pine-dark transition-colors hover:border-brand-gold hover:text-brand-gold"
+              className="inline-flex w-full items-center justify-center rounded-[4px] border border-brand-pine-dark/25 bg-white px-5 py-3 text-sm font-semibold text-brand-pine-dark transition-colors hover:border-brand-gold hover:text-brand-gold sm:w-auto sm:py-2.5"
             >
               WhatsApp Project Team
             </a>
@@ -187,18 +199,24 @@ export async function PostBody({ content, frontmatter }: PostBodyProps) {
           >
             Get a real number for your project
           </h2>
-          <div className="flex flex-wrap justify-center gap-4">
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 rounded-full bg-brand-gold px-8 py-4 text-brand-pine-dark font-semibold hover:bg-brand-gold/90 transition-colors"
-            >
-              Send your project brief →
-            </Link>
+          <div className="flex flex-col justify-center gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
             <Link
               href="/estimator"
-              className="inline-flex items-center gap-2 rounded-full border border-brand-pine-dark/25 px-8 py-4 text-brand-pine-dark hover:border-brand-gold transition-colors"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-brand-gold px-7 py-3.5 text-brand-pine-dark font-semibold hover:bg-brand-gold/90 transition-colors sm:w-auto"
             >
-              Get an instant estimate
+              60-Second Budget Estimator →
+            </Link>
+            <Link
+              href="/source-from-china/diy-sourcing-assistance"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-brand-pine-dark px-7 py-3.5 text-brand-ivory font-semibold hover:bg-brand-pine-dark/90 transition-colors sm:w-auto"
+            >
+              Free Foshan Sourcing Consultation
+            </Link>
+            <Link
+              href="/contact"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-brand-pine-dark/25 bg-white px-7 py-3.5 text-brand-pine-dark font-semibold hover:border-brand-gold transition-colors sm:w-auto"
+            >
+              Send your project brief
             </Link>
           </div>
         </div>

@@ -8,11 +8,12 @@ import { faqPageSchema } from "@/lib/seo/schema";
 import { SERVICE_BOUNDARY } from "@/components/source/source-page";
 import { LpWhatsAppButton } from "@/components/lp/lp-whatsapp-button";
 import { ProjectInquiryForm } from "@/components/forms/project-inquiry-form";
+import { FfeTrackerCta } from "@/components/shared/FfeTrackerCta";
 import styles from "./southeast-asia.module.css";
 
 const sourcePage = "/source-from-china/southeast-asia";
-const title = "China Sourcing for Singapore & Southeast Asia — Hotel FF&E";
-const description = "Source hotel FF&E, tiles and interior packages from China for Southeast Asian projects — factory QC, consolidation and shipping to your regional port.";
+const title = "Southeast Asia Hotel FF&E & Tiles from China (2026 FOB)";
+const description = "2026 Foshan FOB hotel FF&E ($4.5k–$22k/key) & condo packages for Singapore, Thailand, Vietnam & Malaysia: 4–14 day transit, ACFTA Form E, QC & 40HQ export.";
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
@@ -62,8 +63,8 @@ export default function SoutheastAsiaPage() {
           <h1>Interior materials from China for Southeast Asia</h1>
           <p className={styles.subtitle}>Hotel FF&E, villa interiors and apartment packages for Singapore and the rest of Southeast Asia. Design, sourcing, quality control and consolidated export from China, coordinated with your local project team.</p>
           <div className={styles.actions}>
-            <a href="#project-brief" className={styles.primary}>Discuss your project <ArrowRight size={18} /></a>
-            <Link href="/estimator" className={styles.primary}>60-Second Estimate <ArrowRight size={18} /></Link>
+            <Link href="/estimator" className={styles.primary}>60-Second Budget Estimator <ArrowRight size={18} /></Link>
+            <Link href="/source-from-china/diy-sourcing-assistance" className={styles.primary}>Free Foshan Pre-Trip Consultation <ArrowRight size={18} /></Link>
             <LpWhatsAppButton sourcePage={sourcePage} message="Hi Decoropic, I have a Southeast Asia project. Country/city: __. Hotel/villa/apartment: __. Rooms/units: __. Target delivery: __. Please help with China sourcing and export." className={styles.whatsapp} />
           </div>
         </div>
@@ -109,7 +110,8 @@ export default function SoutheastAsiaPage() {
           </ol>
           <div className={styles.proof}><h3>Estimate container volume &amp; Asia-Pacific transit</h3><p>Check 20GP vs 40HQ container capacity and typical South China sea transit times for Singapore, Thailand, Vietnam and neighbouring Asia-Pacific gateways including Australia (ChAFTA 0% duty).</p><div className="flex flex-wrap gap-x-8 gap-y-3"><Link href="/tools/container-calculator">Global Container &amp; Port Transit Calculator <ArrowRight size={16} /></Link><Link href="/markets/australia">Australia ChAFTA sourcing hub <ArrowRight size={16} /></Link></div></div>
           <div className={styles.proof}><h3>Experience you can inspect</h3><p>Our published hotel projects are in Ghana. Review the Kumasi hotel case to see how design, multiple material categories and shipments were coordinated.</p><Link href="/projects/hotels/kumasi-boutique-hotel">View the Ghana hotel case <ArrowRight size={16} /></Link></div>
-          <div className={styles.proof}><h3>Request comparable hotel quotations</h3><p>Organise room quantities, item specifications, sample approvals and quote exclusions before asking suppliers to price your package.</p><Link href="/guides/hotel-ffe-rfq-template-southeast-asia">Use the hotel FF&amp;E RFQ template <ArrowRight size={16} /></Link></div>
+          <div className={styles.proof}><h3>Request comparable hotel quotations</h3><p>Organise room quantities, item specifications, sample approvals and quote exclusions before asking suppliers to price your package — or book a free pre-trip Foshan sourcing consultation before flying to China.</p><div className="flex flex-wrap gap-x-8 gap-y-3"><Link href="/guides/hotel-ffe-rfq-template-southeast-asia">Use the hotel FF&amp;E RFQ template <ArrowRight size={16} /></Link><Link href="/source-from-china/diy-sourcing-assistance">Free Foshan Pre-Trip Consultation <ArrowRight size={16} /></Link></div></div>
+          <FfeTrackerCta sourcePage={sourcePage} variant="hotel" />
         </div>
       </section>
       <section className={`${styles.section} ${styles.light}`}>
