@@ -1,11 +1,11 @@
 ---
-title: "Hotel FF&E Checklist & Spec Tracker (2026–2027): Room-by-Room BOQ"
-description: "Complete 2026–2027 hotel FF&E list, specification tracker & installation checklist: guestroom, bathroom & lobby BOQ, $4.5k–$22k/key Foshan FOB budgets."
+title: "Hotel FF&E Checklist 2026: Room-by-Room List + Free BOQ CSV"
+description: "Complete 2026–2027 hotel FF&E item list & free 14-column Excel/CSV BOQ tracker: guestroom, bath & lobby specs, $4.5k–$22k/key Foshan FOB budgets & 40HQ plan."
 slug: "hotel-ffe-checklist"
 targetKeyword: "list of FF&E items for hotels"
 category: "Ghana guides"
 order: 51
-lastmod: "2026-12-28"
+lastmod: "2026-12-29"
 keyTakeaways:
   - "Separate FF&E (capital items: beds, casegoods, vanities, lighting, curtains, porcelain tiles) from OS&E (operating supplies: linen, towels, kettles, glassware) before issuing supplier RFQs."
   - "2026–2027 Foshan factory-direct FF&E planning ranges run $4,500–$7,500/key (3-star Functional), $7,500–$12,000/key (4-star Mid-Range) and $12,000–$22,000+/key (5-star Bespoke)."
@@ -17,7 +17,7 @@ keyTakeaways:
 
 A complete list of FF&E items for hotels saves money twice: once when you budget, because nothing is forgotten between architectural finishes and loose furniture, and again on site, because nothing arrives out of sequence. This room-by-room checklist separates **FF&E** (furniture, fixtures and equipment) from **OS&E** (operating supplies and equipment), sets out the technical specifications to lock before paying factory deposits, and applies to 3- to 5-star hotel builds and refurbishments worldwide — with regional notes on four-star statutory room standards (such as Ghana L.I. 2239) and container consolidation from Foshan, China.
 
-**Planning container loads or regional per-key budgets?** Model your room count, star tier and 40HQ containers instantly with our free [Hotel FF&E Budget & 40HQ Calculator](/tools/hotel-ffe-budget-calculator), estimate mixed-category loads in our [Global Container & Port Transit Calculator](/tools/container-calculator), or review per-key totals in our [20–50 Room Hotel FF&E Budget Guide](/guides/hotel-ffe-budget-20-50-rooms).
+**Planning container loads, budgets or a Foshan buying trip?** Model your room count, star tier and 40HQ containers instantly with our free [Hotel FF&E Budget & 40HQ Calculator](/tools/hotel-ffe-budget-calculator), run our [60-Second Project Budget Estimator](/estimator), or book a [Free Pre-Trip Foshan Sourcing Consultation](/source-from-china/diy-sourcing-assistance) before flying to China.
 
 ![Hotel guest room FF&E including bed, armchairs and luggage rack](/projects/08-tamale-hotel-room-renovation/bedroom-entry.webp)
 

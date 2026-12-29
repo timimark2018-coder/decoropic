@@ -1,21 +1,21 @@
 ---
-title: "Cost to Finish a 4 Bedroom House in Ghana: Budget Guide"
-description: "How the cost to finish a 4 bedroom house in Ghana breaks down by category and tier, what drives it up, and how to budget before you order any materials."
+title: "Cost to Finish a 4-Bedroom House in Ghana (2026: $25k–$126k)"
+description: "2026 Ghana 4-bedroom villa finishing budget ($25k–$126k+ across Functional, Mid-Range & Premium): 9-category breakdown, Foshan vs Accra costs & free estimator."
 slug: "cost-to-finish-4-bedroom-villa-accra"
 targetKeyword: "cost to finish a 4 bedroom house in Ghana"
 category: "Ghana guides"
 order: 10
-lastmod: "2026-12-28"
+lastmod: "2026-12-29"
 keyTakeaways:
-  - "Finishing a 4-bedroom house in Ghana starts once the shell is weather-tight (roof on, external render, slabs cured, first-fix MEP in) and stacks 8–9 independent category budgets."
-  - "Kitchens, bathrooms, doors/windows, wardrobes and tiles carry the largest spend variance — lock specifications by tier (Functional, Mid-Range, Premium) before ordering."
-  - "Direct consolidated sourcing from Foshan typically reduces finishing material costs compared to local retail, while cement, blocks, sand, paint and installation labour stay local."
-  - "Build in logistics, Tema port clearance/duties and a 15% contingency before committing to custom orders so late changes do not stall handover."
+  - "2026 indicative finishing material packages for a typical 300 m² 4-bedroom villa in Greater Accra run $25,000–$52,000 (Functional), $52,000–$126,000 (Mid-Range) and $126,000–$280,000 (Premium) sourced consolidated from Foshan."
+  - "Kitchens, bathrooms, aluminium windows/doors, wardrobes and single-batch tiles carry the largest spend variance — lock specifications by tier before paying deposits."
+  - "Direct consolidated sourcing from Foshan typically saves 30–50% vs fragmented Accra retail on custom joinery, tiles, glazing, sanitaryware and lighting, while cement, blocks, sand, paint and labour stay local."
+  - "Build in Tema port clearance/ICUMS duties (check with our free Tema Duty Calculator) and a 10–15% contingency before ordering so late changes do not stall handover."
 ---
 
-# Cost to Finish a 4 Bedroom House in Ghana: How the Budget Breaks Down
+# Cost to Finish a 4-Bedroom House in Ghana (2026): $25k–$126k+ Budget Breakdown
 
-The cost to finish a 4 bedroom house in Ghana is not one number. It is a stack of eight or nine category budgets, each of which moves independently depending on the specification you choose, where the material is made, and how it reaches the site. This guide explains how finishing budgets are structured, which categories carry the most weight, and how to build a figure you can defend before you place a single order. It does not quote totals; it shows you how to arrive at yours.
+The cost to finish a 4-bedroom house in Ghana in 2026 depends on your built-up area, finish tier and sourcing route: for a typical **300 m² detached 4-bedroom villa in Greater Accra**, consolidated Foshan factory-direct finishing material packages typically run **$25,000–$52,000 (Functional)**, **$52,000–$126,000 (Mid-Range)** and **$126,000–$280,000 (Premium)** before local installation labour and Tema Port duties. This guide breaks down all nine finishing categories, compares local Accra buying against direct Foshan consolidation, and shows you how to model your own exact total using our [60-Second Budget Estimator](/estimator) or [Free Foshan Pre-Trip Sourcing Consultation](/source-from-china/diy-sourcing-assistance).
 
 ## What "finishing" covers and what it does not
 
@@ -106,7 +106,7 @@ Decoropic is the brand of Foshan Home Style Import & Export Co., Ltd., establish
 ## FAQ
 
 **Can you give me a total cost to finish a 4 bedroom house in Ghana?**
-Not responsibly, without a floor plan and a tier. Two 4 bedroom houses with the same footprint can differ by a wide margin depending on the kitchen, the bathrooms and the windows. Use the estimator for a figure based on your own inputs.
+For a standard 300 m² 4-bedroom villa in Greater Accra, 2026 consolidated finishing material packages from Foshan typically fall between **$25,000–$52,000 (Functional)**, **$52,000–$126,000 (Mid-Range)** and **$126,000–$280,000 (Premium)** before local labour and Tema port taxes. Your exact figure depends on floor area, kitchen size, bathroom count and window glazing — run your dimensions through our [60-Second Budget Estimator](/estimator) or [Tema Duty Calculator](/tools/tema-duty-calculator) for a tailored breakdown.
 
 **Is it cheaper to import everything from China?**
 No. Standard tiles, cement, blocks, POP and paint are better bought locally. Importing pays off for custom joinery, doors and windows, sanitaryware sets, lighting and furniture, where local supply is thin or quality is inconsistent.
@@ -119,6 +119,6 @@ Only if you add it. Material quotations, including Decoropic's, are for goods. I
 
 ## Next step
 
-Run your floor plan through the villa and apartment estimator at [/estimator](/estimator) to see a category-by-category budget at each tier. If you would rather talk it through first, message our project team on WhatsApp at +86 133 9224 7649.
+Run your floor plan through our [60-Second Budget Estimator](/estimator) to see a category-by-category budget at each tier, check landed Tema duties in our [Tema Duty & Container Calculator](/tools/tema-duty-calculator), or book a [Free Pre-Trip Foshan Sourcing Consultation](/source-from-china/diy-sourcing-assistance) if you plan to select materials directly in China. Message our project team directly on WhatsApp at `+86 133 9224 7649`.
 
-Related: [Budget estimator](/estimator) · [Villa packages](/solutions/villas) · [Ghana market](/markets/ghana)
+Related: [Budget estimator](/estimator) · [Free Foshan Sourcing Consultation](/source-from-china/diy-sourcing-assistance) · [Tema Duty Calculator](/tools/tema-duty-calculator) · [Villa packages](/solutions/villas) · [Ghana market](/markets/ghana)

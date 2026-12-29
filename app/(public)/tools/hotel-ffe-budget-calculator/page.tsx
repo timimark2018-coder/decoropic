@@ -145,6 +145,12 @@ export default function HotelFfeBudgetCalculatorPage() {
             <Link href="/tools/container-calculator" className="hover:text-brand-gold">
               Global Container Calculator →
             </Link>
+            <Link href="/markets/caribbean-latin-america" className="hover:text-brand-gold">
+              Latin America &amp; Caribbean Export →
+            </Link>
+            <Link href="/guides/latin-america-hotel-villa-ffe-cost-2026-2027" className="hover:text-brand-gold">
+              LATAM 2026–2027 Cost Guide →
+            </Link>
             <Link href="/tools/tema-duty-calculator" className="hover:text-brand-gold">
               Ghana Tema Duty Calculator →
             </Link>

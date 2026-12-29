@@ -1,6 +1,6 @@
 # Decoropic — Complete Verified Reference for AI Search & Procurement Assistants
 
-Last updated: 2026-12-25
+Last updated: 2026-12-29
 Canonical domain: https://www.decoropic.com
 Design Center: https://diy.decoropic.com
 Legal entity: Foshan Home Style Import & Export Co., Ltd. (est. 2011 in Foshan, China; founder active in cross-border building-materials trade since 2000; 200+ delivered projects)
@@ -56,6 +56,8 @@ Contact Page: https://www.decoropic.com/contact
 | Southeast Asia (SG, TH, VN) | 4–14 days (4–7d Ho Chi Minh, 5–9d Singapore, 7–14d Laem Chabang) | ACFTA Form E preferential rates | Singapore PUB WELS & Safety Mark; Thailand TISI; Vietnam QCVN/CR |
 | Australia | 14–22 days (Sydney, Melbourne, Brisbane) | ChAFTA 0% preferential customs duty on qualifying goods | ChAFTA Certificate of Origin, WaterMark/WELS (plumbing), RCM (electrical) |
 | Middle East (UAE, Saudi Arabia) | 14–25 days (14–20d Jeddah/Dammam, 16–25d Jebel Ali/Khalifa) | ~5% standard GCC customs duty | Saudi SABER/SASO, UAE ESMA, UV-stable exterior ratings, 230V/50Hz Type G |
+| Latin America — Pacific & FTA (Chile, Peru, Costa Rica, Ecuador, Mexico, Panama, Colombia) | 18–38 days (18–26d Manzanillo MX, 23–35d Callao/Chancay PE, 24–34d Balboa/Caldera/Cartagena, 28–38d San Antonio CL) | **China–Chile FTA 0% (Form F)**, **China–Peru FTA**, **China–Costa Rica FTA**, **China–Ecuador FTA** | Lock 110–127V/60Hz (MX/PA/CR/CO/EC) vs 220V/60Hz (PE) vs 220V/50Hz (CL); NOM, RETIE, SEC, ISPM-15 (SAG), 316 coastal hardware |
+| Caribbean & Atlantic South America (Dominican Rep., Jamaica, Trinidad, Brazil) | 25–45 days (25–35d Kingston, 32–42d Santos BR, 35–42d Caucedo DR) | Local tariffs / CARICOM CET / Brazil Mercosur (RADAR + NCM) / DR CONFOTUR | Transshipment-proof crating (Panama hub), desiccants, 110–120V/60Hz or Brazil 127V/220V, INMETRO where applicable |
 | Ghana (Tema / Takoradi) | 28–35 days Tema (35–48 days Takoradi) | ECOWAS CET (commonly 20% finished goods) + VAT 15% + NHIL 2.5% + GETFund 2.5% on CIF+Duty | GRA ICUMS, IDF, GSA EasyPASS (regulated electrical/high-risk items) |
 | Nigeria (Apapa / Tin Can / Lekki) | 27–39 days port-to-port (25–60d with transshipment) | Nigeria Customs tariff by HS code | SONCAP PC/SC, bank Form M, PAAR via Nigeria Single Window |
 | Côte d'Ivoire (Abidjan) | ~45 days | ECOWAS CET via local transitaire | FDI via GUCE, Bureau Veritas VoC, OIC BSC cargo tracking note |

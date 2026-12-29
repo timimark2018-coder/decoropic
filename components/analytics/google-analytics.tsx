@@ -5,6 +5,12 @@ import { useEffect } from "react";
 import { usePathname, useSearchParams } from "next/navigation";
 import { CONSENT_KEY } from "@/components/analytics/cookie-consent-banner";
 import { trackEvent, trackPageView } from "@/lib/analytics/gtag";
+import {
+  appendAttributionToWhatsAppHref,
+  captureUtm,
+  getAttributionSummary,
+  getStoredLandingPage
+} from "@/lib/utm-tracking";
 
 // Support both the original env var name and the shorter alias
 const gaId =
@@ -27,6 +33,7 @@ export function GoogleAnalytics() {
   const searchParams = useSearchParams();
 
   useEffect(() => {
+    captureUtm();
     if (!primaryId || !pathname) return;
     const query = searchParams?.toString();
     const url = `${window.location.origin}${pathname}${query ? `?${query}` : ""}`;
@@ -34,16 +41,30 @@ export function GoogleAnalytics() {
   }, [pathname, searchParams]);
 
   // whatsapp_click 走事件委托:全站 WhatsApp 链接(wa.me 与 api.whatsapp.com，
-  // 含 content 里写死的那些)一处覆盖，新加的链接不用再记得埋点。
+  // 含 content 里写死的那些)一处覆盖，同时在跳转前自动给消息附带来源短码
+  // ([Ref: ChatGPT | /solutions/hotels])，方便业务端直接对账真实询盘来源。
   useEffect(() => {
     function onClick(event: MouseEvent) {
       const link = (event.target as Element | null)?.closest?.<HTMLAnchorElement>(
         'a[href*="wa.me/"], a[href*="api.whatsapp.com/"]'
       );
       if (!link) return;
+      captureUtm();
+      const sourcePage = link.dataset.sourcePage ?? window.location.pathname;
+      const attribution = getAttributionSummary();
+      const landingPage = getStoredLandingPage() || window.location.pathname;
+
+      const enrichedHref = appendAttributionToWhatsAppHref(link.href, sourcePage);
+      if (enrichedHref !== link.href) {
+        link.href = enrichedHref;
+      }
+
       trackEvent("whatsapp_click", {
         event_category: "engagement",
-        source_page: link.dataset.sourcePage ?? window.location.pathname
+        source_page: sourcePage,
+        landing_page: landingPage,
+        traffic_channel: attribution.channel,
+        attribution_source: attribution.label
       });
     }
     document.addEventListener("click", onClick, true);

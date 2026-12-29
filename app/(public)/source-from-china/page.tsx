@@ -125,6 +125,8 @@ export default async function SourceFromChinaHub() {
       related={[
         { label: "DIY China Sourcing Assistance (Foshan)", href: "/source-from-china/diy-sourcing-assistance" },
         { label: "Southeast Asia projects", href: "/source-from-china/southeast-asia" },
+        { label: "Latin America & Caribbean projects", href: "/markets/caribbean-latin-america" },
+        { label: "Latinoamérica (Guía en Español)", href: "/es/latinoamerica" },
         { label: "Australia projects (ChAFTA 0% duty)", href: "/markets/australia" },
         { label: "Hotel FF&E Budget Calculator", href: "/tools/hotel-ffe-budget-calculator" },
         { label: "Global Container & Port Calculator", href: "/tools/container-calculator" },
@@ -146,6 +148,7 @@ export default async function SourceFromChinaHub() {
         { label: "Foshan sourcing trip & showroom itinerary", href: "/guides/foshan-sourcing-trip-guide" },
         { label: "20–50 room hotel FF&E budget guide", href: "/guides/hotel-ffe-budget-20-50-rooms" },
         { label: "Southeast Asia hotel & condo FF&E cost 2026–2027", href: "/guides/southeast-asia-hotel-condo-ffe-cost-2026-2027" },
+        { label: "Latin America & Caribbean hotel & villa FF&E cost 2026–2027", href: "/guides/latin-america-hotel-villa-ffe-cost-2026-2027" },
         { label: "China to Southeast Asia procurement checklist", href: "/guides/china-to-southeast-asia-project-materials" },
         { label: "Australia & GCC hotel FF&E cost 2026–2027", href: "/guides/australia-middle-east-hotel-ffe-cost-2026-2027" },
         { label: "How to source hotel FF&E from China", href: "/guides/how-to-source-hotel-ffe-from-china" },

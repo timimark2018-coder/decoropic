@@ -7,6 +7,7 @@ import { breadcrumbListSchema, faqPageSchema } from "@/lib/seo/schema";
 import { ContentPage } from "@/components/content/content-page";
 import { RecentHotelProject } from "@/components/projects/RecentHotelProject";
 import { FrenchVersion } from "@/components/content/french-version";
+import { SpanishVersion } from "@/components/content/spanish-version";
 import { FfeTrackerCta } from "@/components/shared/FfeTrackerCta";
 import { placeholderCard } from "@/lib/placeholder-card";
 import { getAllGuides, type GuideFrontmatter } from "@/lib/guides/getGuides";
@@ -50,6 +51,15 @@ const MIDDLE_EAST_GUIDE_SLUGS = [
   "china-to-middle-east-materials-sourcing",
   "china-building-materials-sourcing-companies-comparison-2026-2027",
   "hotel-ffe-budget-20-50-rooms",
+  "china-export-qc-consolidation-checklist"
+];
+
+const LATAM_GUIDE_SLUGS = [
+  "latin-america-hotel-villa-ffe-cost-2026-2027",
+  "hotel-ffe-checklist",
+  "hotel-ffe-budget-20-50-rooms",
+  "villa-apartment-fit-out-materials-from-china",
+  "china-building-materials-sourcing-companies-comparison-2026-2027",
   "china-export-qc-consolidation-checklist"
 ];
 
@@ -108,6 +118,17 @@ const MARKET_GUIDES: Record<string, {
         zh: "中东酒店 FF&E 预算、~5% 关税规则、SABER/ESMA 合规与佛山拼柜"
       }
     }
+  },
+  "caribbean-latin-america": {
+    pick: (g) => LATAM_GUIDE_SLUGS.includes(g.slug),
+    order: LATAM_GUIDE_SLUGS,
+    copy: {
+      eyebrow: { en: "Guides for Latin America & Caribbean", zh: "中南美与加勒比采购指南" },
+      heading: {
+        en: "2026–2027 hotel & villa budgets, China–LATAM FTAs, 110V/220V specs & container consolidation",
+        zh: "2026–2027 中南美酒店与别墅预算、自贸协定零关税、110V/220V 电气规范与佛山拼柜"
+      }
+    }
   }
 };
 
@@ -123,8 +144,9 @@ const GROUP_LABEL: Record<ContentGroup, { en: string; zh: string; indexPath: str
   solutions: { en: "Solutions", zh: "解决方案", indexPath: "/solutions" },
   markets: { en: "Markets", zh: "市场", indexPath: "/markets" },
   products: { en: "Products", zh: "产品", indexPath: "/products" },
-  // /fr 页有自己的路由(app/(public)/fr/[country])，不经过 ContentRoute
-  fr: { en: "West Africa", zh: "西非", indexPath: "/markets/west-africa" }
+  // /fr 与 /es 页有自己的路由(app/(public)/fr/[country] 与 es/[country])，不经过 ContentRoute
+  fr: { en: "West Africa", zh: "西非", indexPath: "/markets/west-africa" },
+  es: { en: "Latin America & Caribbean", zh: "中南美与加勒比", indexPath: "/markets/caribbean-latin-america" }
 };
 
 // 本页实际配的图。
@@ -239,7 +261,9 @@ export async function ContentRoute({ group, slug }: { group: ContentGroup; slug:
             ? ["SG", "TH", "VN", "MY", "PH"]
             : slug === "west-africa"
               ? ["GH", "NG", "CI", "TG", "SN"]
-              : "Worldwide";
+              : slug === "caribbean-latin-america"
+                ? ["MX", "PA", "CR", "CO", "EC", "PE", "CL", "BR", "DO", "JM", "TT"]
+                : "Worldwide";
 
     schemas.unshift({
       "@context": "https://schema.org",
@@ -279,6 +303,15 @@ export async function ContentRoute({ group, slug }: { group: ContentGroup; slug:
             </>
           ) : group === "markets" && slug === "west-africa" ? (
             <FrenchVersion />
+          ) : group === "markets" && slug === "caribbean-latin-america" ? (
+            <>
+              <div className="bg-white pt-4">
+                <div className="container-wide max-w-[920px]">
+                  <FfeTrackerCta sourcePage="/markets/caribbean-latin-america" variant="hotel" />
+                </div>
+              </div>
+              <SpanishVersion />
+            </>
           ) : undefined
         }
       />

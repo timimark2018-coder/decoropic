@@ -1,9 +1,16 @@
 "use client";
 
-import { type FormEvent, useState } from "react";
+import { type FormEvent, useEffect, useState } from "react";
 import type { Locale } from "@/content/types";
 import { trackEvent, trackLead } from "@/lib/analytics/gtag";
 import { pixelTrack } from "@/lib/analytics/meta-pixel";
+import {
+  captureUtm,
+  getAttributionSummary,
+  getStoredLandingPage,
+  getStoredReferrer,
+  getStoredUtm
+} from "@/lib/utm-tracking";
 import { readSubmissionError } from "@/lib/forms/submission-feedback";
 import { t } from "@/lib/i18n/content";
 import { contactContent } from "@/content/contact";
@@ -46,6 +53,10 @@ export function ProjectInquiryForm({ sourcePage, locale, initialProjectType}: Pr
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [submittedName, setSubmittedName] = useState<string | undefined>(undefined);
 
+  useEffect(() => {
+    captureUtm();
+  }, []);
+
   function inputClass(name: string) {
     return `rounded-[1.35rem] border px-4 py-3 text-sm ${
       fieldErrors[name] ? "border-rose-300 bg-rose-50 text-brand-ink" : "border-brand-line bg-white text-brand-ink"
@@ -60,6 +71,22 @@ export function ProjectInquiryForm({ sourcePage, locale, initialProjectType}: Pr
     setStatus(copy[locale].sending);
     const formData = new FormData(form);
     formData.append("sourcePage", sourcePage);
+
+    captureUtm();
+    const utm = getStoredUtm();
+    const attribution = getAttributionSummary();
+    const referrer = getStoredReferrer();
+    const landingPage = getStoredLandingPage();
+
+    formData.append("utm_source", utm.utm_source || attribution.label);
+    if (utm.utm_medium) formData.append("utm_medium", utm.utm_medium);
+    else formData.append("utm_medium", attribution.channel);
+    if (utm.utm_campaign) formData.append("utm_campaign", utm.utm_campaign);
+    if (utm.utm_content) formData.append("utm_content", utm.utm_content);
+    if (utm.utm_term) formData.append("utm_term", utm.utm_term);
+    if (referrer || landingPage) {
+      formData.append("referrer", [referrer, landingPage ? `landing:${landingPage}` : ""].filter(Boolean).join(" | "));
+    }
 
     try {
       const response = await fetch("/api/contact", {

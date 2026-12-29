@@ -100,6 +100,32 @@ export default function TemaDutyCalculatorPage() {
             Planning reference only — not formal customs advice. Actual GRA ICUMS assessments depend on your exact 10-digit HS
             code, valuation and current statutory rates. Confirm with a GRA-licensed clearing agent before booking.
           </p>
+
+          <div className="mt-8 rounded-xl border border-brand-gold/40 bg-brand-pine-dark p-6 text-brand-ivory sm:p-8">
+            <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-gold">
+              Next Step · Two Free Ways to Price Your Full Ghana Project
+            </p>
+            <div className="mt-3 flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
+              <p className="max-w-xl text-sm leading-relaxed text-brand-ivory/80">
+                Ready to move from port duty math to an itemised Foshan factory BOQ? Run our 60-second villa/hotel estimator or
+                book a free pre-trip Foshan sourcing consultation before buying in China.
+              </p>
+              <div className="flex shrink-0 flex-col gap-3 sm:flex-row">
+                <Link
+                  href="/estimator"
+                  className="bg-brand-gold px-5 py-3 text-center text-xs font-bold uppercase tracking-[0.16em] text-brand-pine-dark transition-colors hover:bg-brand-gold/90"
+                >
+                  60-Second Budget Estimator →
+                </Link>
+                <Link
+                  href="/source-from-china/diy-sourcing-assistance"
+                  className="border border-brand-ivory/35 px-5 py-3 text-center text-xs font-bold uppercase tracking-[0.16em] text-brand-ivory transition-colors hover:border-brand-gold hover:text-brand-gold"
+                >
+                  Free Foshan Consultation
+                </Link>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
