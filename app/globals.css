@@ -391,3 +391,52 @@ select:-webkit-autofill {
     transition: none;
   }
 }
+
+/* ============ DIY Sourcing Interactive Micro-Motion ============ */
+@keyframes diy-route-dash {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+@keyframes diy-beacon-ring {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.75;
+  }
+  70% {
+    transform: scale(1.85);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.85);
+    opacity: 0;
+  }
+}
+
+.diy-route-flow {
+  stroke-dasharray: 6 6;
+  animation: diy-route-dash 1.8s linear infinite;
+}
+
+.diy-beacon-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: diy-beacon-ring 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .diy-route-flow,
+  .diy-beacon-pulse {
+    animation: none !important;
+  }
+}
