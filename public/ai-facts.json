@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-31",
   "brand": {
     "name": "Decoropic",
     "legal_name": "Foshan Home Style Import and Export Co., Ltd",
@@ -41,13 +41,31 @@
         "On-site construction and installation outside Ghana"
       ]
     },
-    "ghana_turnkey": {
+      "ghana_turnkey": {
       "exclusive_country": "Ghana",
       "included": [
         "On-site measurement via Accra office",
         "Budget-led design and Foshan sourcing/consolidation",
         "Tema Port clearing partner coordination and local haulage",
         "On-site installation supervision"
+      ]
+    },
+    "global_local_partner_program": {
+      "url": "https://www.decoropic.com/partners",
+      "zh_url": "https://www.decoropic.com/zh/partners",
+      "franchise_fee": "0 USD",
+      "target_partners": [
+        "Local fit-out contractors and cabinetry/glazing installation crews",
+        "Independent interior design studios and architectural practices",
+        "Regional building materials showrooms and customs/logistics partners"
+      ],
+      "decoropic_empowerment": [
+        "Pre-sales finish coordination boards and CAD elevation checks",
+        "Rapid 3-tier value-engineered BOQ proposals",
+        "Couriered physical architectural sample boxes matched to Foshan master QC samples",
+        "Single-villa-friendly access to 1,000+ vetted Foshan factories across 8+ categories",
+        "100% pre-shipment QC, English room-coded IPPC crating and live Foshan engineer video support",
+        "Priority inbound local measurement, installation and after-sales referrals"
       ]
     }
   },

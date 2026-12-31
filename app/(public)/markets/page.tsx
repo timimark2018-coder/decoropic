@@ -130,6 +130,58 @@ export default async function MarketsIndexPage() {
               </Reveal>
             ))}
           </ul>
+
+          {/* Global Local Partner Program Cross-Link */}
+          <Reveal delay={420}>
+            <div className="mt-16 flex flex-col items-start justify-between gap-6 rounded-2xl border border-brand-line bg-[#faf8f4] p-7 sm:p-9 lg:flex-row lg:items-center">
+              <div className="max-w-[640px]">
+                <p
+                  className="text-brand-gold mb-2"
+                  style={{
+                    fontSize: "0.74rem",
+                    letterSpacing: "0.24em",
+                    textTransform: "uppercase",
+                    fontWeight: 700
+                  }}
+                >
+                  {locale === "zh"
+                    ? "全球本地认证服务商计划"
+                    : "Global Local Delivery Partner Program"}
+                </p>
+                <h2
+                  className="text-brand-ink mb-2"
+                  style={{
+                    fontFamily: "var(--serif)",
+                    fontSize: "clamp(1.3rem, 2.2vw, 1.7rem)",
+                    fontWeight: 700,
+                    lineHeight: 1.25
+                  }}
+                >
+                  {locale === "zh"
+                    ? "在以上市场经营装修施工、室内设计或建材展厅？"
+                    : "Operating a Fit-Out Crew, Design Studio, or Showroom in These Markets?"}
+                </h2>
+                <p className="text-sm leading-[1.7] text-brand-ink/72">
+                  {locale === "zh"
+                    ? "我们以佛山谈单期深化设计、三档快速报价、实体样板箱与满柜出口赋能您的团队拿下整屋与酒店大单；您负责当地测量、安装与售后。"
+                    : "Partner with our Foshan design & 1,000-factory supply engine to win larger whole-villa and boutique-hotel packages while leading local measurement, installation, and client care."}
+                </p>
+              </div>
+              <Link
+                href={localizePath("/partners?utm_source=internal&utm_medium=markets_hub&utm_campaign=global_partners", locale)}
+                className="inline-flex shrink-0 items-center bg-brand-gold px-6 py-4 text-brand-ink transition-colors hover:bg-brand-gold-soft"
+                style={{
+                  fontFamily: "var(--serif)",
+                  fontSize: "0.8rem",
+                  letterSpacing: "0.14em",
+                  textTransform: "uppercase",
+                  fontWeight: 700
+                }}
+              >
+                {locale === "zh" ? "了解合作与申请 →" : "Explore Partner Program →"}
+              </Link>
+            </div>
+          </Reveal>
         </div>
       </section>
     </>

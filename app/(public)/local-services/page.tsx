@@ -5,6 +5,7 @@ import { getLocale } from "@/lib/i18n/server";
 import { localServicesContent } from "@/content/local-services";
 import { t } from "@/lib/i18n/content";
 import { HandDrawnLine, Reveal } from "@/components/ui";
+import { localizePath } from "@/lib/utils/site-links";
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
@@ -612,6 +613,46 @@ export default async function LocalServicesPage() {
               </Reveal>
             ))}
           </div>
+
+          {/* 全球本地认证服务商招募引流条 */}
+          <Reveal delay={500}>
+            <div className="mt-16 flex flex-col items-start justify-between gap-6 rounded-2xl border border-brand-line bg-white p-7 sm:p-9 lg:flex-row lg:items-center">
+              <div className="max-w-[620px]">
+                <p
+                  className="text-brand-gold mb-2"
+                  style={{ fontSize: "0.74rem", letterSpacing: "0.24em", textTransform: "uppercase", fontWeight: 700 }}
+                >
+                  {locale === "zh" ? "全球本地认证服务商招募" : "Global Local Delivery Partner Program"}
+                </p>
+                <h3
+                  className="text-brand-ink mb-2"
+                  style={{ fontFamily: "var(--serif)", fontSize: "clamp(1.3rem, 2.2vw, 1.7rem)", fontWeight: 700, lineHeight: 1.25 }}
+                >
+                  {locale === "zh"
+                    ? "您是海外当地的施工安装队、设计师或建材展厅吗？"
+                    : "Are You a Local Fit-Out Contractor, Design Studio, or Showroom Abroad?"}
+                </h3>
+                <p className="text-sm leading-[1.68] text-brand-ink/70">
+                  {locale === "zh"
+                    ? "我方以佛山谈单期设计、多档报价、实体样板与满柜出口全面赋能，助您接更大全案单；您负责当地测量、安装与售后。"
+                    : "We arm your team with pre-sales design, sample kits, 1,000+ Foshan factories & consolidated export while you lead measurement, installation, and local care."}
+                </p>
+              </div>
+              <Link
+                href={localizePath("/partners", locale)}
+                className="inline-flex shrink-0 items-center bg-brand-gold px-6 py-4 text-brand-ink transition-colors hover:bg-brand-gold-soft"
+                style={{
+                  fontFamily: "var(--serif)",
+                  fontSize: "0.82rem",
+                  letterSpacing: "0.14em",
+                  textTransform: "uppercase",
+                  fontWeight: 700
+                }}
+              >
+                {locale === "zh" ? "了解赋能与申请加入 →" : "Explore Partner Program →"}
+              </Link>
+            </div>
+          </Reveal>
         </div>
       </section>
 
