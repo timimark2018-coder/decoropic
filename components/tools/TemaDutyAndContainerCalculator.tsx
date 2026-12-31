@@ -1,7 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import Link from "next/link";
+import { trackEvent } from "@/lib/analytics/gtag";
 import { WHATSAPP_LINK } from "@/lib/constants/contact";
 
 type CategoryPreset = {
@@ -63,6 +64,17 @@ export function TemaDutyAndContainerCalculator() {
   const [quantities, setQuantities] = useState<Record<string, number>>(() =>
     Object.fromEntries(LOAD_ITEMS.map((item) => [item.id, item.defaultQty]))
   );
+  const trackedInteractRef = useRef(false);
+
+  function markInteract() {
+    if (trackedInteractRef.current) return;
+    trackedInteractRef.current = true;
+    trackEvent("calculator_interact", {
+      event_category: "engagement",
+      calculator: "tema_duty_container",
+      source_page: "/tools/tema-duty-calculator"
+    });
+  }
 
   const selectedCategory = CATEGORY_PRESETS.find((c) => c.id === categoryId) ?? CATEGORY_PRESETS[0];
 
@@ -97,7 +109,13 @@ export function TemaDutyAndContainerCalculator() {
   const containerWaMessage = `Hi Decoropic, I used your Container Estimator: estimated volume ~${totalCbm.toFixed(1)} m³ (${recContainer.name}). Can you review my floor plan and quote a Foshan consolidated shipment?`;
 
   return (
-    <div className="rounded-[8px] border border-brand-pine-dark/15 bg-white shadow-sm overflow-hidden">
+    <div
+      onChangeCapture={markInteract}
+      onClickCapture={(e) => {
+        if ((e.target as Element | null)?.closest("button")) markInteract();
+      }}
+      className="rounded-[8px] border border-brand-pine-dark/15 bg-white shadow-sm overflow-hidden"
+    >
       {/* Tabs */}
       <div className="grid grid-cols-1 sm:grid-cols-2 border-b border-brand-pine-dark/10 bg-[#f7f3ec]">
         <button

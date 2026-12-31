@@ -1,7 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import Link from "next/link";
+import { trackEvent } from "@/lib/analytics/gtag";
 import { WHATSAPP_LINK } from "@/lib/constants/contact";
 
 type HotelTier = {
@@ -150,6 +151,17 @@ export function HotelFfeBudgetCalculator() {
   const [includeBathTiles, setIncludeBathTiles] = useState<boolean>(true);
   const [includeLightingCurtains, setIncludeLightingCurtains] = useState<boolean>(true);
   const [includeAtticStock, setIncludeAtticStock] = useState<boolean>(true);
+  const trackedInteractRef = useRef(false);
+
+  function markInteract() {
+    if (trackedInteractRef.current) return;
+    trackedInteractRef.current = true;
+    trackEvent("calculator_interact", {
+      event_category: "engagement",
+      calculator: "hotel_ffe_budget",
+      source_page: "/tools/hotel-ffe-budget-calculator"
+    });
+  }
 
   const tier = TIERS.find((t) => t.id === tierId) ?? TIERS[1];
   const market = MARKETS.find((m) => m.id === marketId) ?? MARKETS[0];
@@ -187,7 +199,13 @@ export function HotelFfeBudgetCalculator() {
   const waMessage = `Hi Decoropic, I used your Hotel FF&E Budget Calculator: ${rooms} keys (${tier.label}), destination ${market.label}, indicative FOB budget ${formatUsd(totalLow)}–${formatUsd(totalHigh)} (~${containers40hq} × 40HQ). I'd like an itemised FF&E BOQ & shipping plan.`;
 
   return (
-    <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
+    <div
+      onChangeCapture={markInteract}
+      onClickCapture={(e) => {
+        if ((e.target as Element | null)?.closest("button")) markInteract();
+      }}
+      className="grid grid-cols-1 gap-8 lg:grid-cols-12"
+    >
       {/* Left: Inputs */}
       <div className="rounded-xl border border-brand-pine-dark/10 bg-white p-6 shadow-sm sm:p-8 lg:col-span-7">
         <div className="mb-6">

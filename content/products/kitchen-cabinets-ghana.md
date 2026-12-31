@@ -5,7 +5,7 @@ description: "2026 custom kitchen cabinets in Ghana ($2.8k–$14k+): humidity & 
 h1: "Kitchen Cabinets for Ghana Homes, Measured in Accra and Made in Foshan"
 primary_keyword: "kitchen cabinets Ghana"
 schema: Service
-lastmod: "2026-12-28"
+lastmod: "2026-12-31"
 ---
 
 Kitchen cabinets for Ghana need to cope with humidity, heat, termites and the occasional power surge, not just look good on the day they are fitted. Decoropic supplies complete kitchens from China to Ghana: our Accra team measures the room, we prepare a 3D design to your budget, the cabinets are made and checked in Foshan, and we ship them to Tema with everything else your house needs. **Budgeting your kitchen or Tema clearing cost?** See our [2026 Ghana Kitchen Cabinet Cost Guide](/blog/kitchen-cabinets-ghana-cost-2026), [China-to-Ghana Kitchen Import Guide](/guides/import-kitchen-cabinets-china-to-ghana), or estimate duties and container space with our free [Ghana Tema Duty & Container Calculator](/tools/tema-duty-calculator).
@@ -56,7 +56,17 @@ A standard Decoropic kitchen package covers:
 - Labelled packing by unit, plus an installation drawing
 - Installation supervision by our Ghana team
 
-Kitchen prices depend on size, layout, materials and appliances, so we do not publish a fixed figure. For a residential budget range, use the [estimator](/estimator); for a block of apartments or a hotel, ask for a [commercial quote](/contact?type=commercial).
+## 2026 indicative kitchen cabinet prices in Ghana (Foshan custom supply)
+
+For a typical Accra villa or apartment kitchen (4–7 linear metres including quartz/sintered worktop, soft-close hardware and sink/tap), 2026 consolidated Foshan pricing typically falls into three tiers before optional built-in appliances:
+
+| Kitchen Tier | Indicative 2026 Range (USD) | Typical Carcass, Door & Worktop Spec |
+|---|---|---|
+| **Functional** | **$2,800 – $5,500** | Moisture-resistant HMR green-core board, melamine doors, 4-side ABS edging, quartz worktop & stainless sink |
+| **Mid-Range** | **$5,500 – $9,500** | Marine/WBP plywood carcass, matt lacquer or PET handleless doors, soft-close drawers & quartz/sintered top |
+| **Premium / Island** | **$9,500 – $14,000+** | Full marine plywood or aluminium wet-zone carcass, veneer/two-tone island, sintered stone waterfall top & pull-out larder fittings |
+
+Final quotes depend on site measurements, island layout and appliance package. Get an instant whole-house range with our [60-Second Budget Estimator](/estimator), check container/Tema duty math with our [Tema Duty Calculator](/tools/tema-duty-calculator), or book a [Free Pre-Trip Foshan Consultation](/source-from-china/diy-sourcing-assistance). For multi-unit apartments or hotels, request a [commercial quote](/contact?type=commercial).
 
 ## How the process runs
 

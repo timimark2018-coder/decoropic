@@ -82,10 +82,10 @@ export function ContentPage({ page, locale, eyebrow, heroImage, relatedGuides, r
                 <RichText text={paragraph} locale={locale} />
               </p>
             ))}
-            <div className="mt-8 flex flex-wrap items-center gap-4">
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
               <Link
                 href={localizePath("/estimator", locale)}
-                className="inline-flex items-center justify-center rounded-[4px] bg-brand-pine-dark px-6 py-3 text-sm font-semibold text-[#f7f3ec] transition-colors hover:bg-brand-gold hover:text-brand-pine-dark"
+                className="inline-flex w-full items-center justify-center rounded-[4px] bg-brand-pine-dark px-6 py-3 text-sm font-semibold text-[#f7f3ec] transition-colors hover:bg-brand-gold hover:text-brand-pine-dark sm:w-auto"
               >
                 {page.group === "fr"
                   ? "Estimer mon budget (60 s) →"
@@ -93,7 +93,19 @@ export function ContentPage({ page, locale, eyebrow, heroImage, relatedGuides, r
                     ? "Estimar mi presupuesto (60 s) →"
                     : locale === "zh"
                       ? "60 秒估算项目预算 →"
-                      : "Get a 60-Second Estimate →"}
+                      : "60-Second Budget Estimator →"}
+              </Link>
+              <Link
+                href={localizePath("/source-from-china/diy-sourcing-assistance", locale)}
+                className="inline-flex w-full items-center justify-center rounded-[4px] border border-brand-gold/70 bg-white px-5 py-3 text-sm font-semibold text-brand-pine-dark transition-colors hover:border-brand-gold hover:bg-brand-gold/10 sm:w-auto"
+              >
+                {page.group === "fr"
+                  ? "Conseil achat Foshan gratuit"
+                  : page.group === "es"
+                    ? "Asesoría Gratuita en Foshan"
+                    : locale === "zh"
+                      ? "佛山免费行前采购咨询"
+                      : "Free Foshan Consultation"}
               </Link>
               <a
                 href={
@@ -103,7 +115,7 @@ export function ContentPage({ page, locale, eyebrow, heroImage, relatedGuides, r
                 }
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center rounded-[4px] border border-brand-pine-dark/25 bg-white px-6 py-3 text-sm font-semibold text-brand-pine-dark transition-colors hover:border-brand-gold hover:text-brand-gold"
+                className="inline-flex w-full items-center justify-center rounded-[4px] border border-brand-pine-dark/25 bg-white px-6 py-3 text-sm font-semibold text-brand-pine-dark transition-colors hover:border-brand-gold hover:text-brand-gold sm:w-auto"
               >
                 {page.group === "fr"
                   ? "WhatsApp notre équipe"

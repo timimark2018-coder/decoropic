@@ -140,10 +140,23 @@ export function ProjectInquiryForm({ sourcePage, locale, initialProjectType}: Pr
 
   return (
     <form id="inquiry-form-anchor" onSubmit={handleSubmit} className="card-surface p-6 sm:p-8">
-      <p className="eyebrow-label">{t(contactContent.form.title, locale)}</p>
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <p className="eyebrow-label">{t(contactContent.form.title, locale)}</p>
+        <span className="rounded-full bg-brand-gold/15 px-3 py-1 text-[11px] font-semibold text-brand-pine-dark">
+          {locale === "zh" ? "24 小时内回复佛山 FOB 方案" : "24-hour Foshan FOB reply"}
+        </span>
+      </div>
       <div className="mt-6 grid gap-4">
         <input name="name" placeholder={t(contactContent.form.fields.name, locale)} className={inputClass("name")} required />
-        <input name="company" placeholder={t(contactContent.form.fields.company, locale)} className={inputClass("company")} required />
+        <input
+          name="company"
+          placeholder={
+            locale === "zh"
+              ? `${t(contactContent.form.fields.company, locale)}（个人业主可选填）`
+              : `${t(contactContent.form.fields.company, locale)} (optional for private owners)`
+          }
+          className={inputClass("company")}
+        />
         <div className="grid gap-4 sm:grid-cols-2">
           <input name="whatsapp" type="tel" minLength={6} placeholder={t(contactContent.form.fields.whatsapp, locale)} className={inputClass("whatsapp")} required />
           <input name="email" type="email" placeholder={t(contactContent.form.fields.email, locale)} className={inputClass("email")} required />
@@ -166,19 +179,30 @@ export function ProjectInquiryForm({ sourcePage, locale, initialProjectType}: Pr
           </select>
           <input name="location" placeholder={t(contactContent.form.fields.location, locale)} className={inputClass("location")} required />
         </div>
-        <textarea name="notes" rows={5} placeholder={t(contactContent.form.fields.notes, locale)} className={inputClass("notes")} />
+        <textarea name="notes" rows={4} placeholder={t(contactContent.form.fields.notes, locale)} className={inputClass("notes")} />
         <label className="rounded-[1.35rem] border border-dashed border-brand-line bg-brand-mist/35 px-4 py-4 text-sm text-slate-600">
           <span className="mb-2 block font-medium text-brand-ink">{t(contactContent.form.fields.upload, locale)}</span>
           <input name="files" type="file" className="block w-full text-sm" multiple />
         </label>
       </div>
-      <button
-        type="submit"
-        disabled={isSubmitting}
-        className="mt-6 inline-flex w-full items-center justify-center rounded-full bg-brand-pine px-6 py-3 text-sm font-semibold text-white disabled:cursor-not-allowed disabled:opacity-60"
-      >
-        {isSubmitting ? copy[locale].submitting : t(contactContent.form.submitLabel, locale)}
-      </button>
+      <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+        <button
+          type="submit"
+          disabled={isSubmitting}
+          className="inline-flex w-full items-center justify-center rounded-full bg-brand-pine px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-brand-pine-dark disabled:cursor-not-allowed disabled:opacity-60 sm:flex-1"
+        >
+          {isSubmitting ? copy[locale].submitting : t(contactContent.form.submitLabel, locale)}
+        </button>
+        <a
+          href="https://wa.me/8613392247649?text=Hi%20Decoropic%2C%20I%20would%20like%20a%2024-hour%20Foshan%20FOB%20material%20quote%20for%20my%20project."
+          target="_blank"
+          rel="noopener noreferrer"
+          data-source-page={`form-fallback:${sourcePage}`}
+          className="inline-flex w-full items-center justify-center rounded-full border border-brand-pine/30 bg-white px-5 py-3.5 text-sm font-semibold text-brand-pine transition-colors hover:border-brand-gold hover:text-brand-gold sm:w-auto"
+        >
+          {locale === "zh" ? "改用 WhatsApp 直接聊" : "Or Chat on WhatsApp →"}
+        </a>
+      </div>
       {Object.keys(fieldErrors).length ? (
         <ul className="mt-4 rounded-[1.2rem] border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-700">
           {Object.entries(fieldErrors).map(([field, message]) => (

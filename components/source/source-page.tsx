@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Reveal } from "@/components/ui";
+import { FfeTrackerCta } from "@/components/shared/FfeTrackerCta";
 import { faqPageSchema } from "@/lib/seo/schema";
 import { WHATSAPP_LINK } from "@/lib/constants/contact";
 
@@ -198,26 +199,26 @@ export function SourcePage(props: SourcePageProps) {
           )}
 
           <Reveal delay={500}>
-            <div className="flex flex-wrap gap-4">
-              <Link
-                href="/contact"
-                className="bg-brand-gold text-brand-pine-dark px-7 py-4 transition-colors hover:bg-brand-gold/90"
-                style={{ fontFamily: "var(--serif)", fontSize: "0.875rem", letterSpacing: "0.18em", textTransform: "uppercase", fontWeight: 700 }}
-              >
-                Get a Project Material Plan
-              </Link>
+            <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
               <Link
                 href="/estimator"
-                className="bg-brand-pine-dark text-brand-ivory px-7 py-4 transition-colors hover:bg-brand-pine-dark/90"
+                className="w-full bg-brand-gold px-7 py-4 text-center text-brand-pine-dark transition-colors hover:bg-brand-gold/90 sm:w-auto"
                 style={{ fontFamily: "var(--serif)", fontSize: "0.875rem", letterSpacing: "0.18em", textTransform: "uppercase", fontWeight: 700 }}
               >
                 60-Second Budget Estimate →
+              </Link>
+              <Link
+                href="/source-from-china/diy-sourcing-assistance"
+                className="w-full bg-brand-pine-dark px-7 py-4 text-center text-brand-ivory transition-colors hover:bg-brand-pine-dark/90 sm:w-auto"
+                style={{ fontFamily: "var(--serif)", fontSize: "0.875rem", letterSpacing: "0.18em", textTransform: "uppercase", fontWeight: 700 }}
+              >
+                Free Foshan Consultation
               </Link>
               <a
                 href={WHATSAPP_LINK(whatsappText)}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="border border-brand-pine-dark/30 text-brand-pine-dark px-7 py-4 transition-colors hover:bg-brand-pine-dark/5"
+                className="w-full border border-brand-pine-dark/30 bg-white px-7 py-4 text-center text-brand-pine-dark transition-colors hover:border-brand-gold hover:text-brand-gold sm:w-auto"
                 style={{ fontFamily: "var(--serif)", fontSize: "0.875rem", letterSpacing: "0.18em", textTransform: "uppercase", fontWeight: 700 }}
               >
                 Talk on WhatsApp
@@ -414,6 +415,13 @@ export function SourcePage(props: SourcePageProps) {
         </section>
       )}
 
+      {/* Free BOQ Spec Tracker Lead Magnet + 24h Priced Quote */}
+      <section className="bg-[#f7f3ec] py-4">
+        <div className="container-wide max-w-[1000px]">
+          <FfeTrackerCta sourcePage={`source:${h1.slice(0, 40)}`} variant="hotel" />
+        </div>
+      </section>
+
       {/* FAQ */}
       <section className="bg-[#efe7d9] py-16 lg:py-24">
         <div className="container-wide max-w-[860px]">
@@ -538,19 +546,26 @@ export function SourcePage(props: SourcePageProps) {
             </p>
           </Reveal>
           <Reveal delay={400}>
-            <div className="flex flex-wrap justify-center gap-4">
+            <div className="flex flex-col justify-center gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
               <Link
-                href="/contact"
-                className="bg-brand-gold text-brand-pine-dark px-8 py-4 transition-colors hover:bg-brand-gold/90"
+                href="/estimator"
+                className="w-full bg-brand-gold px-7 py-4 text-center text-brand-pine-dark transition-colors hover:bg-brand-gold/90 sm:w-auto"
                 style={{ fontFamily: "var(--serif)", fontSize: "0.875rem", letterSpacing: "0.18em", textTransform: "uppercase", fontWeight: 700 }}
               >
-                Submit Your Project List
+                60-Second Budget Estimate →
+              </Link>
+              <Link
+                href="/source-from-china/diy-sourcing-assistance"
+                className="w-full border border-brand-gold/70 px-7 py-4 text-center text-brand-gold transition-colors hover:bg-brand-gold/10 sm:w-auto"
+                style={{ fontFamily: "var(--serif)", fontSize: "0.875rem", letterSpacing: "0.18em", textTransform: "uppercase", fontWeight: 700 }}
+              >
+                Free Foshan Consultation
               </Link>
               <a
                 href={WHATSAPP_LINK(whatsappText)}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="border border-brand-ivory/40 text-brand-ivory px-8 py-4 transition-colors hover:bg-brand-ivory/10"
+                className="w-full border border-brand-ivory/40 px-7 py-4 text-center text-brand-ivory transition-colors hover:bg-brand-ivory/10 sm:w-auto"
                 style={{ fontFamily: "var(--serif)", fontSize: "0.875rem", letterSpacing: "0.18em", textTransform: "uppercase", fontWeight: 700 }}
               >
                 Talk on WhatsApp

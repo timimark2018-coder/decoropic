@@ -1,7 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import Link from "next/link";
+import { trackEvent } from "@/lib/analytics/gtag";
 import { WHATSAPP_LINK } from "@/lib/constants/contact";
 
 type PortProfile = {
@@ -159,6 +160,17 @@ export function GlobalContainerCalculator() {
   const [quantities, setQuantities] = useState<Record<string, number>>(() =>
     Object.fromEntries(LOAD_ITEMS.map((item) => [item.id, item.defaultQty]))
   );
+  const trackedInteractRef = useRef(false);
+
+  function markInteract() {
+    if (trackedInteractRef.current) return;
+    trackedInteractRef.current = true;
+    trackEvent("calculator_interact", {
+      event_category: "engagement",
+      calculator: "global_container",
+      source_page: "/tools/container-calculator"
+    });
+  }
 
   const selectedPort = PORTS.find((p) => p.id === portId) ?? PORTS[0];
 
@@ -197,7 +209,13 @@ export function GlobalContainerCalculator() {
   const waMessage = `Hi Decoropic, I used your Global Container Calculator: Port=${selectedPort.label}, Est. Volume=${totalCbm.toFixed(1)} m³, Est. Weight=${totalTons.toFixed(1)} tons, Recommendation=${recommendation.title}. Can you review my drawings and quote a consolidated Foshan shipment?`;
 
   return (
-    <div className="rounded-[8px] border border-brand-pine-dark/15 bg-white shadow-sm overflow-hidden">
+    <div
+      onChangeCapture={markInteract}
+      onClickCapture={(e) => {
+        if ((e.target as Element | null)?.closest("button")) markInteract();
+      }}
+      className="rounded-[8px] border border-brand-pine-dark/15 bg-white shadow-sm overflow-hidden"
+    >
       {/* Destination selector bar */}
       <div className="border-b border-brand-pine-dark/10 bg-[#f7f3ec] p-6 sm:p-8">
         <label htmlFor="global-port-select" className="block text-xs font-bold uppercase tracking-[0.2em] text-brand-gold">

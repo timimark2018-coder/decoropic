@@ -302,7 +302,14 @@ export async function ContentRoute({ group, slug }: { group: ContentGroup; slug:
               <RecentHotelProject locale={locale} />
             </>
           ) : group === "markets" && slug === "west-africa" ? (
-            <FrenchVersion />
+            <>
+              <div className="bg-white pt-4">
+                <div className="container-wide max-w-[920px]">
+                  <FfeTrackerCta sourcePage="/markets/west-africa" variant="hotel" />
+                </div>
+              </div>
+              <FrenchVersion />
+            </>
           ) : group === "markets" && slug === "caribbean-latin-america" ? (
             <>
               <div className="bg-white pt-4">
@@ -312,6 +319,15 @@ export async function ContentRoute({ group, slug }: { group: ContentGroup; slug:
               </div>
               <SpanishVersion />
             </>
+          ) : group === "markets" || group === "products" || (group === "solutions" && ["villas", "apartments", "restaurants"].includes(slug)) ? (
+            <div className="bg-white py-4">
+              <div className="container-wide max-w-[920px]">
+                <FfeTrackerCta
+                  sourcePage={page.url}
+                  variant={group === "markets" && ["australia", "middle-east", "southeast-asia"].includes(slug) ? "hotel" : "villa"}
+                />
+              </div>
+            </div>
           ) : undefined
         }
       />

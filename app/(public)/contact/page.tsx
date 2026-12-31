@@ -98,6 +98,30 @@ export default async function ContactPage({
             >
               &quot;{t(c.hero.pullQuote, locale)}&quot;
             </p>
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <a
+                href={c.methods.whatsapp.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-source-page="/contact-hero"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-brand-pine-dark px-6 py-3.5 text-sm font-semibold text-brand-ivory transition-colors hover:bg-brand-gold hover:text-brand-pine-dark sm:w-auto"
+              >
+                <MessageCircle size={16} aria-hidden />
+                <span>{locale === "zh" ? "WhatsApp 即时咨询" : "WhatsApp Project Team (+86 133 9224 7649)"}</span>
+              </a>
+              <a
+                href="#inquiry-form-anchor"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-brand-gold px-6 py-3.5 text-sm font-semibold text-brand-pine-dark transition-colors hover:bg-brand-gold/90 sm:w-auto"
+              >
+                <span>{locale === "zh" ? "直接填写项目表单 ↓" : "Jump to Project Brief Form ↓"}</span>
+              </a>
+              <Link
+                href={locale === "zh" ? "/zh/estimator" : "/estimator"}
+                className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-brand-pine-dark/25 bg-white px-6 py-3.5 text-sm font-semibold text-brand-pine-dark transition-colors hover:border-brand-gold hover:text-brand-gold sm:w-auto"
+              >
+                <span>{locale === "zh" ? "60 秒预算测算 →" : "60-Second Budget Estimator →"}</span>
+              </Link>
+            </div>
           </Reveal>
         </div>
       </section>

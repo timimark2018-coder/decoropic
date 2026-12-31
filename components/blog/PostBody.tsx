@@ -41,6 +41,28 @@ export async function PostBody({ content, frontmatter }: PostBodyProps) {
                 <li key={item}>{item}</li>
               ))}
             </ul>
+            <div className="mt-6 flex flex-col gap-3 border-t border-brand-pine-dark/10 pt-5 sm:flex-row sm:flex-wrap sm:items-center">
+              <Link
+                href="/estimator"
+                className="inline-flex w-full items-center justify-center rounded-[4px] bg-brand-pine-dark px-5 py-3 text-sm font-semibold text-[#f7f3ec] transition-colors hover:bg-brand-gold hover:text-brand-pine-dark sm:w-auto sm:py-2.5"
+              >
+                60-Second Budget Estimator →
+              </Link>
+              <Link
+                href="/source-from-china/diy-sourcing-assistance"
+                className="inline-flex w-full items-center justify-center rounded-[4px] border border-brand-gold/60 bg-white px-5 py-3 text-sm font-semibold text-brand-pine-dark transition-colors hover:border-brand-gold hover:bg-brand-gold/10 sm:w-auto sm:py-2.5"
+              >
+                Free Foshan Sourcing Consultation
+              </Link>
+              <a
+                href={`https://wa.me/8613392247649?text=${encodeURIComponent(`Hi Decoropic, I read "${frontmatter.title}" and would like a project quote.`)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex w-full items-center justify-center rounded-[4px] border border-brand-pine-dark/25 bg-white px-5 py-3 text-sm font-semibold text-brand-pine-dark transition-colors hover:border-brand-gold hover:text-brand-gold sm:w-auto sm:py-2.5"
+              >
+                WhatsApp Project Team
+              </a>
+            </div>
           </aside>
         ) : null,
       // 文中段情境化转化卡片（减少长文读到一半流失）
