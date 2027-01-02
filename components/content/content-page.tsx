@@ -303,6 +303,92 @@ export function ContentPage({ page, locale, eyebrow, heroImage, relatedGuides, r
 
       {extraSection}
 
+      {(page.group === "markets" || page.group === "es" || page.group === "fr") && (
+        <section className="border-t border-brand-gold/25 bg-[#f7f3ec] py-14 lg:py-16">
+          <div className="container-wide max-w-[920px]">
+            <div className="rounded-[6px] border border-brand-gold/35 bg-white p-6 shadow-[0_10px_30px_rgba(22,33,31,0.04)] sm:p-8">
+              <div className="flex items-center gap-2.5">
+                <span className="h-[1.5px] w-8 bg-brand-gold" />
+                <p
+                  className="text-brand-gold"
+                  style={{
+                    fontSize: "0.72rem",
+                    fontWeight: 700,
+                    letterSpacing: "0.24em",
+                    textTransform: "uppercase"
+                  }}
+                >
+                  {page.group === "fr"
+                    ? "Programme Partenaires Locaux · 0 $ de Frais"
+                    : page.group === "es"
+                      ? "Programa de Socios Locales · $0 Cuota de Franquicia"
+                      : locale === "zh"
+                        ? "全球本地认证服务商招募 · 零加盟费"
+                        : "Certified Local Delivery Partner Program · $0 Franchise Fee"}
+                </p>
+              </div>
+              <h2
+                className="mt-3.5 text-brand-pine-dark"
+                style={{
+                  fontFamily: "var(--serif)",
+                  fontSize: "clamp(1.35rem, 2.3vw, 1.85rem)",
+                  fontWeight: 700,
+                  lineHeight: 1.2
+                }}
+              >
+                {page.group === "fr"
+                  ? "Entreprise d'aménagement, architecte d'intérieur ou showroom local ?"
+                  : page.group === "es"
+                    ? "¿Contratista de obra, estudio de arquitectura interior o showroom local?"
+                    : locale === "zh"
+                      ? "您是当地装修总包、室内设计工作室或建材展厅吗？"
+                      : "Run a fit-out firm, interior design studio, or building showroom in this market?"}
+              </h2>
+              <p className="mt-3 text-sm leading-[1.75] text-brand-pine-dark/78 sm:text-[0.95rem]">
+                {page.group === "fr"
+                  ? "Nous appuyons vos appels d'offres villas et hôtels depuis Foshan (planches matériaux, plans CAD, boîtes d'échantillons physiques, 1 000+ usines vérifiées, contrôle qualité et conteneur groupé codé par pièce) — vous assurez le métré sur site, la pose et le suivi client, avec recommandation prioritaire sur nos projets entrants."
+                  : page.group === "es"
+                    ? "Respaldamos sus licitaciones de villas y hoteles desde Foshan (tableros de acabados, planos CAD, cajas de muestras físicas por courier, +1,000 fábricas verificadas, control de calidad 100 % y contenedor 40HQ codificado por habitación) — usted lidera la medición en obra, instalación y postventa, además de recibir proyectos locales referidos."
+                    : locale === "zh"
+                      ? "我方佛山总部为您提供谈单选材板与 CAD 深化、三档快速报价、国际直寄实体样板箱、1,000+ 源头厂八大品类集运与英文按房号贴唛；您主导当地上门测量、安装与售后，并享官网同城客户优先派单。"
+                      : "Partner with our 26-year Foshan design & supply desk: we arm your bids with pre-sales finish boards, 3-tier BOQs, couriered physical sample boxes, 1,000+ vetted factories, 100% QC, and room-coded 40HQ shipping — while you lead on-site measurement, installation, and priority local client referrals."}
+              </p>
+              <div className="mt-5 flex flex-wrap items-center gap-3">
+                <Link
+                  href={localizePath(
+                    `/partners?utm_source=internal&utm_medium=${page.group}_${page.slug.replace(/\//g, "_")}&utm_campaign=global_partners_2027`,
+                    locale
+                  )}
+                  className="inline-flex items-center justify-center rounded-[4px] bg-brand-gold px-5 py-2.5 text-xs font-bold uppercase tracking-[0.14em] text-brand-pine-dark transition-colors hover:bg-brand-pine-dark hover:text-[#f7f3ec]"
+                >
+                  {page.group === "fr"
+                    ? "Découvrir le programme partenaire →"
+                    : page.group === "es"
+                      ? "Ver programa y postular en 5 min →"
+                      : locale === "zh"
+                        ? "查看赋能权益并申请合作 →"
+                        : "Explore Partner Program & Apply →"}
+                </Link>
+                <a
+                  href="https://wa.me/8613392247649?text=Hi%20Decoropic%20Foshan%20HQ%2C%20I%27d%20like%20to%20discuss%20the%20Certified%20Local%20Delivery%20Partner%20Program."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center rounded-[4px] border border-brand-pine-dark/20 bg-[#f7f3ec] px-4 py-2.5 text-xs font-semibold text-brand-pine-dark transition-colors hover:border-brand-gold hover:text-brand-gold"
+                >
+                  {page.group === "fr"
+                    ? "WhatsApp Bureau Partenariats (+86 133 9224 7649)"
+                    : page.group === "es"
+                      ? "WhatsApp Alianzas Foshan (+86 133 9224 7649)"
+                      : locale === "zh"
+                        ? "WhatsApp 合作专线 (+86 133 9224 7649)"
+                        : "Foshan Partnership Desk (+86 133 9224 7649)"}
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
       {relatedGuides && relatedGuides.length > 0 && (
         <section className="border-t border-brand-pine-dark/10 bg-[#f7f3ec] py-16 lg:py-20">
           <div className="container-wide max-w-[920px]">

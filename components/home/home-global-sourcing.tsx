@@ -268,6 +268,27 @@ export function HomeGlobalSourcing({ locale }: Props) {
               {locale === "zh" ? "查看全部服务市场" : "All Global Markets"}
             </Link>
           </div>
+          <div className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-brand-gold/35 bg-[#f7f3ec] px-5 py-4 sm:px-6">
+            <p className="text-sm leading-relaxed text-brand-pine-dark/80">
+              <span className="font-semibold text-brand-pine-dark">
+                {locale === "zh"
+                  ? "当地装修总包、室内设计师或建材展厅？"
+                  : "Local fit-out contractor, interior designer, or showroom abroad?"}
+              </span>{" "}
+              {locale === "zh"
+                ? "零加盟费接入佛山谈单设计、实体样板箱、千厂集运赋能与同城客户派单。"
+                : "Plug into our $0-fee Foshan CAD, sample-box & 1,000-factory supply engine + receive local referrals."}
+            </p>
+            <Link
+              href={localizePath(
+                "/partners?utm_source=internal&utm_medium=home_global_markets&utm_campaign=global_partners_2027",
+                locale
+              )}
+              className="shrink-0 text-xs font-bold uppercase tracking-[0.16em] text-brand-gold-deep underline decoration-brand-gold/60 underline-offset-4 transition-colors hover:text-brand-pine-dark"
+            >
+              {locale === "zh" ? "了解全球合作伙伴计划 →" : "Global Partner Program →"}
+            </Link>
+          </div>
         </Reveal>
       </div>
     </section>

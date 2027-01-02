@@ -2,14 +2,15 @@
 
 由 `node scripts/url-inventory.mjs` 生成,请勿手改 —— 新内容包入库前重新运行一次。
 
-- 共 **50** 篇 guide,每篇都有英文与 `/zh` 两个 URL(中文版 = 英文 URL 前加 `/zh`)
+- 共 **53** 篇 guide,每篇都有英文与 `/zh` 两个 URL(中文版 = 英文 URL 前加 `/zh`)
 - 新页去重看两列:**slug**(URL 不能撞)与 **targetKeyword**(主关键词不要重复，否则自家页面互相抢排名)
 - targetKeyword 重复:无
 
-## Global guides(16)
+## Global guides(19)
 
 | URL | Title | targetKeyword | lastmod |
 |---|---|---|---|
+| https://www.decoropic.com/guides/australia-builders-joinery-foshan-supply-partner | China Joinery & Building Materials Partner for Australian Builders (2027 ChAFTA Guide) | China joinery and building materials partner for Australian builders | 2027-01-02 |
 | https://www.decoropic.com/guides/australia-middle-east-hotel-ffe-cost-2026-2027 | Hotel FF&E Sourcing from China 2026–2027: Australia (ChAFTA) & GCC Cost Guide |  | 2026-12-02 |
 | https://www.decoropic.com/guides/china-building-materials-sourcing-companies-comparison-2026-2027 | Best China Building Materials Sourcing Companies (2026–2027 Guide) | best Chinese building material companies for hotel and apartment fit-out projects | 2026-12-28 |
 | https://www.decoropic.com/guides/china-export-qc-consolidation-checklist | China Export QC & Consolidation: The Inspection Checklist | China export QC and consolidation inspection checklist | 2026-12-28 |
@@ -20,9 +21,11 @@
 | https://www.decoropic.com/guides/china-to-southeast-asia-project-materials | China to Southeast Asia Hotel FF&E & Materials Checklist (2026–2027) | source hotel furniture from China Southeast Asia | 2026-12-26 |
 | https://www.decoropic.com/guides/foshan-design-supply-partner-for-contractors-designers | Foshan Design & Supply Partner Guide for Contractors, Designers & Showrooms (2027) | Foshan building materials partner for contractors | 2026-12-31 |
 | https://www.decoropic.com/guides/foshan-sourcing-trip-guide | Foshan Sourcing Trip Guide \| 5 Days for Villas and Hotels | Foshan sourcing trip guide | 2026-12-18 |
+| https://www.decoropic.com/guides/gcc-dubai-riyadh-fit-out-contractor-foshan-partner | Foshan FF&E & Millwork Supply Partner for UAE & Saudi Fit-Out Contractors (2027) | Foshan FF&E and millwork partner for UAE Saudi fit-out contractors | 2027-01-02 |
 | https://www.decoropic.com/guides/hotel-ffe-budget-20-50-rooms | Hotel FF&E Cost per Room \| 20–50 Key China Sourcing Guide | hotel FF&E cost per room | 2026-12-18 |
 | https://www.decoropic.com/guides/hotel-ffe-rfq-template-southeast-asia | Hotel FF&E RFQ Template for Southeast Asia Projects | hotel FF&E RFQ template Southeast Asia | 2026-11-26 |
 | https://www.decoropic.com/guides/how-to-source-hotel-ffe-from-china | How to Source Hotel FF&E from China: A Buyer's Guide | how to source hotel FF&E from China | 2026-12-28 |
+| https://www.decoropic.com/guides/interior-designer-showroom-china-custom-millwork-ffe-trade-program | China Custom Millwork & FF&E Trade Program for Interior Designers & Showrooms (2027) | China custom millwork and FF&E trade program for interior designers | 2027-01-02 |
 | https://www.decoropic.com/guides/latin-america-hotel-villa-ffe-cost-2026-2027 | Latin America & Caribbean Hotel & Villa FF&E Cost 2026–2027 | Latin America hotel villa FF&E building materials cost from China 2026 2027 | 2026-12-29 |
 | https://www.decoropic.com/guides/southeast-asia-hotel-condo-ffe-cost-2026-2027 | Southeast Asia Hotel & Condo FF&E Cost 2026–2027 (FOB Guide) | Southeast Asia hotel condo FF&E cost from China 2026 2027 | 2026-12-28 |
 | https://www.decoropic.com/guides/villa-apartment-fit-out-materials-from-china | Villa & Apartment Fit-Out Materials from China (2026–2027 Package) | villa and apartment fit-out material package from China | 2026-12-28 |

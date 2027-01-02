@@ -1422,6 +1422,15 @@ export const diySourcingContent = {
           en: "Inspect real finished spaces built from our Foshan supply chain across Africa & global markets.",
           zh: "浏览通过佛山供应链成功落地的别墅、公寓与精品酒店实景案例。"
         }
+      },
+      {
+        href: "/partners?utm_source=internal&utm_medium=diy_related&utm_campaign=global_partners_2027",
+        tag: { en: "B2B Trade Program", zh: "B2B 合作招募" },
+        label: { en: "Global Certified Local Partner Program", zh: "全球本地认证服务商招募计划" },
+        description: {
+          en: "Contractors, studios & showrooms: win full-package bids with Foshan CAD, sample kits & city referrals.",
+          zh: "面向海外装修总包、设计工作室与建材展厅：零加盟费获取谈单设计、实体样板箱与同城派单赋能。"
+        }
       }
     ] satisfies RelatedNavCard[]
   }

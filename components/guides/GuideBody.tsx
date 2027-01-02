@@ -146,6 +146,20 @@ export async function GuideBody({ content, frontmatter, children }: GuideBodyPro
               Talk on WhatsApp
             </a>
           </div>
+          <div className="mx-auto mt-8 max-w-[720px] border-t border-brand-gold/30 pt-6">
+            <p className="text-sm leading-relaxed text-brand-pine-dark/80">
+              <span className="font-semibold text-brand-pine-dark">
+                Local Fit-Out Contractor, Interior Designer, or Showroom?
+              </span>{" "}
+              Partner with our Foshan HQ ($0 franchise fee) for pre-sales CAD, physical sample boxes, 1,000+ factories &amp; local project referrals.{" "}
+              <Link
+                href={`/partners?utm_source=internal&utm_medium=guide_cta&utm_campaign=global_partners_2027&utm_content=${frontmatter.slug}`}
+                className="font-semibold text-brand-gold-deep underline decoration-brand-gold/60 underline-offset-4 transition-colors hover:text-brand-pine-dark"
+              >
+                Explore Global Partner Program →
+              </Link>
+            </p>
+          </div>
         </div>
       </section>
     </div>

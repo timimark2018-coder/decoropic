@@ -9,6 +9,7 @@ export const siteNavContent = {
     { label: { en: "Markets", zh: "服务市场" }, href: "/markets" },
     { label: { en: "China Sourcing", zh: "来华采购协助" }, href: "/source-from-china/diy-sourcing-assistance" },
     { label: { en: "Local Services", zh: "本地服务" }, href: "/local-services" },
+    { label: { en: "Partners", zh: "全球合作" }, href: "/partners" },
     { label: { en: "Blog", zh: "博客" }, href: "/blog" },
     { label: { en: "About", zh: "关于我们" }, href: "/about" },
     { label: { en: "Contact", zh: "联系我们" }, href: "/contact" }
