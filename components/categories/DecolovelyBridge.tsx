@@ -31,27 +31,45 @@ export function DecolovelyBridge({ categoryLabel, count, archiveUrl }: Props) {
               margin: "0 auto 2rem"
             }}
           >
-            Looking for more options? Browse our full archive at{" "}
-            <strong style={{ fontStyle: "normal" }}>decolovely.com</strong> —{" "}
-            <strong style={{ fontStyle: "normal" }}>{count}</strong> across {categoryLabel}.
+            Looking for more options? Explore <strong style={{ fontStyle: "normal" }}>{count}</strong> across{" "}
+            {categoryLabel} in our catalog archive or test room combinations in the{" "}
+            <strong style={{ fontStyle: "normal" }}>Decoropic Design Center</strong>.
           </p>
         </Reveal>
 
         <Reveal delay={300}>
-          <a
-            href={archiveUrl}
-            rel="alternate"
-            className="inline-block bg-brand-gold text-brand-pine-dark px-8 py-4 transition-colors hover:bg-brand-gold/90"
-            style={{
-              fontFamily: "var(--serif)",
-              fontSize: "0.875rem",
-              letterSpacing: "0.18em",
-              textTransform: "uppercase",
-              fontWeight: 700
-            }}
-          >
-            Browse Archive →
-          </a>
+          <div className="flex flex-col justify-center gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
+            <a
+              href="https://diy.decoropic.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block bg-brand-gold px-7 py-4 text-brand-pine-dark transition-colors hover:bg-brand-gold/90"
+              style={{
+                fontFamily: "var(--serif)",
+                fontSize: "0.85rem",
+                letterSpacing: "0.16em",
+                textTransform: "uppercase",
+                fontWeight: 700
+              }}
+            >
+              Open 3D Design Center →
+            </a>
+            <a
+              href={archiveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block border border-brand-pine-dark/30 bg-white px-7 py-4 text-brand-pine-dark transition-colors hover:border-brand-gold hover:text-brand-gold"
+              style={{
+                fontFamily: "var(--serif)",
+                fontSize: "0.85rem",
+                letterSpacing: "0.16em",
+                textTransform: "uppercase",
+                fontWeight: 700
+              }}
+            >
+              Browse Full SKU Archive →
+            </a>
+          </div>
         </Reveal>
       </div>
     </section>

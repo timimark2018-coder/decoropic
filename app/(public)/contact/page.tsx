@@ -45,14 +45,22 @@ function resolveProjectType(value: string | string[] | undefined) {
   return v ? TYPE_PARAM_MAP[v.toLowerCase()] : undefined;
 }
 
+function resolveProductPrefill(value: string | string[] | undefined, locale: "en" | "zh") {
+  const raw = Array.isArray(value) ? value[0] : value;
+  const clean = raw?.trim().slice(0, 160);
+  if (!clean) return undefined;
+  return locale === "zh" ? `意向产品 / SKU：${clean}\n` : `Interested Product / SKU: ${clean}\n`;
+}
+
 export default async function ContactPage({
   searchParams
 }: {
-  searchParams: Promise<{ type?: string | string[] }>;
+  searchParams: Promise<{ type?: string | string[]; product?: string | string[] }>;
 }) {
-  const { type } = await searchParams;
+  const { type, product } = await searchParams;
   const initialProjectType = resolveProjectType(type);
   const locale = await getLocale();
+  const initialNotes = resolveProductPrefill(product, locale);
   const c = contactContent;
 
   return (
@@ -252,7 +260,12 @@ export default async function ContactPage({
           </Reveal>
           <Reveal delay={400}>
             <div className="max-w-[800px]">
-              <ProjectInquiryForm sourcePage="/contact" locale={locale} initialProjectType={initialProjectType} />
+              <ProjectInquiryForm
+                sourcePage="/contact"
+                locale={locale}
+                initialProjectType={initialProjectType}
+                initialNotes={initialNotes}
+              />
             </div>
           </Reveal>
         </div>

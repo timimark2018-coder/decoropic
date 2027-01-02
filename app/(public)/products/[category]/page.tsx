@@ -11,6 +11,7 @@ import { FeaturedSKUs } from "@/components/categories/FeaturedSKUs";
 import { ApplicationSection } from "@/components/categories/ApplicationSection";
 import { DecolovelyBridge } from "@/components/categories/DecolovelyBridge";
 import { CtaSection } from "@/components/categories/CtaSection";
+import { FfeTrackerCta } from "@/components/shared/FfeTrackerCta";
 
 const CATEGORY_SLUGS = [
   "tiles-flooring",
@@ -160,6 +161,11 @@ export default async function CategoryPage({
         <WhySection items={data.why.items} />
         <FeaturedSKUs skus={data.skus} categoryLabel={data.label} baseUrl={baseUrl} title={data.skusTitle} />
         <ApplicationSection applications={data.applications} categoryLabel={data.label} />
+        <section className="bg-white pt-6 pb-2">
+          <div className="container-wide max-w-[960px]">
+            <FfeTrackerCta sourcePage={`/products/${data.slug}`} variant="villa" />
+          </div>
+        </section>
         {data.faq && data.faq.length > 0 && (
           <section className="bg-white py-16 lg:py-20">
             <div className="container-wide max-w-[860px]">

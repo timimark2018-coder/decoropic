@@ -81,10 +81,10 @@ export function CategoryHero({ eyebrow, h1, lead, guideLink, moreLinks = [] }: P
         )}
 
         <Reveal delay={650}>
-          <div className="flex flex-wrap gap-4">
+          <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
             <Link
-              href="/contact"
-              className="bg-brand-gold text-brand-pine-dark px-8 py-4 transition-colors hover:bg-brand-gold/90"
+              href="/estimator"
+              className="w-full bg-brand-gold px-7 py-4 text-center text-brand-pine-dark transition-colors hover:bg-brand-gold/90 sm:w-auto"
               style={{
                 fontFamily: "var(--serif)",
                 fontSize: "0.875rem",
@@ -93,11 +93,26 @@ export function CategoryHero({ eyebrow, h1, lead, guideLink, moreLinks = [] }: P
                 fontWeight: 700
               }}
             >
-              Talk to Decoropic
+              60-Second Budget Estimator →
+            </Link>
+            <Link
+              href="/source-from-china/diy-sourcing-assistance"
+              className="w-full bg-brand-pine-dark px-7 py-4 text-center text-brand-ivory transition-colors hover:bg-brand-pine-dark/90 sm:w-auto"
+              style={{
+                fontFamily: "var(--serif)",
+                fontSize: "0.875rem",
+                letterSpacing: "0.18em",
+                textTransform: "uppercase",
+                fontWeight: 700
+              }}
+            >
+              Free Foshan Consultation
             </Link>
             <a
               href={waHref || "/contact"}
-              className="border border-brand-pine-dark/30 text-brand-pine-dark px-8 py-4 transition-colors hover:bg-brand-pine-dark/5"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full border border-brand-pine-dark/30 bg-white px-7 py-4 text-center text-brand-pine-dark transition-colors hover:border-brand-gold hover:text-brand-gold sm:w-auto"
               style={{
                 fontFamily: "var(--serif)",
                 fontSize: "0.875rem",

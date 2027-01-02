@@ -33,18 +33,33 @@ export function CtaSection() {
 
         <Reveal delay={400}>
           <p
-            className="text-brand-ivory/70 mx-auto mb-12"
-            style={{ fontSize: "1.0625rem", lineHeight: 1.65, maxWidth: "560px" }}
+            className="text-brand-ivory/75 mx-auto mb-12"
+            style={{ fontSize: "1.0625rem", lineHeight: 1.65, maxWidth: "600px" }}
           >
-            Tell us what you&apos;re building. We&apos;ll curate the right specification and price it for your Ghana project.
+            Tell us what you&apos;re building. We curate the right Foshan factory specification, run pre-shipment QC and consolidate your container — worldwide export or full turnkey delivery in Ghana.
           </p>
         </Reveal>
 
         <Reveal delay={600}>
-          <div className="flex flex-wrap justify-center gap-4">
+          <div className="flex flex-col justify-center gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
+            <Link
+              href="/estimator"
+              className="w-full bg-brand-gold px-7 py-4 text-center text-brand-pine-dark transition-colors hover:bg-brand-gold/90 sm:w-auto"
+              style={{
+                fontFamily: "var(--serif)",
+                fontSize: "0.875rem",
+                letterSpacing: "0.18em",
+                textTransform: "uppercase",
+                fontWeight: 700
+              }}
+            >
+              60-Second Budget Estimator →
+            </Link>
             <a
               href={waHref || "/contact"}
-              className="bg-brand-gold text-brand-pine-dark px-8 py-4 transition-colors hover:bg-brand-gold/90"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full border border-brand-gold/70 px-7 py-4 text-center text-brand-gold transition-colors hover:bg-brand-gold/10 sm:w-auto"
               style={{
                 fontFamily: "var(--serif)",
                 fontSize: "0.875rem",
@@ -57,7 +72,7 @@ export function CtaSection() {
             </a>
             <Link
               href="/contact"
-              className="border border-brand-ivory/40 text-brand-ivory px-8 py-4 transition-colors hover:bg-brand-ivory/10"
+              className="w-full border border-brand-ivory/40 px-7 py-4 text-center text-brand-ivory transition-colors hover:bg-brand-ivory/10 sm:w-auto"
               style={{
                 fontFamily: "var(--serif)",
                 fontSize: "0.875rem",

@@ -21,6 +21,8 @@ type ProjectInquiryFormProps = {
   locale: Locale;
   /** 由 /contact?type=... 预选项目类型(值取 contactContent.options.projectTypes 的 en 名)。 */
   initialProjectType?: string;
+  /** 由 /contact?product=... 预填意向产品或 SKU。 */
+  initialNotes?: string;
 };
 
 const copy = {
@@ -46,7 +48,7 @@ const copy = {
   }
 } as const;
 
-export function ProjectInquiryForm({ sourcePage, locale, initialProjectType}: ProjectInquiryFormProps) {
+export function ProjectInquiryForm({ sourcePage, locale, initialProjectType, initialNotes }: ProjectInquiryFormProps) {
   const [status, setStatus] = useState("");
   const [fieldErrors, setFieldErrors] = useState<Record<string, string>>({});
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -179,7 +181,13 @@ export function ProjectInquiryForm({ sourcePage, locale, initialProjectType}: Pr
           </select>
           <input name="location" placeholder={t(contactContent.form.fields.location, locale)} className={inputClass("location")} required />
         </div>
-        <textarea name="notes" rows={4} placeholder={t(contactContent.form.fields.notes, locale)} className={inputClass("notes")} />
+        <textarea
+          name="notes"
+          rows={4}
+          defaultValue={initialNotes}
+          placeholder={t(contactContent.form.fields.notes, locale)}
+          className={inputClass("notes")}
+        />
         <label className="rounded-[1.35rem] border border-dashed border-brand-line bg-brand-mist/35 px-4 py-4 text-sm text-slate-600">
           <span className="mb-2 block font-medium text-brand-ink">{t(contactContent.form.fields.upload, locale)}</span>
           <input name="files" type="file" className="block w-full text-sm" multiple />

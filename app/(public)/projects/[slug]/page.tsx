@@ -9,6 +9,7 @@ import { getLocale } from "@/lib/i18n/server";
 import { siteConfig } from "@/lib/utils/constants";
 import { localizePath } from "@/lib/utils/site-links";
 import { WHATSAPP_LINK } from "@/lib/constants/contact";
+import { FfeTrackerCta } from "@/components/shared/FfeTrackerCta";
 import { getAllGuides } from "@/lib/guides/getGuides";
 import { getAllProjects, getProjectBySlug, projectMeta } from "@/lib/projects/getProjects";
 
@@ -142,6 +143,28 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           <p className="mt-6 text-sm font-semibold uppercase tracking-wider text-brand-pine-dark/70">
             {projectMeta(fm)}
           </p>
+          <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+            <Link
+              href={localizePath("/estimator", locale)}
+              className="inline-flex w-full items-center justify-center rounded-[4px] bg-brand-pine-dark px-5 py-3 text-sm font-semibold text-[#f7f3ec] transition-colors hover:bg-brand-gold hover:text-brand-pine-dark sm:w-auto sm:py-2.5"
+            >
+              Price a Similar Project (60s) →
+            </Link>
+            <Link
+              href={localizePath("/source-from-china/diy-sourcing-assistance", locale)}
+              className="inline-flex w-full items-center justify-center rounded-[4px] border border-brand-gold/70 bg-brand-ivory px-5 py-3 text-sm font-semibold text-brand-pine-dark transition-colors hover:border-brand-gold hover:bg-brand-gold/15 sm:w-auto sm:py-2.5"
+            >
+              Free Foshan Consultation
+            </Link>
+            <a
+              href={WHATSAPP_LINK(waText)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex w-full items-center justify-center rounded-[4px] border border-brand-pine-dark/25 bg-white px-5 py-3 text-sm font-semibold text-brand-pine-dark transition-colors hover:border-brand-gold hover:text-brand-gold sm:w-auto sm:py-2.5"
+            >
+              Request Similar BOQ on WhatsApp
+            </a>
+          </div>
           {fm.notice && (
             <p
               role="note"
@@ -172,6 +195,11 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         <div className="container-narrow">
           <div className="prose prose-lg max-w-none overflow-x-auto">{rendered}</div>
 
+          <FfeTrackerCta
+            sourcePage={`/projects/${slug}`}
+            variant={/hotel|hospitality|lobby|restaurant/i.test(fm.projectType) ? "hotel" : "villa"}
+          />
+
           {fm.related.length > 0 && (
             <p className="mt-12 border-t border-brand-line pt-6 text-sm text-brand-pine-dark/80">
               Related:{" "}
@@ -199,18 +227,24 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           >
             Planning a similar project?
           </h2>
-          <div className="flex flex-wrap justify-center gap-4">
+          <div className="flex flex-col justify-center gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
             <Link
-              href={localizePath("/contact", locale)}
-              className="inline-flex items-center gap-2 rounded-full bg-brand-gold px-8 py-4 font-semibold text-brand-pine-dark transition-colors hover:bg-brand-gold/90"
+              href={localizePath("/estimator", locale)}
+              className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-brand-gold px-7 py-3.5 font-semibold text-brand-pine-dark transition-colors hover:bg-brand-gold/90 sm:w-auto"
             >
-              Send your project brief →
+              60-Second Budget Estimator →
+            </Link>
+            <Link
+              href={localizePath("/source-from-china/diy-sourcing-assistance", locale)}
+              className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-brand-pine-dark px-7 py-3.5 font-semibold text-brand-ivory transition-colors hover:bg-brand-pine-dark/90 sm:w-auto"
+            >
+              Free Foshan Sourcing Consultation
             </Link>
             <a
               href={WHATSAPP_LINK(waText)}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border border-brand-pine-dark/25 px-8 py-4 text-brand-pine-dark transition-colors hover:border-brand-gold"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-brand-pine-dark/25 bg-white px-7 py-3.5 font-semibold text-brand-pine-dark transition-colors hover:border-brand-gold sm:w-auto"
             >
               Talk on WhatsApp
             </a>

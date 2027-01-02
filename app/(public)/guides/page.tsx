@@ -6,6 +6,7 @@ import { getLocale } from "@/lib/i18n/server";
 import { getAllGuides } from "@/lib/guides/getGuides";
 import { localizePath } from "@/lib/utils/site-links";
 import { Reveal } from "@/components/ui";
+import { FfeTrackerCta } from "@/components/shared/FfeTrackerCta";
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
@@ -90,6 +91,43 @@ export default async function GuidesIndexPage() {
             <p className="text-brand-pine-dark/75 max-w-[680px]" style={{ fontFamily: "var(--serif)", fontSize: "clamp(1.0625rem, 1.6vw, 1.375rem)", lineHeight: 1.5 }}>
               How developers and procurement teams design, specify, quality-control and export complete material packages from China — for hotel, villa and apartment projects worldwide.
             </p>
+            <div className="mt-8 rounded-xl border border-brand-gold/40 bg-white/90 p-5 sm:p-6">
+              <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-gold">
+                Need Numbers Right Now? · Free Interactive Planning Tools
+              </p>
+              <div className="mt-3 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap">
+                <Link
+                  href="/estimator"
+                  className="inline-flex items-center justify-center rounded-[4px] bg-brand-pine-dark px-4 py-2.5 text-xs font-bold uppercase tracking-[0.14em] text-brand-ivory transition-colors hover:bg-brand-gold hover:text-brand-pine-dark"
+                >
+                  60-Second Project Estimator →
+                </Link>
+                <Link
+                  href="/tools/hotel-ffe-budget-calculator"
+                  className="inline-flex items-center justify-center rounded-[4px] border border-brand-pine-dark/20 bg-[#f7f3ec] px-4 py-2.5 text-xs font-semibold text-brand-pine-dark transition-colors hover:border-brand-gold"
+                >
+                  Hotel FF&amp;E Calculator
+                </Link>
+                <Link
+                  href="/tools/container-calculator"
+                  className="inline-flex items-center justify-center rounded-[4px] border border-brand-pine-dark/20 bg-[#f7f3ec] px-4 py-2.5 text-xs font-semibold text-brand-pine-dark transition-colors hover:border-brand-gold"
+                >
+                  20GP / 40HQ Container Tool
+                </Link>
+                <Link
+                  href="/tools/tema-duty-calculator"
+                  className="inline-flex items-center justify-center rounded-[4px] border border-brand-pine-dark/20 bg-[#f7f3ec] px-4 py-2.5 text-xs font-semibold text-brand-pine-dark transition-colors hover:border-brand-gold"
+                >
+                  Ghana Tema Duty Tool
+                </Link>
+                <Link
+                  href="/source-from-china/diy-sourcing-assistance"
+                  className="inline-flex items-center justify-center rounded-[4px] border border-brand-gold/70 bg-white px-4 py-2.5 text-xs font-semibold text-brand-pine-dark transition-colors hover:bg-brand-gold/15"
+                >
+                  Free Foshan Pre-Trip Consultation
+                </Link>
+              </div>
+            </div>
           </Reveal>
         </div>
       </section>
@@ -180,6 +218,10 @@ export default async function GuidesIndexPage() {
               </div>
             );
           })}
+
+          <div className="mt-12">
+            <FfeTrackerCta sourcePage="/guides" variant="hotel" />
+          </div>
 
           {/* Link back to the global cluster */}
           <Reveal delay={200}>

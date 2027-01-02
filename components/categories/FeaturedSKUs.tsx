@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Reveal } from "@/components/ui";
+import { WHATSAPP_LINK } from "@/lib/constants/contact";
 
 type SKU = {
   name: string;
@@ -69,13 +70,26 @@ function ProductCard({ sku, index, baseUrl }: { sku: SKU; index: number; baseUrl
           From {sku.priceFrom}
         </p>
 
-        <Link
-          href={`/contact?product=${encodeURIComponent(sku.name)}`}
-          className="inline-block bg-brand-gold text-brand-pine-dark text-center px-5 py-3 transition-colors hover:bg-brand-gold/90"
-          style={{ fontSize: "0.75rem", letterSpacing: "0.18em", textTransform: "uppercase", fontWeight: 700 }}
-        >
-          Inquire →
-        </Link>
+        <div className="flex flex-col gap-2">
+          <a
+            href={WHATSAPP_LINK(
+              `Hi Decoropic, I'd like project pricing and container/MOQ details for "${sku.name}" (${sku.spec}, ref from ${sku.priceFrom}).`
+            )}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block bg-brand-gold text-brand-pine-dark text-center px-4 py-3 transition-colors hover:bg-brand-gold/90"
+            style={{ fontSize: "0.73rem", letterSpacing: "0.16em", textTransform: "uppercase", fontWeight: 700 }}
+          >
+            WhatsApp Quote →
+          </a>
+          <Link
+            href={`/contact?product=${encodeURIComponent(`${sku.name} (${sku.spec})`)}#inquiry-form-anchor`}
+            className="inline-block border border-brand-pine-dark/25 text-brand-pine-dark text-center px-4 py-2.5 transition-colors hover:border-brand-gold hover:text-brand-gold"
+            style={{ fontSize: "0.7rem", letterSpacing: "0.15em", textTransform: "uppercase", fontWeight: 600 }}
+          >
+            Add to Project Brief
+          </Link>
+        </div>
       </div>
     </article>
   );
@@ -91,7 +105,18 @@ export function FeaturedSKUs({ skus, categoryLabel, baseUrl, title }: Props) {
     brand: {
       "@type": "Brand",
       name: "Decoropic"
-    }
+    },
+    ...(sku.priceLow > 0
+      ? {
+          offers: {
+            "@type": "Offer",
+            price: sku.priceLow,
+            priceCurrency: "USD",
+            availability: "https://schema.org/InStock",
+            url: `${baseUrl}/contact?product=${encodeURIComponent(sku.name)}`
+          }
+        }
+      : {})
   }));
 
   return (

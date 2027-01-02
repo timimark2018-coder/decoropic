@@ -23,7 +23,13 @@ const PROJECT_TYPES = [
   "Other"
 ];
 
-const LOCATIONS = ["Accra", "Tema", "Kumasi", "Other Ghana city"];
+const LOCATIONS = [
+  "Accra",
+  "Tema",
+  "Kumasi",
+  "Other Ghana city",
+  "Diaspora (US / UK / EU building in Ghana)"
+];
 
 const BUDGETS = [
   "Under USD 50K",
@@ -128,8 +134,7 @@ export function LpLeadForm({ sourcePage, locale = "en", variant = "full" }: LpLe
           name="whatsapp"
           type="tel"
           minLength={6}
-          defaultValue="+233 "
-          placeholder="WhatsApp number"
+          placeholder="WhatsApp (+233 / +1 / +44)"
           className={inputClass("whatsapp")}
           required
         />
@@ -157,8 +162,7 @@ export function LpLeadForm({ sourcePage, locale = "en", variant = "full" }: LpLe
           name="whatsapp"
           type="tel"
           minLength={6}
-          defaultValue="+233 "
-          placeholder="WhatsApp number *"
+          placeholder="WhatsApp (+233 / +1 / +44) *"
           className={inputClass("whatsapp")}
           required
         />
@@ -202,13 +206,24 @@ export function LpLeadForm({ sourcePage, locale = "en", variant = "full" }: LpLe
         placeholder="Tell us about your project — a few sentences is fine"
         className={inputClass("notes")}
       />
-      <button
-        type="submit"
-        disabled={isSubmitting}
-        className="inline-flex w-full items-center justify-center rounded-full bg-brand-gold px-6 py-4 text-sm font-semibold text-brand-pine-dark transition-transform hover:scale-[1.02] disabled:cursor-not-allowed disabled:opacity-60"
-      >
-        {isSubmitting ? copy.submitting : "Get My Estimate — Delivered in 24 Hours"}
-      </button>
+      <div className="flex flex-col gap-3 sm:flex-row">
+        <button
+          type="submit"
+          disabled={isSubmitting}
+          className="inline-flex w-full items-center justify-center rounded-full bg-brand-gold px-6 py-4 text-sm font-semibold text-brand-pine-dark transition-transform hover:scale-[1.02] disabled:cursor-not-allowed disabled:opacity-60 sm:flex-1"
+        >
+          {isSubmitting ? copy.submitting : "Get My Estimate — Delivered in 24 Hours"}
+        </button>
+        <a
+          href="https://wa.me/8613392247649?text=Hi%20Decoropic%2C%20I%20would%20like%20a%2024-hour%20villa%20renovation%20%26%20material%20package%20estimate."
+          target="_blank"
+          rel="noopener noreferrer"
+          data-source-page={`lp-form:${sourcePage}`}
+          className="inline-flex w-full items-center justify-center rounded-full border border-brand-pine/30 bg-white px-5 py-4 text-sm font-semibold text-brand-pine transition-colors hover:border-brand-gold hover:text-brand-gold sm:w-auto"
+        >
+          Or Chat on WhatsApp →
+        </a>
+      </div>
 
       <ul className="grid gap-1 text-xs text-brand-ink/65">
         <li>🔒 Your data is private. Ghana DPA 2012 compliant.</li>
