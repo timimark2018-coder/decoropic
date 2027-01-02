@@ -8,6 +8,12 @@ const nextConfig = {
     // 这两个头只作用于 CDN，不会下发给浏览器。
     return [
       {
+        source: "/images/:path*",
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }
+        ]
+      },
+      {
         source: "/:path((?!_next|api|.*\\.[a-z0-9]+$).*)",
         headers: [
           { key: "Vercel-CDN-Cache-Control", value: "max-age=3600, stale-while-revalidate=86400" },
@@ -17,11 +23,10 @@ const nextConfig = {
     ];
   },
   images: {
-    // Local macOS exFAT dev creates `._*` AppleDouble sidecars inside
-    // `.next/dev/cache/images/<hash>/`, which breaks Next.js image-cache reads
-    // on refresh. Serve static public images directly in dev; keep full
-    // AVIF/WebP edge optimization enabled in production builds.
-    unoptimized: process.env.NODE_ENV === "development",
+    // Serve static images directly from Vercel's global Edge CDN (`public/images/*`)
+    // in both development (avoiding macOS exFAT `._*` AppleDouble image-cache errors)
+    // and production (preventing Vercel `/_next/image` HTTP 402 quota blocks).
+    unoptimized: true,
     formats: ["image/avif", "image/webp"],
     qualities: [75, 80, 85, 90],
     minimumCacheTTL: 86400,
